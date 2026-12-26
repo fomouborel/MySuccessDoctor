@@ -600,6 +600,77 @@
         "panc-aigue"
       ],
       "answerNote": "Seule une des deux bonnes réponses est connue (E, en rouge) ; les propositions B à D n’ont pas été retranscrites. Pas de correction automatique possible."
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-040",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "chapter": "procto",
+      "subchapter": "lesions",
+      "tags": [
+        "cancer de l’anus",
+        "pecten",
+        "fissure",
+        "hémorroïdes"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Quelles sont les affirmations correctes ?",
+      "stemNote": "Enseignant non précisé (parenthèse vide dans la retranscription).",
+      "options": [
+        {
+          "key": "A",
+          "text": "Le cancer épidermoide de l’anus est traité par radiothérapie",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "La fissure anale idiopathique est traitée par une pommade contenant des B-bloquants",
+          "note": "faux, dérivés nitrés (annotation verte)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Ttmnt le + courant des maladies hémorroïdaires est chirurgical",
+          "note": "faux, c’est le traitement conservateur (annotation verte)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "Lésions du pecten peuvent être causées par l’herpès, syphilis, cancer epidermoide",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Marisques : les faire re-rentrer après avoir ete à selles"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 42,
+          "section": "En vrac",
+          "originalNumber": "13"
+        }
+      ],
+      "hints": [
+        "Une marisque se réduit-elle ?",
+        "Quel est le traitement de référence du carcinome épidermoïde ?",
+        "Le pecten : zone sensible, siège d’ulcérations variées."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cancer épidermoïde de l’anus : **radio(chimio)thérapie**. Ulcérations du pecten : fissure, herpès, **syphilis**, Crohn, cancer. Une **marisque** est un repli cutané **fixe**, résidu d’une thrombose ou d’une fissure : elle ne se réintègre pas (c’est un **prolapsus hémorroïdaire** interne qu’on réintègre)."
+      },
+      "lessonLinks": [
+        "procto-lesions"
+      ]
     }
   ]
 }

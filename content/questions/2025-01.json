@@ -1830,6 +1830,139 @@
       "lessonLinks": [
         "panc-cancer"
       ]
+    },
+    {
+      "id": "DIGEST-2025-01-GASTRO-QCM-004",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "suppurations",
+      "tags": [
+        "abcès anal",
+        "pecten",
+        "marisques",
+        "hémorroïdes"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "une fausse :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ulcération du pecten peut-être un cancer épidermoide, lésion idiopathique ou fissure anale"
+        },
+        {
+          "key": "B",
+          "text": "abcès anal marginal est diagnostiqué par CT scan pelvien",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "maladie hémorroïdaire est majoritairement traitée médicalement"
+        },
+        {
+          "key": "D",
+          "text": "douleur anale provient de la zone du pecten du canal anal"
+        },
+        {
+          "key": "E",
+          "text": "les marisques sont associés à une fissure anale chroniques ou épisodes thrombose hémorroïde"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 2,
+          "section": "Janvier 2025 — Dewit",
+          "originalNumber": "10"
+        }
+      ],
+      "hints": [
+        "Un abcès marginal se voit et se palpe.",
+        "Faut-il une imagerie pour un abcès superficiel ?",
+        "Le pecten est innervé par des nerfs somatiques."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le diagnostic d’un abcès **marginal** est **clinique** (inspection, palpation) ; l’imagerie (IRM pelvienne, échographie endo-anale) n’est utile que pour les abcès profonds ou les fistules complexes. La zone sensible du canal anal est le **pecten** (sous la ligne pectinée)."
+      },
+      "lessonLinks": [
+        "procto-suppurations",
+        "procto-lesions"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-GASTRO-QCM-005",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "hemorroides",
+      "tags": [
+        "hématome péri-anal",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Jeune homme 25 ans qui vient pour douleur anus depuis 2j suit à rapport sexuel, douleur survenue 1h après et continue qui a diminuée, prend du paracétamol, tuméfaction bleuâtre près de l’anus, diagnostic ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fissure"
+        },
+        {
+          "key": "B",
+          "text": "Hématome péri anal",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Syphylis"
+        },
+        {
+          "key": "D",
+          "text": "Herpès"
+        },
+        {
+          "key": "E",
+          "text": "Hémorroïde étranglé"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Le rapport sexuel est un piège (IST) : la tuméfaction bleuâtre et la douleur décroissante orientent vers l’hématome."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 3,
+          "section": "Janvier 2025 — Dewit",
+          "originalNumber": "11"
+        }
+      ],
+      "duplicateGroup": "procto-hematome",
+      "hints": [
+        "Le contexte sexuel est-il déterminant ici ?",
+        "Couleur de la tuméfaction.",
+        "La douleur diminue."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Douleur brutale après un effort (ici un rapport), puis décroissante, avec **tuméfaction bleutée** : **hématome péri-anal**."
+      },
+      "lessonLinks": [
+        "procto-hemorroides"
+      ]
     }
   ]
 }

@@ -61,7 +61,7 @@ Un chapitre correspond à **un organe ou un grand ensemble physiopathologique** 
 | 3 | `grele` | Intestin grêle | intégré (49 questions, 5 leçons) |
 | 4 | `mici` | MICI | intégré (44 questions, 5 leçons) |
 | 5 | `colon` | Côlon et rectum | intégré (68 questions, 5 leçons) |
-| 6 | `procto` | Proctologie | à intégrer |
+| 6 | `procto` | Anus et proctologie | intégré (15 questions, 4 leçons) |
 | 7 | `biliaire` | Voies biliaires | intégré (49 questions, 5 leçons) |
 | 8 | `pancreas` | Pancréas | intégré (44 questions, 4 leçons) |
 | 9 | `foie` | Foie | à intégrer |
@@ -169,6 +169,19 @@ Les questions Crohn de la partie « Intestin grêle » de la section Dewit sont 
 | `kystiques` | Tumeurs kystiques et TIPMP |
 
 La question pédiatrique sur la mucoviscidose (stéatorrhée du nourrisson) n’est pas rangée ici : elle ira dans le chapitre Pédiatrie (règle adulte / pédiatrie). Une question de pharmacologie (acide ursodésoxycholique) qui cite la pancréatite seulement comme distracteur ira dans Pharmacologie.
+
+**Anus et proctologie**
+
+| `id` | Titre |
+|---|---|
+| `hemorroides` | Maladie hémorroïdaire, hématome péri-anal, marisques |
+| `fissure` | Fissure anale |
+| `suppurations` | Abcès et fistules anales |
+| `lesions` | Lésions du pecten, IST et cancer de l’anus |
+
+**Décision (titre du chapitre)** : le chapitre s’appelait « Proctologie » ; à l’usage, ce titre n’a pas été reconnu comme le chapitre de l’anus. Il est renommé **« Anus et proctologie »** (l’`id` `procto` ne change pas, pour garder les liens et la progression). Règle à garder pour ENDOCRINO ACADEMY : un titre de chapitre nomme l’**organe** avant la spécialité.
+
+Les rectorragies « attribuées aux hémorroïdes » restent dans Côlon et rectum (elles se résolvent par la coloscopie) ; les anémies « dues aux hémorroïdes » restent dans Intestin grêle (carences) ; les fissures de l’enfant iront dans Pédiatrie.
 
 Les questions de chirurgie hépato-bilio-pancréatique de l’ancien titulaire (section BERTRAND) sont dans un fichier source dédié (`nd-bertrand.json`), marquées `formerTeacher`. Seules les questions biliaires y sont pour l’instant ; les questions pancréas et foie de la même section rejoindront ce fichier avec leurs chapitres.
 

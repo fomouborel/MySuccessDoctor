@@ -3009,6 +3009,70 @@
       "lessonLinks": [
         "colon-rectum"
       ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-048",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "procto",
+      "subchapter": "suppurations",
+      "tags": [
+        "fistule anale",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Un jeune homme avec écoulement anal malodorant et avec du pus, il a déjà eu ça il y a un an",
+      "options": [
+        {
+          "key": "A",
+          "text": "fissure anale"
+        },
+        {
+          "key": "B",
+          "text": "fistule anale",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "RCUH"
+        },
+        {
+          "key": "D",
+          "text": "tumeur"
+        },
+        {
+          "key": "E",
+          "text": "prolapsus"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 81,
+          "section": "KARTHEUSER",
+          "originalNumber": "1"
+        }
+      ],
+      "hints": [
+        "Écoulement purulent chronique ou récidivant.",
+        "Il a probablement eu un abcès il y a un an.",
+        "Un trajet relie le canal anal à la peau."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Fistule anale** : trajet entre une **crypte** du canal anal (orifice interne) et la peau périnéale (orifice externe), séquelle d’un **abcès** cryptoglandulaire. Écoulement purulent intermittent. Penser au **Crohn** si complexe ou récidivante. Traitement chirurgical (mise à plat si fistule basse, séton si elle traverse une grande partie du sphincter)."
+      },
+      "lessonLinks": [
+        "procto-suppurations"
+      ]
     }
   ]
 }

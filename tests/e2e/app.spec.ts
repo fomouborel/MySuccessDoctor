@@ -253,3 +253,12 @@ test('Pancréas : élastase fécale sous Créon et question contestée', async (
   await page.getByRole('button', { name: 'Valider ma réponse' }).click();
   await expect(page.getByText(/Pas de correction de référence/)).toBeVisible();
 });
+
+test('Anus et proctologie : chapitre renommé et question sur la fissure anale', async ({ page }) => {
+  await go(page, '/question/DIGEST-ND-GASTRO-QCM-066');
+  await page.getByRole('button', { name: /^A\. Le traitement consiste en une pommade/ }).click();
+  await page.getByRole('button', { name: 'Valider ma réponse' }).click();
+  await expect(page.getByText('✅ Bonne réponse')).toBeVisible();
+  await go(page, '/');
+  await expect(page.getByText('Anus et proctologie').first()).toBeVisible();
+});

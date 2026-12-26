@@ -2615,6 +2615,65 @@
       "lessonLinks": [
         "panc-aigue"
       ]
+    },
+    {
+      "id": "DIGEST-2023-01-GASTRO-QROC-006",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "GASTRO",
+      "chapter": "procto",
+      "subchapter": "suppurations",
+      "tags": [
+        "abcès anal",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Homme de 50 ans et plus, avec douleur anal continue et douleur quand il est assis ….. Lors de l' examen clinique, on voit une tuméfaction mal définie a 3-4cm de la marge anale.",
+      "stemNote": "Numéro incertain (« pas sûre que ce soit la 8 »).",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse issue d’un vote (« abcès marginal +1 »).",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 31,
+          "section": "Janvier 2023 — QROC",
+          "originalNumber": "8"
+        }
+      ],
+      "duplicateGroup": "procto-abces",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Abcès marginal (abcès anal)"
+        ],
+        "keywords": [
+          "abcès",
+          "douleur continue",
+          "incision-drainage"
+        ],
+        "optional": [
+          "Incision-drainage chirurgical en urgence"
+        ],
+        "majorErrors": [
+          "Hémorroïdes"
+        ],
+        "exampleAnswer": "Un abcès marginal de l’anus, à inciser et drainer en urgence."
+      },
+      "hints": [
+        "Douleur continue.",
+        "Tuméfaction proche de la marge.",
+        "Collection purulente."
+      ],
+      "lessonLinks": [
+        "procto-suppurations"
+      ]
     }
   ]
 }

@@ -7799,6 +7799,600 @@
       "lessonLinks": [
         "panc-chronique"
       ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-065",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "hemorroides",
+      "tags": [
+        "hématome péri-anal",
+        "douleur anale",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Un homme avec une douleur de l'anus apparue d'un coup depuis quelques jours, gêné par la position assise. Aspect bleuté de la marge anale à l'examen.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fissure anale",
+          "note": "douleur ++ à la défécation (+ brûlure, rectorragies), douleur en 3 temps",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Abcès anal",
+          "note": "douleur crescendo et constante, tuméfaction, signes inflammatoires, fièvre, dysurie réflexe, douleur à la marche et en s’asseyant",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Hématome péri-anal",
+          "expected": true,
+          "note": "douleur decrescendo, aspect bleuté ; hémorroïde interne : pas de douleur sauf procidence étranglée",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "?"
+        },
+        {
+          "key": "E",
+          "text": "?"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 59,
+          "section": "DEWIT — Anus",
+          "originalNumber": "64"
+        }
+      ],
+      "duplicateGroup": "procto-hematome",
+      "hints": [
+        "Début brutal, puis la douleur diminue-t-elle ou augmente-t-elle ?",
+        "Quelle couleur a un caillot sous la peau ?",
+        "Comparez avec l’abcès (douleur croissante, inflammation)."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Hématome péri-anal** (thrombose hémorroïdaire externe) : douleur **brutale** (souvent après un effort, un rapport, une diarrhée ou une constipation), puis **décroissante** ; tuméfaction **bleutée**, dure, de la marge anale. Traitement : antalgiques, laxatifs, AINS courts ; incision ou excision si très douloureux et récent."
+      },
+      "lessonLinks": [
+        "procto-hemorroides"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-066",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "fissure",
+      "tags": [
+        "fissure anale",
+        "traitement"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "A propos de la fissure anale (1 proposition fausse)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Le traitement consiste en une pommade avec bêta-bloquants",
+          "expected": true,
+          "note": "dérivés nitrés, anticalciques ou toxine botulique (= léiomyotomie médicale)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Elle est due à une hypertonie",
+          "note": "oui, du sphincter anal interne ; vascularisation moindre en postérieur et antérieur (latérale : penser Crohn) → mauvaise cicatrisation",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "est le plus souvent unique",
+          "note": "si multiple, se méfier d’un Crohn",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "donne une D+ rythmée par la défécation",
+          "note": "oui, douleur en 3 temps (intense à la défécation, accalmie, puis reprise)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Peut se compliquer par un abcès",
+          "note": "abcès rétro-fissuraire : résection + léiomyotomie",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Question très récurrente sur la fissure anale idiopathique."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 59,
+          "section": "DEWIT — Anus",
+          "originalNumber": "65"
+        }
+      ],
+      "duplicateGroup": "procto-fissure-traitement",
+      "hints": [
+        "Le traitement vise à relâcher le sphincter interne.",
+        "Quelles molécules relâchent un muscle lisse ?",
+        "Les bêta-bloquants topiques s’utilisent dans quel autre domaine ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Fissure anale idiopathique : traitement de la constipation, antalgiques, **topiques relaxants du sphincter interne** : **dérivés nitrés** (trinitrine) ou **inhibiteurs calciques** (diltiazem) ; **toxine botulique** ; en cas d’échec ou de fissure chronique : **léiomyotomie latérale interne** ou fissurectomie."
+      },
+      "lessonLinks": [
+        "procto-fissure"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-067",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "suppurations",
+      "tags": [
+        "abcès anal",
+        "douleur anale",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Patient 55 ans, fumeur présente douleurs niveau anal depuis 48 heures. Ne cède plus au paracétamol comme au début et la douleur est continue. Position assise inconfortable. Exam clinique : tuméfaction sensible à la palpation à proximité de la marge anale. Quel diagnostic le plus probable",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hématome péri-anal ou thrombose hémorroïdaire externe",
+          "note": "douleur decrescendo, aspect bleuté",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Fissure anale",
+          "note": "douleur rythmée par la défécation",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Carcinome épidermoïde de l’anus"
+        },
+        {
+          "key": "D",
+          "text": "Condylome",
+          "note": "lésions particulières, pas une tuméfaction proche de la marge",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Abcès anal",
+          "expected": true,
+          "note": "se collecte progressivement, donc douleur crescendo ; proche de la marge = abcès marginal (rouge, chaud, gonflé, douloureux)",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 59,
+          "section": "DEWIT — Anus",
+          "originalNumber": "66"
+        }
+      ],
+      "duplicateGroup": "procto-abces",
+      "hints": [
+        "La douleur augmente-t-elle ou diminue-t-elle ?",
+        "Elle ne cède plus aux antalgiques et ne dépend pas de la défécation.",
+        "Une collection qui se forme…"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Abcès anal** : douleur **continue, croissante**, insomniante, non rythmée par les selles, tuméfaction inflammatoire de la marge ± fièvre. Traitement : **incision-drainage chirurgical en urgence** (les antibiotiques seuls ne suffisent pas). Le diagnostic est **clinique** (l’imagerie — IRM ou échographie endo-anale — est réservée aux abcès profonds)."
+      },
+      "lessonLinks": [
+        "procto-suppurations"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-038",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "fissure",
+      "tags": [
+        "fissure anale idiopathique"
+      ],
+      "difficulty": 1,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "À propos de la fissure anale idiopathique, lesquelles sont vraies (2 réponses)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Elle provoque de la douleur quand le patient s'assoit",
+          "note": "à la défécation ; la douleur en s’asseyant évoque plutôt un abcès marginal ou un hématome péri-anal",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Traitement est une crème à base de dérivés anti-calciques",
+          "expected": true,
+          "note": "oui, ou dérivés nitrés ou toxine botulique",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "elle est due à une hypotonie du muscle",
+          "note": "hypertonie du sphincter anal interne",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "Elle peut se compliquer d'un abcès",
+          "expected": true,
+          "note": "abcès rétro-fissuraire",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Elle est le plus souvent antérieure",
+          "note": "postérieure le plus souvent, parfois antérieure",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 59,
+          "section": "DEWIT — Anus",
+          "originalNumber": "67"
+        }
+      ],
+      "duplicateGroup": "procto-fissure-traitement",
+      "hints": [
+        "Hypertonie ou hypotonie du sphincter interne ?",
+        "Quelle est la localisation la plus fréquente ?",
+        "Une fissure peut s’infecter."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Fissure idiopathique : **postérieure** (90 %), parfois antérieure (femme) ; **hypertonie** du sphincter interne ; douleur à la défécation ; complication : **abcès rétro-fissuraire** ; traitement : laxatifs, anticalciques ou dérivés nitrés topiques."
+      },
+      "lessonLinks": [
+        "procto-fissure"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-068",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "lesions",
+      "tags": [
+        "HPV",
+        "IST",
+        "hémorroïdes",
+        "cancer de l’anus"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Choisissez la réponse fausse",
+      "options": [
+        {
+          "key": "A",
+          "text": "HPV 6 et 11 pro oncogène",
+          "expected": true,
+          "note": "6 et 11 = les plus fréquents (condylomes), mais les oncogènes sont surtout 16 et 18",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Traitement empirique d’IST = doxycycline et ceftriaxone",
+          "note": "oui, pendant 2 semaines",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Traitement d’hémorroïdes est chirurgical dans 10% à 20% des cas environs",
+          "note": "oui ; conservateur 50 %, instrumental / endoscopique 25–30 %",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "DD ulcération anale : syphilis, Crohn et FAI (fissure anale idiopathique)",
+          "note": "+ herpès",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Traitement du carcinome épidermoïde anal = radiothérapie"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 60,
+          "section": "DEWIT — Anus",
+          "originalNumber": "68"
+        }
+      ],
+      "hints": [
+        "Distinguez HPV « bas risque » et « haut risque ».",
+        "Quels types donnent les condylomes ?",
+        "Quels types sont présents dans les cancers du col et de l’anus ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "HPV **6 et 11** : **bas risque**, condylomes ; HPV **16 et 18** : **haut risque** oncogène (carcinome épidermoïde de l’anus et du col). Traitement probabiliste d’une proctite d’IST : ceftriaxone (gonocoque) + doxycycline (chlamydia). Carcinome épidermoïde anal : **radio-chimiothérapie** (5-FU / mitomycine) ; l’amputation abdomino-périnéale est réservée aux échecs."
+      },
+      "lessonLinks": [
+        "procto-lesions"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-039",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "fissure",
+      "tags": [
+        "fissure anale"
+      ],
+      "difficulty": 1,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Concernant la fissure anale, quelles sont les deux fausses propositions ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Elle est caractérisée par une hypertonie basale",
+          "note": "oui, du sphincter anal interne",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "La douleur est continue et augmente en fin de journée",
+          "expected": true,
+          "note": "douleur en 3 temps : intense à la défécation, accalmie, puis reprise",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Peut se traiter avec des pommades anti-calciques et de dérivés nitrés"
+        },
+        {
+          "key": "D",
+          "text": "Ne se présente généralement pas en postérieur",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Elle peut se compliquer d’un abcès"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 60,
+          "section": "DEWIT — Anus",
+          "originalNumber": "69"
+        }
+      ],
+      "duplicateGroup": "procto-fissure-traitement",
+      "hints": [
+        "Il faut cocher les deux FAUSSES.",
+        "Comment évolue la douleur autour d’une selle ?",
+        "Localisation la plus fréquente ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Douleur **rythmée par la défécation** (en 3 temps), fissure le plus souvent **postérieure**."
+      },
+      "lessonLinks": [
+        "procto-fissure"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-COMB-003",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "fissure",
+      "tags": [
+        "fissure anale",
+        "Crohn",
+        "marisque",
+        "pecten"
+      ],
+      "difficulty": 3,
+      "type": "count",
+      "countOf": "true",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "expectedChoice": "4",
+      "stem": "Parmi les affirmations suivantes concernant la fissure anale, combien sont VRAIES?",
+      "stemNote": "Choix retranscrits : A = 1, B = 2, C = 3, D = 4, E = 5.",
+      "statements": [
+        {
+          "key": "1",
+          "text": "La fissure anale peut se compliquer d’abcès",
+          "expected": true,
+          "note": "oui (annotation verte)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "2",
+          "text": "La fissure anale se trouve habituellement en postérieur, ou en antérieur",
+          "expected": true,
+          "note": "oui (annotation verte)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "3",
+          "text": "La fissure anale peut être la seule manifestation de la maladie de Crohn",
+          "expected": true,
+          "note": "oui (annotation verte)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "4",
+          "text": "La marisque « sentinelle » peut accompagner la fissure anale et est un signe de chronicité de l’infection",
+          "expected": false,
+          "note": "non : c’est une cicatrice ; la fissure n’est pas une « infection » (annotation verte)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "5",
+          "text": "Le diagnostic différentiel des ulcérations du pecten sont le cancer épidermoïde, les ulcérations syphilliques et la fissure anale idiopathique",
+          "expected": true,
+          "note": "« pas sûr pour le cancer épidermoïde, plutôt induration »",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 60,
+          "section": "DEWIT — Anus",
+          "originalNumber": "70"
+        }
+      ],
+      "hints": [
+        "Évaluez chaque affirmation, puis comptez.",
+        "Le mot « infection » est-il approprié pour une fissure ?",
+        "Le Crohn peut-il ne se manifester qu’à l’anus ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Vraies : 1, 2, 3 et 5. La **marisque sentinelle** (et la papille hypertrophique) signent une fissure **chronique**, mais une fissure n’est pas une infection : la proposition 4 est fausse par sa formulation. Réponse : **4**."
+      },
+      "lessonLinks": [
+        "procto-fissure",
+        "procto-lesions"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QROC-017",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "suppurations",
+      "tags": [
+        "abcès anal",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Homme de 50 ans et plus, avec douleur anal continue et douleur quand il est assis (?)….. Lors de l' examen clinique, on voit une tuméfaction mal définie a 3-4cm de la marge anale.",
+      "stemNote": "Question posée en QROC (diagnostic attendu).",
+      "answerStatus": "inferred",
+      "answerNote": "Pas de réponse dans cette occurrence ; déduite de la même question de janvier 2023 (« abcès marginal », +1).",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 111,
+          "section": "QROC — DEWIT",
+          "originalNumber": "4"
+        }
+      ],
+      "duplicateGroup": "procto-abces",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Abcès anal (marginal / ischio-anal)"
+        ],
+        "keywords": [
+          "abcès",
+          "douleur continue",
+          "tuméfaction",
+          "incision-drainage"
+        ],
+        "optional": [
+          "Traitement : incision et drainage chirurgical en urgence",
+          "Rechercher une fistule associée (origine cryptoglandulaire)"
+        ],
+        "majorErrors": [
+          "Hémorroïdes",
+          "Antibiotiques seuls"
+        ],
+        "exampleAnswer": "Un abcès anal (marginal ou ischio-anal) : douleur continue, insomniante, aggravée en position assise, tuméfaction proche de la marge ; il faut l’inciser et le drainer chirurgicalement en urgence."
+      },
+      "hints": [
+        "Douleur continue, non rythmée par les selles.",
+        "Tuméfaction à quelques cm de la marge.",
+        "Que contient-elle probablement ?"
+      ],
+      "lessonLinks": [
+        "procto-suppurations"
+      ]
     }
   ]
 }

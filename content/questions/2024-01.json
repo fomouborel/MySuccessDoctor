@@ -2111,6 +2111,66 @@
       "lessonLinks": [
         "panc-aigue"
       ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-QROC-004",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "suppurations",
+      "tags": [
+        "abcès rétro-fissuraire",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Patient de 35 ans avec douleurs anales (?) croissantes et persistantes. Accompagnées d’un suintement sanguinolent qui était déjà présent avant (mais pas la douleur). Au TR on sent une tuméfaction sensible mais pas de douleur au niveau du canal anal. La gène était aussi déjà présente (?) et disparassait spontanément ou par pression exercée sur l’anus (un truc du genre).\nDiagnostic ?",
+      "answerStatus": "proposed",
+      "answerNote": "Votes partagés (« maladie hémorroïdaire ? » +1 +1 +1, « plutôt abcès » +1), puis réponse écrite en rouge : « C’était un abcès anal rétrofissuraire ».",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 13,
+          "section": "Janvier 2024 — QROC Dewit",
+          "originalNumber": "(QROC 3)"
+        }
+      ],
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Abcès anal rétro-fissuraire (complication d’une fissure)"
+        ],
+        "keywords": [
+          "abcès",
+          "fissure",
+          "douleur croissante",
+          "drainage"
+        ],
+        "optional": [
+          "Traitement : drainage chirurgical + traitement de la fissure (fissurectomie, léiomyotomie)"
+        ],
+        "majorErrors": [
+          "Maladie hémorroïdaire simple"
+        ],
+        "exampleAnswer": "Un abcès anal rétro-fissuraire : douleur devenue continue et croissante, tuméfaction sensible, sur une fissure ancienne (suintement sanguinolent) ; drainage chirurgical et traitement de la fissure."
+      },
+      "hints": [
+        "La douleur est nouvelle et croissante.",
+        "Un suintement ancien précédait.",
+        "Complication d’une lésion anale fréquente."
+      ],
+      "lessonLinks": [
+        "procto-suppurations",
+        "procto-fissure"
+      ]
     }
   ]
 }

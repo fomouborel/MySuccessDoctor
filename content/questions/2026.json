@@ -2110,6 +2110,69 @@
       "lessonLinks": [
         "panc-aigue"
       ]
+    },
+    {
+      "id": "DIGEST-2026-01-GASTRO-QROC-005",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "procto",
+      "subchapter": "fissure",
+      "tags": [
+        "fissure anale",
+        "hémorroïdes",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Femme (âge ?) qui présente des douleurs à l’anus quand elle défèque, un peu de sang quand elle s’essuie. Gêne quand elle est assise la journée. Pas d’antécédents particuliers hormis une constipation récente.",
+      "stemNote": "Diagnostic attendu. D’après un étudiant, l’énoncé parlait plutôt d’une « gêne constante dans la journée rythmée par les défécations ».",
+      "answerStatus": "disputed",
+      "answerNote": "Le texte rouge commence par « Maladie hémorroïdaire » puis se corrige : « j’aurais plutôt dit fissure anale ? oui fissure anale, parce que dans la question c’était plutôt gêne constante dans la journée rythmée par les défécations ». Une douleur à la défécation avec un peu de sang au papier, après une constipation, oriente vers une fissure anale.",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 9,
+          "section": "Janvier 2026 — QROC Dewit",
+          "originalNumber": "4"
+        }
+      ],
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Fissure anale (idiopathique)"
+        ],
+        "keywords": [
+          "douleur rythmée par la défécation",
+          "constipation",
+          "sang au papier",
+          "fissure postérieure"
+        ],
+        "optional": [
+          "Diagnostic par l’inspection en déplissant la marge anale",
+          "Traitement : laxatifs, topiques (anticalciques, dérivés nitrés)"
+        ],
+        "majorErrors": [
+          "Hémorroïdes sans évoquer la fissure (la maladie hémorroïdaire saigne mais fait rarement mal)"
+        ],
+        "exampleAnswer": "Une fissure anale : douleur déclenchée par la défécation et qui persiste ensuite, avec un peu de sang rouge au papier, favorisée par une constipation récente."
+      },
+      "hints": [
+        "Douleur liée aux selles.",
+        "Saignement minime au papier.",
+        "Facteur déclenchant : constipation."
+      ],
+      "lessonLinks": [
+        "procto-fissure",
+        "procto-hemorroides"
+      ]
     }
   ]
 }

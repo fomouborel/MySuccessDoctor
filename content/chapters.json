@@ -308,12 +308,54 @@
   },
   {
     "id": "procto",
-    "title": "Proctologie",
-    "short": "Fissure, abcès, hémorroïdes, fistule",
+    "title": "Anus et proctologie",
+    "short": "Douleur anale, hémorroïdes et hématome péri-anal, fissure, abcès et fistules, lésions du pecten, IST et cancer de l’anus",
     "icon": "🎯",
-    "status": "pending",
-    "subchapters": [],
-    "lessons": []
+    "status": "available",
+    "subchapters": [
+      {
+        "id": "hemorroides",
+        "title": "Maladie hémorroïdaire, hématome péri-anal, marisques"
+      },
+      {
+        "id": "fissure",
+        "title": "Fissure anale"
+      },
+      {
+        "id": "suppurations",
+        "title": "Abcès et fistules anales"
+      },
+      {
+        "id": "lesions",
+        "title": "Lésions du pecten, IST et cancer de l’anus"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "procto-hemorroides",
+        "title": "Douleur anale, hémorroïdes et hématome péri-anal",
+        "file": "procto/01-hemorroides.md",
+        "minutes": 10
+      },
+      {
+        "id": "procto-fissure",
+        "title": "Fissure anale",
+        "file": "procto/02-fissure.md",
+        "minutes": 6
+      },
+      {
+        "id": "procto-suppurations",
+        "title": "Abcès et fistules anales",
+        "file": "procto/03-suppurations.md",
+        "minutes": 6
+      },
+      {
+        "id": "procto-lesions",
+        "title": "Lésions du pecten, IST et cancer de l’anus",
+        "file": "procto/04-lesions.md",
+        "minutes": 7
+      }
+    ]
   },
   {
     "id": "biliaire",
