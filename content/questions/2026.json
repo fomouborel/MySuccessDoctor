@@ -1640,6 +1640,212 @@
       "lessonLinks": [
         "colon-sii"
       ]
+    },
+    {
+      "id": "DIGEST-2026-01-GASTRO-COMB-004",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "csp",
+      "tags": [
+        "CSP",
+        "AUDC",
+        "transplantation"
+      ],
+      "difficulty": 3,
+      "type": "count",
+      "countOf": "true",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "stem": "A propos de la cholangite sclérosante primitive (combien de réponses vraies) :",
+      "stemNote": "Seule la proposition d est marquée ; le nombre attendu n’est pas indiqué et les choix ne sont pas retranscrits.",
+      "statements": [
+        {
+          "key": "a",
+          "text": "L’AUDC fait partie du traitement et permet d’améliorer l’espérance de vie."
+        },
+        {
+          "key": "b",
+          "text": "Les CS sont à prescrire en première intention (puis autre immunosuppresseur si dépendance aux CS)"
+        },
+        {
+          "key": "c",
+          "text": "La CSP est à rechercher systématiquement en cas de MICI"
+        },
+        {
+          "key": "d",
+          "text": "La CSP peut récidiver sur transplantation hépatique",
+          "note": "marquée en rouge",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "e",
+          "text": "L’ERCP est indiqué pour enlever des calculs sur une CSP compliqué"
+        },
+        {
+          "key": "f",
+          "text": "Le cholangiocarcinome est une complication qui survient 8 à 10 ans après le diagnostic"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 3,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "9"
+        }
+      ],
+      "duplicateGroup": "bil-csp-recidive-greffe",
+      "hints": [
+        "L’acide ursodésoxycholique améliore-t-il la survie dans la CSP (et non dans la CBP) ?",
+        "Les corticoïdes sont-ils efficaces ?",
+        "Quel est le rôle de la CPRE dans la CSP ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire.** a : faux (l’AUDC améliore les tests hépatiques mais pas la survie dans la CSP ; c’est dans la **CBP** qu’il est efficace). b : faux (corticoïdes inefficaces). c : discutable (on surveille la biologie hépatique des MICI ; l’IRM seulement si cholestase). d : **vrai** (seule proposition marquée). e : **vrai** (CPRE thérapeutique : extraction de calculs, dilatation d’une sténose dominante, brossages). f : faux selon Dewit. Soit probablement **2** vraies (d et e)."
+      },
+      "lessonLinks": [
+        "bil-csp"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-GASTRO-QROC-004",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "lithiase",
+      "tags": [
+        "LPAC",
+        "lithiase récidivante",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Femme de 32 ans qui se plaint de douleurs à l’hypochondre droit, souvent la nuit après repas gras. Épisodes qui récidivent malgré cholécystectomie et qui récidivent à la grossesse. Sa mère s’est fait opérer aussi pour lithiase récidivantes à un jeune âge (30 ans ?). Pas d’autres ATCD. A l’examen clinique, sensibilité à l’hypochondre droit mais rien d’autre. Quel est le diagnostic à évoquer ?",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Réponse notée par le retranscripteur, sans marquage rouge."
+      ],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 9,
+          "section": "Janvier 2026 — QROC Dewit",
+          "originalNumber": "5"
+        }
+      ],
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Syndrome LPAC (Low Phospholipid-Associated Cholelithiasis)"
+        ],
+        "keywords": [
+          "LPAC",
+          "ABCB4",
+          "lithiase intra-hépatique",
+          "récidive après cholécystectomie"
+        ],
+        "optional": [
+          "Critères : premiers symptômes avant 40 ans, récidive après cholécystectomie, microlithiases / sludge intra-hépatiques (« queues de comète » à l’échographie), antécédents familiaux",
+          "Mutation du gène ABCB4 (MDR3)",
+          "Traitement : acide ursodésoxycholique"
+        ],
+        "majorErrors": [
+          "Simple calcul résiduel sans évoquer le caractère génétique et récidivant"
+        ],
+        "exampleAnswer": "Un syndrome LPAC : lithiase biliaire récidivante (y compris après cholécystectomie), débutant avant 40 ans, favorisée par la grossesse, avec histoire familiale, liée à un déficit en phospholipides biliaires (gène ABCB4) ; traitement par acide ursodésoxycholique."
+      },
+      "hints": [
+        "Les symptômes persistent après l’ablation de la vésicule.",
+        "Patiente jeune, histoire familiale.",
+        "Un acronyme anglais de 4 lettres."
+      ],
+      "lessonLinks": [
+        "bil-lithiase"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-08-GASTRO-QROC-004",
+      "revision": 1,
+      "session": "2026-08",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "angiocholite",
+      "tags": [
+        "angiocholite",
+        "anatomie",
+        "schéma"
+      ],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Faire un schéma anatomique pouvant expliquer la localisation de l’angiocholite, symptômes et trois causes possibles",
+      "stemNote": "Question à schéma : dans l’application, décrivez le schéma par écrit (voies biliaires intra- et extra-hépatiques, vésicule, canal cystique, cholédoque, ampoule de Vater, pancréas, duodénum).",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "aug2026",
+          "page": 1,
+          "section": "Août 2026 — Dewit",
+          "originalNumber": "4"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Schéma : obstacle sur la voie biliaire principale (cholédoque, souvent au niveau de l’ampoule), infection de la bile en amont",
+          "Symptômes : douleur de l’hypochondre droit, fièvre avec frissons, ictère (triade de Charcot)",
+          "Trois causes : lithiase du cholédoque, tumeur (pancréas, ampoule, cholangiocarcinome), sténose biliaire (post-opératoire, CSP) ou prothèse obstruée / geste endoscopique"
+        ],
+        "keywords": [
+          "cholédoque",
+          "obstacle",
+          "triade de Charcot",
+          "lithiase",
+          "tumeur",
+          "sténose"
+        ],
+        "optional": [
+          "Parasites (ascaris, douve)",
+          "Formes graves : confusion, choc (pentade de Reynolds)"
+        ],
+        "majorErrors": [
+          "Situer l’angiocholite dans la vésicule (= cholécystite)"
+        ],
+        "exampleAnswer": "L’angiocholite est une infection de la bile en amont d’un obstacle de la voie biliaire principale (cholédoque, souvent au niveau de l’ampoule de Vater). Elle se manifeste par une douleur de l’hypochondre droit, une fièvre avec frissons et un ictère (triade de Charcot). Causes : lithiase du cholédoque (la plus fréquente), tumeur (tête du pancréas, ampullome, cholangiocarcinome), sténose biliaire bénigne ou prothèse obstruée."
+      },
+      "hints": [
+        "Où se situe l’obstacle : vésicule ou voie biliaire principale ?",
+        "Trois symptômes classiques.",
+        "Pensez lithiase, tumeur, sténose."
+      ],
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
     }
   ]
 }

@@ -330,6 +330,68 @@
       "lessonLinks": [
         "mici-diagnostic"
       ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QROC-002",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "teacher": "Danse",
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "cholécystite",
+        "échographie"
+      ],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "examen à faire pour la cholécystite aiguë?",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 122,
+          "section": "QROC — Radio",
+          "originalNumber": "91"
+        },
+        {
+          "file": "qroc-nc",
+          "page": 5,
+          "section": "Imagerie Danse",
+          "originalNumber": "91"
+        }
+      ],
+      "duplicateGroup": "bil-cholecystite-echo",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Échographie abdominale"
+        ],
+        "keywords": [
+          "échographie",
+          "Murphy échographique",
+          "paroi épaissie",
+          "calcul"
+        ],
+        "optional": [
+          "Signes : calcul enclavé, paroi > 3–4 mm feuilletée, Murphy échographique, épanchement péri-vésiculaire, distension"
+        ],
+        "majorErrors": [
+          "Scanner en première intention"
+        ],
+        "exampleAnswer": "Une échographie abdominale : examen de référence (calcul, paroi épaissie feuilletée, Murphy échographique, liquide péri-vésiculaire)."
+      },
+      "hints": [
+        "Examen non irradiant, disponible partout.",
+        "Il voit très bien les calculs vésiculaires.",
+        "On peut y rechercher un Murphy « échographique »."
+      ],
+      "lessonLinks": [
+        "bil-cholecystite"
+      ]
     }
   ]
 }

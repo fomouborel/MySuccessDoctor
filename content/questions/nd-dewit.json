@@ -5659,6 +5659,1194 @@
       "lessonLinks": [
         "colon-colites"
       ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-028",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "lithiase",
+      "tags": [
+        "lithiase pigmentaire",
+        "facteurs de risque"
+      ],
+      "difficulty": 1,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "La lithiase pigmentaire est plus rare que la lithiase cholestérique. Celle-ci est favorisé par ces conditions (2 bonnes réponses) :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hypercholestérolémie",
+          "note": "lithiase cholestérique, obésité + régime hypercalorique",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Parasitose",
+          "expected": true,
+          "note": "ascaridiose ou distomatose",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Âge avancé",
+          "note": "pour les 2 types",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "Iléite terminale",
+          "note": "pour les 2 types, maladie de Crohn et cœliaque",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Hémolyse chronique",
+          "expected": true,
+          "note": "oui + cirrhose alcoolique, infection biliaire chronique et parasitose",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "NB des archives : facteurs favorisants des lithiases = âge, sexe féminin, obésité, contraception œstro-progestative, octréotide / fibrates, jeûne / chirurgie bariatrique, affections iléales."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 61,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "71"
+        }
+      ],
+      "duplicateGroup": "bil-lithiase-pigmentaire",
+      "hints": [
+        "Le pigment biliaire provient de la dégradation de quoi ?",
+        "Une destruction accrue des globules rouges produit beaucoup de bilirubine.",
+        "Une infection des voies biliaires favorise la précipitation des pigments."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Calculs **pigmentaires** (bilirubinate de calcium) : **hémolyse chronique** (drépanocytose, sphérocytose, valves cardiaques), **cirrhose**, **infections / parasitoses biliaires** (ascaris, douve). Calculs **cholestéroliques** (les plus fréquents) : femme, âge, obésité, œstrogènes, grossesse, amaigrissement rapide, iléite / résection iléale, fibrates."
+      },
+      "lessonLinks": [
+        "bil-lithiase"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-048",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "csp",
+      "tags": [
+        "CSP",
+        "cholangiocarcinome",
+        "colique biliaire",
+        "angiocholite"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Parmi les propositions suivantes, laquelle est fausse (une réponse):",
+      "options": [
+        {
+          "key": "A",
+          "text": "L’écho-endoscopie et la RMN sont les examens de référence dans le diagnostic de lithiase cholédocienne",
+          "note": "oui + écho",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Le cholangiocarcinome se situe fréquemment au niveau du hile hépatique",
+          "note": "péri-hilaire dans 60 à 70 % des cas (tumeur de Klatskin)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "La cholangite sclérosante touche préférentiellement la femme jeune (<40 ans)",
+          "expected": true,
+          "note": "2/3 hommes < 40 ans",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "En cas de lithiase cholédocienne, la prise en charge de l’angiocholite est plus urgente que la pancréatite",
+          "note": "angiocholite < 24 h (risque de sepsis), pancréatite 48 à 72 h",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "La “colique biliaire” survient surtout le soir et peut irradier vers l’épaule droite",
+          "note": "début de nuit, après le repas du soir ; cède spontanément en 2–4 h ; épigastre ou hypochondre droit, irradiation scapulaire droite",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 61,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "72"
+        }
+      ],
+      "duplicateGroup": "bil-csp-terrain",
+      "hints": [
+        "Une maladie auto-immune hépatique touche surtout les femmes, l’autre surtout les hommes.",
+        "La CSP est très liée à une MICI : laquelle, et chez qui ?",
+        "Comparez avec la cholangite biliaire primitive."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La **CSP** touche surtout l’**homme jeune** (≈ 2/3, 30–40 ans), associée à une **RCUH** dans ~2/3 des cas. C’est la **cholangite biliaire primitive** (CBP) qui touche la femme d’âge moyen. Les autres propositions sont exactes."
+      },
+      "lessonLinks": [
+        "bil-csp"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-049",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "csp",
+      "tags": [
+        "CSP",
+        "cholangiocarcinome"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Quelle est la complication la plus sévère de la cholangite sclérosante?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lithiase cholédocienne",
+          "note": "oui mais pas sévère",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Angiocholite"
+        },
+        {
+          "key": "C",
+          "text": "Pancréatite aigüe"
+        },
+        {
+          "key": "D",
+          "text": "Hépatocarcinome"
+        },
+        {
+          "key": "E",
+          "text": "Cholangiocarcinome",
+          "expected": true,
+          "note": "30–50 % des cas diagnostiqués dans l’année du diagnostic de CSP",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "NB des archives : autres complications : fatigue, prurit, maladie osseuse, stéatorrhée, sténoses / cholangites bactériennes, hypertension portale, dysplasie / cancer colique."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 61,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "73"
+        }
+      ],
+      "duplicateGroup": "bil-csp-complication",
+      "hints": [
+        "Quelle complication est cancéreuse et touche les voies biliaires elles-mêmes ?",
+        "La CSP est une maladie des canaux biliaires.",
+        "Quel cancer naît de l’épithélium biliaire ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La complication la plus grave de la CSP est le **cholangiocarcinome** (risque cumulé ~10–20 %, souvent dans les premières années après le diagnostic). Autres : cirrhose biliaire, angiocholites sur sténoses, **cancer colorectal** (si RCUH associée), cancer de la vésicule."
+      },
+      "lessonLinks": [
+        "bil-csp"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-050",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "csp",
+      "tags": [
+        "CSP",
+        "cholangiocarcinome"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Quelle est la complication la plus sévère de la cholangite sclérosante primitive ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cancer de la vessie",
+          "note": "rien à voir",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Cirrhose",
+          "note": "oui mais pas la plus sévère",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Cholangiocarcinome",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Hépatocarcinome"
+        },
+        {
+          "key": "E",
+          "text": "Angiocholite"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 61,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "74"
+        }
+      ],
+      "duplicateGroup": "bil-csp-complication",
+      "hints": [
+        "Question jumelle de la précédente.",
+        "Cancer des canaux biliaires.",
+        "Il complique les sténoses chroniques."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cholangiocarcinome."
+      },
+      "lessonLinks": [
+        "bil-csp"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-051",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "angiocholite",
+      "tags": [
+        "migration lithiasique",
+        "transaminases"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Signe clinique le plus sensible pour le diagnostic de migration d’un calcul cholédocien (1 bonne réponse)",
+      "stemNote": "Malgré « signe clinique », les propositions sont biologiques.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Augmentation phosphatase alcaline"
+        },
+        {
+          "key": "B",
+          "text": "Augmentation lipase"
+        },
+        {
+          "key": "C",
+          "text": "Augmentation leucocyte"
+        },
+        {
+          "key": "D",
+          "text": "augmentation transaminase",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Augmentation bilirubine direct"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Question posée au moins 3 fois (Dewit ×2, janvier 2022)."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 62,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "75"
+        }
+      ],
+      "duplicateGroup": "bil-migration-transaminases",
+      "hints": [
+        "Quel marqueur s’élève le plus vite et le plus fort lors d’une obstruction brutale ?",
+        "La cholestase biologique s’installe en quelques jours.",
+        "Une élévation transitoire, parfois très importante, dès les premières heures…"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La migration d’un calcul dans le cholédoque provoque une **cytolyse précoce et transitoire** (transaminases parfois > 10 N dans les premières heures), avant l’élévation des phosphatases alcalines, des GGT et de la bilirubine. Une lipase élevée signe une pancréatite biliaire associée."
+      },
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-029",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "tumeurs",
+      "tags": [
+        "cholangiocarcinome",
+        "cholécystite",
+        "IgG4"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Trouvez les 2 propositions fausses",
+      "options": [
+        {
+          "key": "A",
+          "text": "Une sténose biliaire dûe à une cholangite à IgG4 régresse sous corticoïdes",
+          "note": "oui, régression spectaculaire ; surtout voies extra-hépatiques, associée dans > 50 % des cas à une pancréatite auto-immune",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Le cholangiocarcinome siège souvent au niveau du cholédoque distal et favorise un ictère nu",
+          "expected": true,
+          "note": "plutôt péri-hilaire dans 60 à 70 % des cas ; ictère nu oui",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "?"
+        },
+        {
+          "key": "D",
+          "text": "Les examens les plus pertinents et sensibles pour les lithiases cholédociennes sont l’IRM et l’écho-endoscopie",
+          "note": "oui + écho",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Une cholécystite est une douleur de type colique hépatique ou colique biliaire qui se prolonge plus de 12 heures",
+          "expected": true,
+          "note": "plus de 6 h",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 62,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "76"
+        }
+      ],
+      "duplicateGroup": "bil-2-fausses-cholecystite-12h",
+      "hints": [
+        "Il faut cocher les deux FAUSSES.",
+        "Où siège le plus souvent le cholangiocarcinome ?",
+        "À partir de quelle durée une colique biliaire fait-elle évoquer une cholécystite ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le cholangiocarcinome est surtout **péri-hilaire** (tumeur de Klatskin, 60–70 %), puis distal et intra-hépatique. Une douleur biliaire prolongée **> 6 h** (et fébrile) fait évoquer une **cholécystite**. La cholangite à IgG4 régresse sous corticoïdes (≠ CSP)."
+      },
+      "lessonLinks": [
+        "bil-tumeurs",
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-052",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "csp",
+      "tags": [
+        "CSP",
+        "cholangiocarcinome"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Question sur la cholangite sclérosante, 1 fausse",
+      "options": [
+        {
+          "key": "A",
+          "text": "RMN examen de première intention pour le diagnostic de la cholangite sclérosante",
+          "note": "oui + ERCP",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Cholangite sclérosante dans la plupart des cas chez jeunes hommes <40 ans"
+        },
+        {
+          "key": "C",
+          "text": "Impose une recherche de maladie inflammatoire associée",
+          "note": "oui, RCUH dans 2/3 des cas",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "Le cholangiocarcinome atteint préférentiellement le hile hépatique",
+          "note": "60 à 70 % des cas, ou ampullaire",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Le risque de cholangiocarcinome est augmenté après 8 à 10 ans",
+          "expected": true,
+          "note": "30–50 % des cas diagnostiqués dans l’année, risque stable après 2 ans",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 62,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "77"
+        }
+      ],
+      "duplicateGroup": "bil-csp-8-10-ans",
+      "hints": [
+        "Une proposition concerne la chronologie du risque de cancer.",
+        "Le cancer est-il tardif ou souvent précoce dans la CSP ?",
+        "Comparez avec le risque de cancer colique des MICI (qui, lui, augmente après 8 ans)."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Dans la CSP, une part importante des cholangiocarcinomes est diagnostiquée **dès la première année** suivant le diagnostic (ils sont parfois révélateurs) ; le risque persiste ensuite (~1 %/an). Le « 8 à 10 ans » correspond au risque de **cancer colorectal** des MICI, d’où le piège."
+      },
+      "lessonLinks": [
+        "bil-csp"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-053",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "colique biliaire",
+        "cholécystite"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Quel est le facteur qui fera penser à une complication de colique biliaire?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Douleur depuis plus de 6h",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Hyperbilirubinémie"
+        },
+        {
+          "key": "C",
+          "text": "Elévation des transaminases"
+        },
+        {
+          "key": "D",
+          "text": "Elévation des Gamma-GT et des phosphatases alcalines"
+        },
+        {
+          "key": "E",
+          "text": "CRP augmentée"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Question posée au moins 3 fois."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 62,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "78"
+        }
+      ],
+      "duplicateGroup": "bil-colique-6h",
+      "hints": [
+        "Une colique biliaire simple cède en quelques heures.",
+        "Quel critère clinique simple fait suspecter une cholécystite ?",
+        "Pensez à la durée."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Une colique biliaire simple dure **moins de 6 h** et cède spontanément. Une douleur **> 6 h**, a fortiori avec fièvre, fait évoquer une complication (**cholécystite**, migration, pancréatite) ; la biologie précise ensuite le type de complication."
+      },
+      "lessonLinks": [
+        "bil-lithiase",
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-054",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "angiocholite",
+      "tags": [
+        "migration lithiasique",
+        "transaminases"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Lors de douleurs d’allure biliaire, quel est l’élément biologique le plus évocateur d’une migration lithiasique?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Elévation de la CRP"
+        },
+        {
+          "key": "B",
+          "text": "Elévation de l’urée"
+        },
+        {
+          "key": "C",
+          "text": "Elévation de la bilirubine"
+        },
+        {
+          "key": "D",
+          "text": "Elévation des enzymes de cholestase"
+        },
+        {
+          "key": "E",
+          "text": "Elévation des transaminases",
+          "expected": true,
+          "note": "migration > cholestase",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 62,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "79"
+        }
+      ],
+      "duplicateGroup": "bil-migration-transaminases",
+      "hints": [
+        "Question jumelle de la précédente sur la migration.",
+        "Marqueur précoce et transitoire.",
+        "Cytolyse ou cholestase ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Pic précoce et transitoire des **transaminases** lors de la migration."
+      },
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-030",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "csp",
+      "tags": [
+        "CSP",
+        "IgG4",
+        "cholangiocarcinome"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Concernant la cholangite sclérosante primitive, trouver les 2 réponses fausses :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cholangite sclérosante primitive touche le plus souvent des jeunes hommes (<40 ans)."
+        },
+        {
+          "key": "B",
+          "text": "Elle impose une recherche d’autres maladies inflammatoires associées."
+        },
+        {
+          "key": "C",
+          "text": "Le RMN est l’examen de première intention pour le diagnostic."
+        },
+        {
+          "key": "D",
+          "text": "La sténose régresse de façon spectaculaire sous corticoïdes.",
+          "expected": true,
+          "note": "c’est la cholangite à IgG4",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Le risque de cholangiocarcinome est augmenté après 8 à 10 ans après le Diagnostic",
+          "expected": true,
+          "note": "30–50 % des cas diagnostiqués dans l’année, stable après 2 ans",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 63,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "80"
+        }
+      ],
+      "duplicateGroup": "bil-csp-8-10-ans",
+      "hints": [
+        "Il faut cocher les deux FAUSSES.",
+        "Quelle cholangite régresse sous corticoïdes ?",
+        "Le cancer de la CSP est-il tardif ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Les corticoïdes sont inefficaces dans la CSP (efficaces dans la cholangite à **IgG4**) ; le cholangiocarcinome est souvent précoce."
+      },
+      "lessonLinks": [
+        "bil-csp"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-055",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "lithiase",
+      "tags": [
+        "lithiase biliaire",
+        "facteurs de risque"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Parmi les propositions suivantes, LAQUELLE ne présente PAS un facteur de risque au développement de lithiase biliaire?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hémolyse chronique"
+        },
+        {
+          "key": "B",
+          "text": "Maladie de Crohn"
+        },
+        {
+          "key": "C",
+          "text": "Obésité"
+        },
+        {
+          "key": "D",
+          "text": "Parasitose intestinale"
+        },
+        {
+          "key": "E",
+          "text": "Maladie de Biermer",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 63,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "81"
+        }
+      ],
+      "hints": [
+        "Pensez aux deux types de calculs.",
+        "Une atteinte iléale perturbe le cycle des sels biliaires.",
+        "Une maladie de l’estomac n’a pas de lien direct avec la bile."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Facteurs de lithiase : hémolyse et parasitoses (pigmentaire), obésité et **Crohn iléal** (cholestérolique, par perte de sels biliaires). La maladie de Biermer n’en fait pas partie."
+      },
+      "lessonLinks": [
+        "bil-lithiase"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-056",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "angiocholite",
+      "tags": [
+        "angiocholite",
+        "triade de Charcot"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Quelle définition correspond le mieux à l’angiocholite?",
+      "options": [
+        {
+          "key": "A",
+          "text": "signe de Murphy",
+          "note": "parfois, pas constant",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Douleur, ictère, fièvre < 6h",
+          "note": "(< 48 h et fièvre avant ictère)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Douleur, ictère fièvre > 6h"
+        },
+        {
+          "key": "D",
+          "text": "Apparition en 48h de douleur, fièvre et ictère",
+          "expected": true,
+          "note": "triade de Charcot",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 63,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "82"
+        }
+      ],
+      "duplicateGroup": "bil-triade-charcot",
+      "hints": [
+        "Une triade classique, dans un ordre précis.",
+        "Douleur, puis…, puis… en 24 à 48 h.",
+        "Le nom du médecin associé à cette triade ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Triade de Charcot** : **douleur** de l’hypochondre droit, puis **fièvre** (frissons), puis **ictère**, en 24–48 h. Avec confusion et choc : pentade de Reynolds (angiocholite grave)."
+      },
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-031",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "csp",
+      "tags": [
+        "CSP",
+        "MICI"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "2 propositions vraies concernant la CSP :",
+      "options": [
+        {
+          "key": "1",
+          "text": "Ca concerne les femmes <40 ans",
+          "note": "hommes < 40 ans",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "2",
+          "text": "Le diagnostic se fait par cholangiographie rétrograde endoscopique",
+          "note": "IRM",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "3",
+          "text": "Il faut chercher une IBD dans ce cas",
+          "expected": true,
+          "note": "RCUH associée dans 2/3 des cas",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "4",
+          "text": "Les corticoïdes n’ont aucun effet",
+          "expected": true
+        },
+        {
+          "key": "5",
+          "text": "Seule la transplantation permet de guérir de la maladie",
+          "note": "ne guérit pas : récidive de 20 % à 5 ans",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Proposition 2 : le mot « diagnostic » manque dans la retranscription."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 63,
+          "section": "DEWIT — Voies biliaires",
+          "originalNumber": "83"
+        }
+      ],
+      "hints": [
+        "Quelle maladie digestive est très souvent associée ?",
+        "Quelle cholangite répond aux corticoïdes : la CSP ou l’IgG4 ?",
+        "La maladie peut-elle revenir sur le greffon ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "CSP : rechercher une **MICI** (coloscopie avec biopsies, même sans symptômes) ; **corticoïdes inefficaces** ; diagnostic par **cholangio-IRM** (la CPRE est réservée aux gestes thérapeutiques) ; la transplantation est le seul traitement des formes évoluées, mais la CSP **récidive** sur le greffon (~20 %)."
+      },
+      "lessonLinks": [
+        "bil-csp"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QROC-013",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "angiocholite",
+      "tags": [
+        "triade de Charcot",
+        "angiocholite"
+      ],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Qu’est-ce que la triade de Charcot ? Pour quelle pathologie?",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 111,
+          "section": "QROC — DEWIT",
+          "originalNumber": "5"
+        },
+        {
+          "file": "qroc-nc",
+          "page": 1,
+          "section": "Dewit",
+          "originalNumber": "5"
+        }
+      ],
+      "duplicateGroup": "bil-triade-charcot",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Douleur de l’hypochondre droit, fièvre (frissons), ictère",
+          "survenant successivement en 24 à 48 h",
+          "angiocholite (infection des voies biliaires sur obstacle, le plus souvent lithiase du cholédoque)"
+        ],
+        "keywords": [
+          "douleur",
+          "fièvre",
+          "ictère",
+          "angiocholite",
+          "24–48 h"
+        ],
+        "optional": [
+          "Pentade de Reynolds (+ confusion, choc) = angiocholite grave"
+        ],
+        "majorErrors": [
+          "Cholécystite (pas d’ictère dans la forme simple)"
+        ],
+        "exampleAnswer": "Douleur de l’hypochondre droit, puis fièvre avec frissons, puis ictère, en 24 à 48 heures : elle définit l’angiocholite, infection des voies biliaires en amont d’un obstacle (le plus souvent un calcul du cholédoque)."
+      },
+      "hints": [
+        "Trois signes, dans un ordre précis.",
+        "Infection en amont d’un obstacle.",
+        "Quel organe : vésicule ou voie biliaire principale ?"
+      ],
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QROC-014",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "angiocholite",
+      "tags": [
+        "angiocholite",
+        "symptômes"
+      ],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Les symptômes de l’angiocholite (4) - (question ouverte de Dewit pour 2p)",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [
+        "Un commentaire Word débat d’une autre question (pancréatite ou cancer de la tête du pancréas) ; il ne concerne pas celle-ci."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 111,
+          "section": "QROC — DEWIT",
+          "originalNumber": "7"
+        },
+        {
+          "file": "qroc-nc",
+          "page": 1,
+          "section": "Dewit",
+          "originalNumber": "7"
+        }
+      ],
+      "duplicateGroup": "bil-triade-charcot",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Douleur de l’hypochondre droit / épigastrique",
+          "Fièvre élevée avec frissons",
+          "Ictère (urines foncées, selles décolorées)",
+          "Signes de gravité possibles : confusion, hypotension / choc (sepsis)"
+        ],
+        "keywords": [
+          "douleur",
+          "fièvre",
+          "frissons",
+          "ictère",
+          "sepsis"
+        ],
+        "optional": [
+          "Prurit",
+          "Évolution vers le choc septique et l’insuffisance rénale (angiocholite grave)"
+        ],
+        "majorErrors": [
+          "Signe de Murphy présenté comme constant"
+        ],
+        "exampleAnswer": "Douleur de l’hypochondre droit, fièvre élevée avec frissons, ictère (urines foncées, selles décolorées), et dans les formes graves confusion et hypotension (choc septique)."
+      },
+      "hints": [
+        "Partez de la triade de Charcot.",
+        "Quel est le 4e élément dans les formes graves ?",
+        "Pensez au retentissement général d’une infection."
+      ],
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QROC-015",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "angiocholite",
+      "tags": [
+        "angiocholite",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Cas avec douleur, fièvre, bilirubine élevé (ictère) mais pas de signe de murphy",
+      "stemNote": "Énoncé résumé ; la question posée était probablement le diagnostic.",
+      "answerStatus": "unavailable",
+      "quality": [
+        "stem-only",
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 112,
+          "section": "QROC — DEWIT",
+          "originalNumber": "88"
+        },
+        {
+          "file": "qroc-nc",
+          "page": 2,
+          "section": "Dewit",
+          "originalNumber": "88"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Angiocholite (lithiasique le plus souvent)"
+        ],
+        "keywords": [
+          "triade de Charcot",
+          "angiocholite",
+          "lithiase du cholédoque"
+        ],
+        "optional": [
+          "L’absence de signe de Murphy rend une cholécystite moins probable",
+          "Prise en charge : antibiotiques, drainage biliaire (CPRE) en urgence"
+        ],
+        "majorErrors": [
+          "Cholécystite aiguë (Murphy absent, ictère présent)"
+        ],
+        "exampleAnswer": "Une angiocholite : douleur, fièvre et ictère (triade de Charcot) ; l’absence de signe de Murphy oriente vers une atteinte de la voie biliaire principale plutôt que de la vésicule."
+      },
+      "hints": [
+        "Trois signes classiques sont présents.",
+        "Le signe de Murphy est typique de quelle autre pathologie ?",
+        "L’ictère oriente vers la voie biliaire principale."
+      ],
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QROC-016",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "angiocholite",
+      "tags": [
+        "angiocholite",
+        "migration lithiasique",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Patient avec douleur épigastre et hypochondre droit qui va aux urgences douleur depuis 12h mais il a maintenant une fièvre à 39 degré + augmentation des GGT et bilirubine non conjuguée à 3,2 conjuguée à 2,7 + augmentation GOT/GPT. Examen clinique révèle une gêne à l hypochondre droit diagnostic le plus probable ?",
+      "answerStatus": "unavailable",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 112,
+          "section": "QROC — DEWIT",
+          "originalNumber": "89"
+        },
+        {
+          "file": "qroc-nc",
+          "page": 2,
+          "section": "Dewit",
+          "originalNumber": "89"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Angiocholite sur lithiase de la voie biliaire principale (migration lithiasique)"
+        ],
+        "keywords": [
+          "angiocholite",
+          "lithiase cholédocienne",
+          "cytolyse",
+          "cholestase"
+        ],
+        "optional": [
+          "Confirmation : échographie puis cholangio-IRM / écho-endoscopie",
+          "Traitement : antibiotiques, CPRE avec sphinctérotomie, puis cholécystectomie"
+        ],
+        "majorErrors": [
+          "Hépatite virale aiguë",
+          "Colique biliaire simple"
+        ],
+        "exampleAnswer": "Une angiocholite lithiasique : douleur biliaire prolongée, fièvre à 39 °C, cytolyse et cholestase avec hyperbilirubinémie, témoignant d’un calcul migré dans le cholédoque infecté."
+      },
+      "hints": [
+        "Douleur biliaire, puis fièvre, puis biologie mixte.",
+        "Cytolyse + cholestase + bilirubine : où est l’obstacle ?",
+        "Une infection s’y est ajoutée."
+      ],
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
     }
   ]
 }

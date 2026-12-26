@@ -318,11 +318,67 @@
   {
     "id": "biliaire",
     "title": "Voies biliaires",
-    "short": "Lithiase, cholécystite, angiocholite, CSP, cholangiocarcinome",
+    "short": "Lithiase biliaire et LPAC, cholécystite, migration et angiocholite, cholangite sclérosante primitive, cholangiocarcinome et cancer de la vésicule",
     "icon": "🟢",
-    "status": "pending",
-    "subchapters": [],
-    "lessons": []
+    "status": "available",
+    "subchapters": [
+      {
+        "id": "lithiase",
+        "title": "Lithiase biliaire et colique hépatique"
+      },
+      {
+        "id": "cholecystite",
+        "title": "Cholécystite aiguë"
+      },
+      {
+        "id": "angiocholite",
+        "title": "Lithiase de la voie biliaire principale et angiocholite"
+      },
+      {
+        "id": "csp",
+        "title": "Cholangite sclérosante primitive et cholangite à IgG4"
+      },
+      {
+        "id": "tumeurs",
+        "title": "Cholangiocarcinome, cancer de la vésicule, Mirizzi"
+      },
+      {
+        "id": "chirurgie",
+        "title": "Chirurgie biliaire (cholécystectomie, voie biliaire principale)"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "bil-lithiase",
+        "title": "Lithiase biliaire, colique hépatique et cholécystectomie",
+        "file": "biliaire/01-lithiase.md",
+        "minutes": 12
+      },
+      {
+        "id": "bil-cholecystite",
+        "title": "Cholécystite aiguë",
+        "file": "biliaire/02-cholecystite.md",
+        "minutes": 8
+      },
+      {
+        "id": "bil-angiocholite",
+        "title": "Lithiase de la voie biliaire principale et angiocholite",
+        "file": "biliaire/03-angiocholite.md",
+        "minutes": 10
+      },
+      {
+        "id": "bil-csp",
+        "title": "Cholangite sclérosante primitive",
+        "file": "biliaire/04-csp.md",
+        "minutes": 10
+      },
+      {
+        "id": "bil-tumeurs",
+        "title": "Cholangiocarcinome et cancer de la vésicule",
+        "file": "biliaire/05-tumeurs.md",
+        "minutes": 8
+      }
+    ]
   },
   {
     "id": "pancreas",

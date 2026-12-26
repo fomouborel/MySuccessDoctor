@@ -1926,6 +1926,248 @@
       "lessonLinks": [
         "colon-diverticules"
       ]
+    },
+    {
+      "id": "DIGEST-2022-01-RADIO-QROC-001",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "RADIO",
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "échographie"
+      ],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "pour patho biliaire quel exam ?",
+      "answerStatus": "proposed",
+      "quality": [
+        "stem-only"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 39,
+          "section": "Janvier 2022 — Radiologie",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "bil-cholecystite-echo",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Échographie"
+        ],
+        "keywords": [
+          "échographie",
+          "première intention"
+        ],
+        "optional": [
+          "Cholangio-IRM / écho-endoscopie pour la voie biliaire principale"
+        ],
+        "majorErrors": [
+          "Scanner en première intention"
+        ],
+        "exampleAnswer": "Une échographie abdominale en première intention."
+      },
+      "hints": [
+        "Examen de première intention.",
+        "Non irradiant.",
+        "Très sensible pour les calculs vésiculaires."
+      ],
+      "lessonLinks": [
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-CHIR-QCM-013",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "biliaire",
+      "subchapter": "chirurgie",
+      "tags": [
+        "lithiase cholédocienne",
+        "chirurgie",
+        "CPRE"
+      ],
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Une question de Bertrand sur la cholécystite, trouver la réponse fausse :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Une cholécystite par laparoscopie avec lithiase dans le bas du cholédoque de 3mm : on peut l’extraire par transcystique."
+        },
+        {
+          "key": "B",
+          "text": "Cholécystite par laparoscopie avec lithiase du bas cholédoque de 15 mm, on l’extrait par cholédocotomie."
+        },
+        {
+          "key": "C",
+          "text": "Patiente avec angiocholite, insuffisance rénale, sepsis, on va enlever son calcul par endoscopie"
+        },
+        {
+          "key": "D",
+          "text": "Patient qui a subi une cholecystectomie il y a 1 mois, à de nouveau des douleurs épigastre + hypochondre droit, on suspecte un calcul qui n’avait pas été enlevé, on le réopère par laparoscopie.",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 40,
+          "section": "Janvier 2022 — Bertrand",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "bil-chirurgie-lithiase-vbp",
+      "hints": [
+        "Après une cholécystectomie, que reste-t-il pour accéder au cholédoque ?",
+        "Quel geste est le moins invasif pour un calcul résiduel ?",
+        "Un patient septique doit-il être opéré ou drainé ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Lithiase de la voie biliaire principale : en per-opératoire, petit calcul → **extraction transcystique** ; gros calcul → **cholédocotomie**. **Angiocholite grave** → drainage par **CPRE** (sphinctérotomie) en urgence, pas de chirurgie. **Calcul résiduel après cholécystectomie** → **CPRE** (pas de ré-intervention)."
+      },
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-GASTRO-QCM-008",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "GASTRO",
+      "chapter": "biliaire",
+      "subchapter": "angiocholite",
+      "tags": [
+        "migration lithiasique",
+        "transaminases"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Signe clinique le plus sensible pour le diagnostic de migration d’un calcul cholédocien (1 bonne réponse)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Augmentation phosphatase alcaline"
+        },
+        {
+          "key": "B",
+          "text": "Augmentation lipase"
+        },
+        {
+          "key": "C",
+          "text": "Augmentation leucocyte"
+        },
+        {
+          "key": "D",
+          "text": "augmentation transaminase",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Augmentation bilirubine direct"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 40,
+          "section": "Janvier 2022",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "bil-migration-transaminases",
+      "hints": [
+        "Question très récurrente.",
+        "Cytolyse précoce et transitoire.",
+        "Avant la cholestase."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Pic précoce des transaminases."
+      },
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-GASTRO-QCM-009",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "GASTRO",
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "colique biliaire"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Quel est le facteur qui fera penser à une complication de colique biliaire?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Douleur depuis plus de 6h",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Hyperbilirubinémie"
+        },
+        {
+          "key": "C",
+          "text": "Elévation des transaminases"
+        },
+        {
+          "key": "D",
+          "text": "Elévation des Gamma-GT et des phosphatases alcalines"
+        },
+        {
+          "key": "E",
+          "text": "CRP augmentée"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 40,
+          "section": "Janvier 2022",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "bil-colique-6h",
+      "hints": [
+        "Question très récurrente.",
+        "Critère clinique simple.",
+        "La durée."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Douleur > 6 h."
+      },
+      "lessonLinks": [
+        "bil-lithiase",
+        "bil-cholecystite"
+      ]
     }
   ]
 }

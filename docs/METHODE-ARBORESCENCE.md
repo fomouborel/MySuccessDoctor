@@ -62,7 +62,7 @@ Un chapitre correspond à **un organe ou un grand ensemble physiopathologique** 
 | 4 | `mici` | MICI | intégré (44 questions, 5 leçons) |
 | 5 | `colon` | Côlon et rectum | intégré (68 questions, 5 leçons) |
 | 6 | `procto` | Proctologie | à intégrer |
-| 7 | `biliaire` | Voies biliaires | à intégrer |
+| 7 | `biliaire` | Voies biliaires | intégré (49 questions, 5 leçons) |
 | 8 | `pancreas` | Pancréas | à intégrer |
 | 9 | `foie` | Foie | à intégrer |
 | 10 | `urgences` | Abdomen aigu et chirurgie générale | à intégrer |
@@ -147,6 +147,19 @@ Les questions Crohn de la partie « Intestin grêle » de la section Dewit sont 
 | `diverticules` | Diverticulose, diverticulite et opération de Hartmann |
 | `sii` | Côlon irritable et troubles fonctionnels |
 | `colites` | Colites ischémique, microscopique et infectieuses |
+
+**Voies biliaires** (traité avant Proctologie, à la demande)
+
+| `id` | Titre |
+|---|---|
+| `lithiase` | Lithiase biliaire et colique hépatique (LPAC, indications de cholécystectomie) |
+| `cholecystite` | Cholécystite aiguë |
+| `angiocholite` | Lithiase de la voie biliaire principale et angiocholite |
+| `csp` | Cholangite sclérosante primitive et cholangite à IgG4 |
+| `tumeurs` | Cholangiocarcinome, cancer de la vésicule, Mirizzi |
+| `chirurgie` | Chirurgie biliaire (sans leçon propre : renvoie aux leçons lithiase, angiocholite, tumeurs) |
+
+Les questions de chirurgie hépato-bilio-pancréatique de l’ancien titulaire (section BERTRAND) sont dans un fichier source dédié (`nd-bertrand.json`), marquées `formerTeacher`. Seules les questions biliaires y sont pour l’instant ; les questions pancréas et foie de la même section rejoindront ce fichier avec leurs chapitres.
 
 Les `id` de sous-chapitre sont **locaux au chapitre** : `cancer` peut exister dans plusieurs chapitres.
 

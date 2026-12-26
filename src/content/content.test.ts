@@ -36,6 +36,7 @@ describe('contenu pédagogique', () => {
     expect(questions.filter((q) => q.chapter === 'grele').length).toBe(49);
     expect(questions.filter((q) => q.chapter === 'mici').length).toBe(44);
     expect(questions.filter((q) => q.chapter === 'colon').length).toBe(68);
+    expect(questions.filter((q) => q.chapter === 'biliaire').length).toBe(49);
   });
   it('chaque chapitre disponible a des questions et des leçons', () => {
     for (const c of chapters.filter((c) => c.status === 'available')) {

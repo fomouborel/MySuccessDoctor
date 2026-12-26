@@ -2025,6 +2025,267 @@
       "lessonLinks": [
         "colon-colites"
       ]
+    },
+    {
+      "id": "DIGEST-2023-01-GASTRO-COMB-002",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "csp",
+      "tags": [
+        "CSP"
+      ],
+      "difficulty": 3,
+      "type": "count",
+      "countOf": "false",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "stem": "Concernant la cholangite sclérosante primitive, COMBIEN sont fausses :",
+      "stemNote": "Choix retranscrits sous la forme « A) 1, B) 2, etc. ».",
+      "statements": [
+        {
+          "key": "1",
+          "text": "surtout chez la femme jeune (<40 ans)"
+        },
+        {
+          "key": "2",
+          "text": "l’examen diagnostic en première intention est la cholangiographie rétrograde par voie endoscopique"
+        },
+        {
+          "key": "3",
+          "text": "on observe une régression des lésions sténosantes sous corticoïdes mais ça récidives à l’arrêt"
+        },
+        {
+          "key": "4",
+          "text": "60 à 75% des MICI sont associées à une cholangite sclérosante primitive"
+        },
+        {
+          "key": "5",
+          "text": "Le risque de cholangiocarcinome est augmenté après 8-10 ans d’évolution"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 20,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "17"
+        }
+      ],
+      "duplicateGroup": "bil-csp-8-10-ans",
+      "hints": [
+        "Évaluez chaque affirmation, puis comptez les fausses.",
+        "Lisez attentivement le sens de la proportion MICI / CSP.",
+        "Rappelez-vous la position de Dewit sur le « 8 à 10 ans »."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire (aucune correction dans les archives).** 1 : faux (homme jeune). 2 : faux (cholangio-**IRM**). 3 : faux (pas d’effet des corticoïdes ; c’est la cholangite à IgG4 qui régresse). 4 : faux, la proportion est inversée (60–80 % des **CSP** ont une MICI ; seuls ~3–5 % des MICI ont une CSP). 5 : faux selon les autres questions de Dewit (cholangiocarcinome souvent précoce). Soit 5 fausses selon cette logique — ou 4 si l’enseignant considère la proposition 5 comme vraie."
+      },
+      "lessonLinks": [
+        "bil-csp"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-GASTRO-QCMM-005",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "lithiase",
+      "tags": [
+        "lithiase pigmentaire"
+      ],
+      "difficulty": 1,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "La lithiase pigmentaire est plus rare que la lithiase cholestérique. Celle-ci est favorisé par ces conditions (2 bonnes réponses):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hypercholestérolémie"
+        },
+        {
+          "key": "B",
+          "text": "Parasitose",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Age avancé"
+        },
+        {
+          "key": "D",
+          "text": "Iléite terminale"
+        },
+        {
+          "key": "E",
+          "text": "Hémolyse chronique",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 21,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "18"
+        }
+      ],
+      "duplicateGroup": "bil-lithiase-pigmentaire",
+      "hints": [
+        "Question très récurrente.",
+        "D’où vient le pigment ?",
+        "Infections et parasites biliaires."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Hémolyse chronique et parasitoses."
+      },
+      "lessonLinks": [
+        "bil-lithiase"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QCM-013",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "biliaire",
+      "subchapter": "chirurgie",
+      "tags": [
+        "cholécystectomie",
+        "indications"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "qu'est ce qui n est pas une indication de cholecystectomie ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "lithiase bili sympto non complique"
+        },
+        {
+          "key": "B",
+          "text": "vesicule porcelaine"
+        },
+        {
+          "key": "C",
+          "text": "polype supra centimètrique de la vesicule"
+        },
+        {
+          "key": "D",
+          "text": "cholécystite aigue"
+        },
+        {
+          "key": "E",
+          "text": "cholecystite alithiasique non compliqué",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 26,
+          "section": "Janvier 2023 — Chirurgie (Kartheuser)",
+          "originalNumber": "48"
+        }
+      ],
+      "hints": [
+        "Quatre situations exposent à une récidive ou à un cancer.",
+        "La cholécystite alithiasique survient chez quel type de patient ?",
+        "Quel traitement non chirurgical existe pour ces patients ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Indications de cholécystectomie : lithiase **symptomatique**, **cholécystite** aiguë lithiasique, **polype ≥ 1 cm**, **vésicule porcelaine** (risque de cancer discuté). La **cholécystite alithiasique** survient chez des patients graves (réanimation) : antibiotiques ± **cholécystostomie percutanée**."
+      },
+      "lessonLinks": [
+        "bil-lithiase",
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-GASTRO-QROC-004",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "GASTRO",
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "colique biliaire",
+        "cholécystite"
+      ],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Différence entre la colique hépatique et la cholecyste aigue cliniquement ?",
+      "answerStatus": "unavailable",
+      "quality": [
+        "stem-only"
+      ],
+      "sourceComments": [
+        "Enseignant non précisé dans la liste des QROC de 2023."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 30,
+          "section": "Janvier 2023 — QROC",
+          "originalNumber": "(liste)"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Colique hépatique : douleur < 6 h, sans fièvre, cédant spontanément",
+          "Cholécystite : douleur > 6 h, fièvre, signe de Murphy, défense de l’hypochondre droit"
+        ],
+        "keywords": [
+          "6 heures",
+          "fièvre",
+          "Murphy",
+          "syndrome inflammatoire"
+        ],
+        "optional": [
+          "Biologie : syndrome inflammatoire (CRP, leucocytes) dans la cholécystite ; normale dans la colique simple",
+          "Pas d’ictère dans les deux formes simples"
+        ],
+        "majorErrors": [
+          "Ictère présenté comme typique de la cholécystite"
+        ],
+        "exampleAnswer": "La colique hépatique est une douleur biliaire brève (< 6 h), non fébrile, qui cède spontanément, avec un examen normal entre les crises. La cholécystite associe une douleur prolongée (> 6 h), de la fièvre, un signe de Murphy et une défense de l’hypochondre droit, avec un syndrome inflammatoire."
+      },
+      "hints": [
+        "Durée de la douleur.",
+        "Présence ou non de fièvre.",
+        "Un signe clinique classique de l’hypochondre droit."
+      ],
+      "lessonLinks": [
+        "bil-lithiase",
+        "bil-cholecystite"
+      ]
     }
   ]
 }

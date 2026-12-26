@@ -1145,6 +1145,208 @@
       "lessonLinks": [
         "colon-colites"
       ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-005",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "teacher": "Danse / Annet",
+      "chapter": "biliaire",
+      "subchapter": "angiocholite",
+      "tags": [
+        "migration lithiasique",
+        "échographie"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Quel examen réaliser en première intention lorsque l’on suspecte une migration d’une lithiase biliaire sur colique biliaire (à place d’un MG) ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Echographie abdominale",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Scanner abdominal avec injection"
+        },
+        {
+          "key": "C",
+          "text": "Scanner abdominal sans injection"
+        },
+        {
+          "key": "D",
+          "text": "IRM"
+        },
+        {
+          "key": "E",
+          "text": "Echo-endoscopie"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 97,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "3 (2e)"
+        },
+        {
+          "file": "qcm-nc",
+          "page": 21,
+          "section": "Imagerie Danse",
+          "originalNumber": "3"
+        }
+      ],
+      "duplicateGroup": "bil-cholecystite-echo",
+      "hints": [
+        "Point de vue du médecin généraliste : examen accessible.",
+        "Il montre la vésicule et la dilatation des voies biliaires.",
+        "Les examens plus sensibles viennent ensuite."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "En première intention : **échographie** (calculs vésiculaires, dilatation des voies biliaires ; peu sensible pour le calcul du bas cholédoque). Si doute : **cholangio-IRM** ou **écho-endoscopie** (les plus sensibles)."
+      },
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-006",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "teacher": "Danse / Annet",
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "cholécystite",
+        "échographie"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Quelle est la méthode d’imagerie de référence en cas de suspicion de cholécystite aiguë (1 seule bonne réponse) ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "le scanner"
+        },
+        {
+          "key": "B",
+          "text": "L’IRM"
+        },
+        {
+          "key": "C",
+          "text": "le PET-scan"
+        },
+        {
+          "key": "D",
+          "text": "l’échographie",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Aucune car la clinique et la bio suffisent"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 99,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "12"
+        }
+      ],
+      "duplicateGroup": "bil-cholecystite-echo",
+      "hints": [
+        "Question très récurrente.",
+        "Non irradiant, au lit du malade.",
+        "Recherche d’un Murphy échographique."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Échographie = référence pour la cholécystite aiguë."
+      },
+      "lessonLinks": [
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-007",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "teacher": "Danse / Annet",
+      "chapter": "biliaire",
+      "subchapter": "angiocholite",
+      "tags": [
+        "cholangio-IRM",
+        "lithiase cholédocienne",
+        "image"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "cholangio MR",
+      "stemNote": "Question posée sur une image de cholangio-IRM absente des archives.",
+      "options": [
+        {
+          "key": "A",
+          "text": "lithiase du bas cholédoque",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "tumeur de la voie biliaire principale"
+        },
+        {
+          "key": "C",
+          "text": "anévrysme artère hépatique"
+        },
+        {
+          "key": "D",
+          "text": "Carcinomoe de la voie biliaire principale"
+        },
+        {
+          "key": "E",
+          "text": "Ampulome vatérien"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "image-missing",
+        "stem-only"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 99,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "17"
+        }
+      ],
+      "hints": [
+        "Sans image : quel est l’aspect d’un calcul en cholangio-IRM ?",
+        "Un calcul apparaît en hyposignal (« image en cupule ») dans la bile en hypersignal.",
+        "La lésion la plus fréquente du bas cholédoque."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "En cholangio-IRM (séquences T2), la bile est en hypersignal et un **calcul** apparaît comme un **défaut de remplissage arrondi en hyposignal**, souvent au bas cholédoque, avec dilatation d’amont."
+      },
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
     }
   ]
 }

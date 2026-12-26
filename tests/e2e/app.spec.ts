@@ -231,3 +231,14 @@ test('Côlon et rectum : critères d’exérèse transanale (Buess) et question 
   await expect(page.getByText(/Pas de correction de référence/)).toBeVisible();
   await expect(page.getByText(/erreur de retranscription/).first()).toBeVisible();
 });
+
+test('Voies biliaires : migration lithiasique et question radiologique contestée', async ({ page }) => {
+  await go(page, '/question/DIGEST-ND-GASTRO-QCM-054');
+  await page.getByRole('button', { name: /^E\. Elévation des transaminases/ }).click();
+  await page.getByRole('button', { name: 'Valider ma réponse' }).click();
+  await expect(page.getByText('✅ Bonne réponse')).toBeVisible();
+  await go(page, '/question/DIGEST-2025-01-RADIO-QCM-003');
+  await page.getByRole('button', { name: /^C\. Liquide périvésiculaire/ }).click();
+  await page.getByRole('button', { name: 'Valider ma réponse' }).click();
+  await expect(page.getByText(/Pas de correction de référence/)).toBeVisible();
+});

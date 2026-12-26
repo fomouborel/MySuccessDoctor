@@ -1606,6 +1606,201 @@
       "lessonLinks": [
         "colon-diverticules"
       ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-QCMM-005",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "csp",
+      "tags": [
+        "CSP",
+        "lithiase pigmentaire",
+        "cholécystite"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "2 fausses:",
+      "options": [
+        {
+          "key": "A",
+          "text": "les sténoses biliaires dans la cholangite sclérosante primitive régressent sous cortico",
+          "expected": true,
+          "note": "+1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "lithiase pigmentaire est dûe à l‘hémolyse chronique et la parasitose"
+        },
+        {
+          "key": "C",
+          "text": "la résonance magnétique et l‘écho-endoscopie sont les plus pertinents et sensibles dans le diagnostic de la lithiase cholédocienne"
+        },
+        {
+          "key": "D",
+          "text": "il faut suspecter une cholécystite si on a des douleurs type colique hépatique/bilaire depuis plus de 12 h",
+          "expected": true,
+          "note": "+1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "un truc vrai"
+        }
+      ],
+      "answerStatus": "proposed",
+      "answerNote": "Réponses issues de votes d’étudiants (+1), concordantes avec les autres occurrences.",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 10,
+          "section": "Janvier 2024 — Dewit",
+          "originalNumber": "6"
+        }
+      ],
+      "duplicateGroup": "bil-2-fausses-cholecystite-12h",
+      "hints": [
+        "Il faut cocher les deux FAUSSES.",
+        "Quelle cholangite répond aux corticoïdes ?",
+        "Quel est le seuil de durée d’une colique biliaire compliquée ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Les sténoses de la CSP **ne régressent pas** sous corticoïdes (celles de la cholangite à IgG4, si) ; le seuil est **6 h**, pas 12 h."
+      },
+      "lessonLinks": [
+        "bil-csp",
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-QCMM-006",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "cholécystite",
+        "échographie",
+        "radiologie"
+      ],
+      "difficulty": 3,
+      "type": "multiple",
+      "expectedCount": 3,
+      "stem": "Éléments pour le diagnostic d’une cholécystite en radio (3 réponses):",
+      "options": [
+        {
+          "key": "A",
+          "text": "murphy échographique",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "paroi de la vésicule > 4mm"
+        },
+        {
+          "key": "C",
+          "text": "diamètre transversal de la vésicule > 4 cm",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "présence de lithiase et/ou de sludge vésiculaire",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "liquide périvésiculaire"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "La retranscription retient A, C et D. Mais l’épaississement pariétal (B) est classiquement un critère majeur de cholécystite, et en 2025 la question jumelle désigne au contraire le liquide péri-vésiculaire comme la « mauvaise » réponse. Corrigée « selon la réponse proposée », à confirmer dans le cours de radiologie.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 11,
+          "section": "Janvier 2024 — Dewit",
+          "originalNumber": "19"
+        }
+      ],
+      "duplicateGroup": "bil-cholecystite-signes-echo",
+      "hints": [
+        "Comparez avec la question de 2025.",
+        "Quel signe associe la sonde et la douleur ?",
+        "La vésicule est-elle distendue ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Signes échographiques : calcul / sludge, Murphy échographique, paroi épaissie feuilletée, distension, liquide péri-vésiculaire ; l’association calcul + Murphy échographique est la plus évocatrice."
+      },
+      "lessonLinks": [
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-CHIR-VF-002",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "CHIR",
+      "teacher": "Léonard",
+      "chapter": "biliaire",
+      "subchapter": "lithiase",
+      "tags": [
+        "cholécystectomie",
+        "lithiase asymptomatique"
+      ],
+      "difficulty": 1,
+      "type": "truefalse",
+      "stem": "Par rapport a la vesicule biliaire, dire la fausse",
+      "stemNote": "Une seule proposition a été retranscrite ; elle est présentée en Vrai / Faux.",
+      "statements": [
+        {
+          "key": "1",
+          "text": "Cholecystectomie indiquee chez un patient avec pleins de lithiases dans sa vesicule et asymptomatique",
+          "expected": false
+        }
+      ],
+      "answerStatus": "inferred",
+      "answerNote": "Réponse non marquée ; déduite (seule proposition retenue par le retranscripteur, et concordante avec la question Dewit 2025 : « les femmes avec lithiases doivent toujours être opérées » = fausse).",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 15,
+          "section": "Janvier 2024 — Léonard",
+          "originalNumber": "13"
+        }
+      ],
+      "hints": [
+        "Le nombre de calculs change-t-il l’indication ?",
+        "Opère-t-on une lithiase qui ne donne aucun symptôme ?",
+        "Il existe quelques exceptions, mais ce n’est pas la règle."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Faux : une lithiase vésiculaire **asymptomatique** ne justifie pas de cholécystectomie, même si les calculs sont nombreux (exceptions : vésicule porcelaine, calcul > 3 cm, polype ≥ 1 cm associé, certains terrains)."
+      },
+      "lessonLinks": [
+        "bil-lithiase"
+      ]
     }
   ]
 }

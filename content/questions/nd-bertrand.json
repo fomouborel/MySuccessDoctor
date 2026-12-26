@@ -1,0 +1,479 @@
+{
+  "source": "Compilation DIGEST — section BERTRAND (chirurgie hépato-bilio-pancréatique, ancien titulaire « pas notre année »), non datée",
+  "questions": [
+    {
+      "id": "DIGEST-ND-CHIR-QCM-037",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "biliaire",
+      "subchapter": "chirurgie",
+      "tags": [
+        "cholécystectomie",
+        "cholécystostomie"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "A propos de la cholécystectomie: une proposition vraie",
+      "options": [
+        {
+          "key": "A",
+          "text": "Il faut toujours enlever le calcul vésiculaire de découverte fortuite chez un patient obèse"
+        },
+        {
+          "key": "B",
+          "text": "Patiente qui ne tolère pas l’anesthésie peut bénéficier d’une cholecystostomie percutanée",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Après une cholécystite sans complication il est conseillé de faire une cholécystectomie selon l’agenda du patient ..."
+        },
+        {
+          "key": "D",
+          "text": "Un polype >6mm est une indication de cholecystectomie..."
+        },
+        {
+          "key": "E",
+          "text": "La présence d’un calcul dans la vésicule élimine un cancer de la vésicule",
+          "note": "la lettre E est colorée dans la retranscription, sans que la proposition soit retenue",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 75,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "1"
+        }
+      ],
+      "hints": [
+        "Que faire d’une cholécystite chez un patient trop fragile pour être opéré ?",
+        "Quelle taille de polype impose l’ablation ?",
+        "Un calcul protège-t-il du cancer ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Patient inopérable : **cholécystostomie percutanée** (drainage) + antibiotiques. Lithiase asymptomatique : pas d’ablation systématique. Après cholécystite : cholécystectomie **précoce** (dans la semaine), pas « selon l’agenda ». Polype : indication à partir de **10 mm** (6–9 mm : surveillance). La lithiase est au contraire un **facteur de risque** de cancer de la vésicule."
+      },
+      "lessonLinks": [
+        "bil-lithiase",
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCMM-013",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "biliaire",
+      "subchapter": "tumeurs",
+      "tags": [
+        "syndrome de Mirizzi",
+        "cancer de la vésicule",
+        "ictère",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 3,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "cas clinique : ictère avec douleur hypochondre droit. imagerie montre un gros calcul dans l’infidibulum, un épaissisement de la paroi vésiculaire et une dilatation des voies biliaires jusqu’au canal hépatique ( 2 réponses justes )",
+      "options": [
+        {
+          "key": "a",
+          "text": "ictère peut etre causé par un syndrome de Mirizzi",
+          "expected": true
+        },
+        {
+          "key": "b",
+          "text": "présence de calcul exclut la présence d’un cancer de la vésicule"
+        },
+        {
+          "key": "c",
+          "text": "ictère peut etre du à un cancer vésiculaire qui envahit la voie biliaire principale",
+          "expected": true
+        },
+        {
+          "key": "d",
+          "text": "pas besoin de mesurer CEA"
+        },
+        {
+          "key": "f",
+          "text": "traitement par antibios et somatostatine"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 75,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "3"
+        }
+      ],
+      "hints": [
+        "Un gros calcul dans le collet peut comprimer un canal voisin.",
+        "La paroi vésiculaire est épaissie : quel diagnostic grave évoquer ?",
+        "La lithiase est-elle protectrice vis-à-vis du cancer ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Syndrome de Mirizzi** : calcul enclavé dans l’infundibulum / canal cystique qui **comprime le canal hépatique commun** → ictère avec dilatation des voies biliaires en amont. Diagnostic différentiel essentiel : **cancer de la vésicule** envahissant la voie biliaire (paroi épaissie, lithiase = facteur de risque) → marqueurs (CA 19-9, ACE) et imagerie de qualité."
+      },
+      "lessonLinks": [
+        "bil-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-038",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "biliaire",
+      "subchapter": "chirurgie",
+      "tags": [
+        "lithiase cholédocienne",
+        "chirurgie",
+        "CPRE",
+        "angiocholite"
+      ],
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Chirurgie des lithiases des voies biliaires: 1 FAUSSE",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pendant une cholecystectomie, calcul unique au niveau du bas cholédoque de 3 mm, on fait une extraction (en mm temps que la cholecystectomie) par voie transcystique"
+        },
+        {
+          "key": "B",
+          "text": "Pendant une cholecystectomie, calcul unique au niveau du bas cholédoque de 15mm, on fait, en même temps que la cholecystectomie, extraction par choledocotomie."
+        },
+        {
+          "key": "C",
+          "text": "Pendant une cholangiographie peropératoire, suspicion de calcul dans le bas cholédoque, l’exploration transcystique est négative, donc on pose un drain et on contrôle post-op."
+        },
+        {
+          "key": "D",
+          "text": "Angiocholite avec septicémie, et début d’insuffisance rénale. On fait une cholécystectomie et extraction des lithiases des VB par laparoscopie direct",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Post cholécystectomie, patient avec douleur abdominale aiguë avec cytolyse, on trouve un calcul par cholangio-IRM, donc on fait une extraction transcystique."
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "La retranscription marque D (angiocholite grave → drainage endoscopique, pas de chirurgie d’emblée). Mais E paraît également fausse : après une cholécystectomie, il n’y a plus d’accès transcystique ; un calcul résiduel s’extrait par CPRE. La question jumelle de janvier 2022 marque d’ailleurs comme fausse la ré-intervention pour calcul résiduel. Corrigée « selon la réponse proposée ».",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 76,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "10"
+        }
+      ],
+      "duplicateGroup": "bil-chirurgie-lithiase-vbp",
+      "hints": [
+        "Un patient en sepsis grave doit-il être opéré ou drainé ?",
+        "Après ablation de la vésicule, le canal cystique existe-t-il encore comme voie d’accès ?",
+        "Quel est le geste de drainage biliaire le moins invasif ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Lithiase de la VBP : per-opératoire → transcystique (petit calcul) ou cholédocotomie (gros calcul) ; **angiocholite grave** → **CPRE en urgence** (drainage), cholécystectomie à distance ; **calcul résiduel après cholécystectomie** → **CPRE**."
+      },
+      "lessonLinks": [
+        "bil-angiocholite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-039",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "biliaire",
+      "subchapter": "tumeurs",
+      "tags": [
+        "cancer de la vésicule",
+        "découverte fortuite",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Une patiente de 74 piges subit une cholécystectomie suite à une cholécyste aigue. Suite à l’exam anapath, on découvre un cancer de la VB infiltrant toute la paroi. Que faire?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ne rien faire. Cancer VB mauvais pronostic et patiente trop âgée."
+        },
+        {
+          "key": "B",
+          "text": "Réopérer pour faire un curage ganglionnaire."
+        },
+        {
+          "key": "C",
+          "text": "Faire un bilan, si le bilan est négatif, exérèse lobe 4 et 5 et curage ganglionnaire.",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Pas de bilan, direct exérèse lobe 4 et 5 et curage."
+        },
+        {
+          "key": "E",
+          "text": "Bilan positif, exérèse lobe 4 et 5 et curage ganglionnaire."
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 77,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "11"
+        }
+      ],
+      "hints": [
+        "Avant toute ré-intervention carcinologique, que faut-il vérifier ?",
+        "Quel est le lit hépatique de la vésicule ?",
+        "Que faire si des métastases sont présentes ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cancer de la vésicule découvert sur la pièce (≥ T1b) : **bilan d’extension** (scanner TAP, IRM) puis, s’il est négatif, **reprise chirurgicale** : résection du lit vésiculaire (segments **IVb et V**) + **curage ganglionnaire** pédiculaire. Si métastases : traitement systémique."
+      },
+      "lessonLinks": [
+        "bil-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-040",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "cholécystite",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Homme restaurant la veille, douleur à 1h du matin épigastrique et hypochondre droit et qui ont persisté jusque 9h. Enzymes hep normales, leucocytose à 16000 et CRP elevée. Température à 38,1. Diagnostic le plus probable:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Angiocholite"
+        },
+        {
+          "key": "B",
+          "text": "Pancréatite aiguë"
+        },
+        {
+          "key": "C",
+          "text": "Cholécystite aiguë",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Ulcère"
+        },
+        {
+          "key": "E",
+          "text": "?"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 78,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "17"
+        }
+      ],
+      "duplicateGroup": "bil-cholecystite-cas",
+      "hints": [
+        "Durée de la douleur : 8 heures.",
+        "Fièvre et syndrome inflammatoire, mais enzymes hépatiques normales.",
+        "Pas d’ictère, pas de cytolyse : la voie biliaire principale est-elle en cause ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Douleur biliaire après un repas riche, **> 6 h**, **fébrile**, avec **syndrome inflammatoire** et **bilan hépatique normal** : **cholécystite aiguë**. L’angiocholite donnerait ictère et cholestase ; la pancréatite, une lipase élevée."
+      },
+      "lessonLinks": [
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-041",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "cholécystite",
+        "cholécystectomie précoce",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Patient de 44 ans, avec douleurs depuis 8h, le diagnostic de cholécystite a été posé. Que faire (1 réponse)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hospitalisation en urgence pour antibiothérapie et mise au point par tomodensitométrie"
+        },
+        {
+          "key": "B",
+          "text": "Hospitalisation en urgence pour antibiothérapie et cholécystectomie dans le même temps",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Hospitalisation en urgence pour sphinctérotomie endoscopique."
+        },
+        {
+          "key": "D",
+          "text": "Débuter l’antibiothérapie et voir ensuite selon l’évolution"
+        },
+        {
+          "key": "E",
+          "text": "Débuter l’antibiothérapie et opérer plus tard."
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 78,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "18"
+        }
+      ],
+      "duplicateGroup": "bil-cholecystite-cas",
+      "hints": [
+        "Patient jeune, opérable, diagnostic posé.",
+        "Opérer tôt ou attendre plusieurs semaines ?",
+        "La sphinctérotomie concerne quelle structure ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cholécystite aiguë chez un patient opérable : **antibiothérapie** et **cholécystectomie laparoscopique précoce** (idéalement dans les 72 h, au plus dans la semaine), qui réduit les récidives et la durée d’hospitalisation. La sphinctérotomie concerne la voie biliaire principale."
+      },
+      "lessonLinks": [
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-042",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "biliaire",
+      "subchapter": "tumeurs",
+      "tags": [
+        "cholangiocarcinome",
+        "Klatskin",
+        "Courvoisier-Terrier"
+      ],
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Concernant les cholangiocarcinomes, laquelle de ces propositions est fausse:",
+      "options": [
+        {
+          "key": "A",
+          "text": "les cholangiocarcinomes sont fréquemment associés à des pathologies telles que les MICI et la CSP"
+        },
+        {
+          "key": "B",
+          "text": "Ces tumeurs sont surtout découvertes lors d’un ictère obstructif"
+        },
+        {
+          "key": "C",
+          "text": "Si le bilan d’extension d’un Klatskin est négatif, le traitement curatif se traduit dès lors par une hépatectomie avec anastomose jéjuno machin, curage ganglionnaire et blablabla"
+        },
+        {
+          "key": "D",
+          "text": "Lors d’une tumeur de Klatskin, on peut déceler à l’examen clinique le signe de Courvoisier-Terrier",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Le cholangiocarcinome peut se situer n’importe où sur les voies biliaires"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 78,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "19"
+        }
+      ],
+      "hints": [
+        "Le signe de Courvoisier-Terrier associe ictère et grosse vésicule.",
+        "Une tumeur du hile siège-t-elle en amont ou en aval du canal cystique ?",
+        "La vésicule peut-elle se distendre si l’obstacle est au-dessus d’elle ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Courvoisier-Terrier** = ictère + **grosse vésicule palpable** : obstacle **sous** l’abouchement du cystique (tête du pancréas, ampoule, cholédoque distal). Une tumeur de **Klatskin** (hile) est **au-dessus** : la vésicule n’est pas distendue. Le traitement curatif du Klatskin : hépatectomie élargie + résection de la voie biliaire + anastomose hépatico-jéjunale + curage."
+      },
+      "lessonLinks": [
+        "bil-tumeurs"
+      ]
+    }
+  ]
+}

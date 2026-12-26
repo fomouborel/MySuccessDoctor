@@ -994,7 +994,7 @@
         },
         {
           "file": "jan2025",
-          "page": 2,
+          "page": 3,
           "section": "Dewit",
           "originalNumber": "8"
         }
@@ -1272,6 +1272,429 @@
       },
       "lessonLinks": [
         "colon-rectum"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-GASTRO-QCM-003",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "lithiase",
+      "tags": [
+        "lithiase biliaire",
+        "LPAC",
+        "cholécystectomie"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Concernant les lithiases biliaires (1 fausse) :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Les femmes qui ont des lithiases biliaires doivent toujours subir une cholecystectomie",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Il faut suspecter un LPAC (low phospholipid associated cholelithiasis) en cas de complications biliaires récidivantes malgré une cholecystectomie, surtout s’il a moins de 40 ans"
+        },
+        {
+          "key": "C",
+          "text": "Les techniques les plus sensibles et les plus indiquées en cas de lithiases cholédociennes sont la résonance magnétique et l’écho-endoscopie"
+        },
+        {
+          "key": "D",
+          "text": "Les lithiases pigmentaires sont principalement dues à une hémolyse ou un parasite"
+        },
+        {
+          "key": "E",
+          "text": "On suspecte une cholecystite en cas de colique hépatique ou biliaire de >6h"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 3,
+          "section": "Janvier 2025 — Dewit",
+          "originalNumber": "12"
+        },
+        {
+          "file": "jan2025",
+          "page": 4,
+          "section": "Dewit",
+          "originalNumber": "12"
+        }
+      ],
+      "hints": [
+        "Méfiez-vous du mot « toujours ».",
+        "Une lithiase asymptomatique s’opère-t-elle ?",
+        "Le sexe change-t-il l’indication opératoire ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Une **lithiase vésiculaire asymptomatique** ne s’opère pas (sauf exceptions : vésicule porcelaine, gros calcul > 3 cm, polype associé ≥ 1 cm…), quel que soit le sexe. On opère les lithiases **symptomatiques** ou compliquées. Le **syndrome LPAC** (mutation ABCB4) : lithiases intra-hépatiques récidivantes avant 40 ans, persistance des symptômes après cholécystectomie ; traitement par acide ursodésoxycholique."
+      },
+      "lessonLinks": [
+        "bil-lithiase"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-GASTRO-QCMM-005",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "csp",
+      "tags": [
+        "CSP",
+        "transplantation",
+        "IRM"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "2 vrai concernant la cholangite sclerosante primitive",
+      "options": [
+        {
+          "key": "A",
+          "text": "La présence d’une MICI indique d’office une recherche de cholangite sclerosante primitive"
+        },
+        {
+          "key": "B",
+          "text": "La cholangite scleorsante primitive récidive souvent après une transplantation",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "L’examen diagnostic de référence est l’IRM",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "La maladie régresse souvent à la prise de corticoide"
+        },
+        {
+          "key": "E",
+          "text": "Le cholangiocarcinome est une complication qui survient 8 à 10 ans après le diagnostic de cholangiocarcinome",
+          "note": "formulation retranscrite telle quelle (probablement « après le diagnostic de CSP »)",
+          "noteOrigin": "complement"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Nuance : chez un patient atteint de MICI, on surveille les tests hépatiques ; la cholangio-IRM n’est demandée qu’en cas de cholestase (A est donc fausse au sens « d’office »)."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 3,
+          "section": "Janvier 2025 — Dewit",
+          "originalNumber": "13"
+        },
+        {
+          "file": "jan2025",
+          "page": 4,
+          "section": "Dewit",
+          "originalNumber": "13"
+        }
+      ],
+      "duplicateGroup": "bil-csp-recidive-greffe",
+      "hints": [
+        "Quel examen non invasif montre l’aspect « en chapelet » des voies biliaires ?",
+        "La maladie peut-elle revenir sur le foie greffé ?",
+        "Les corticoïdes agissent-ils sur la CSP ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "CSP : diagnostic par **cholangio-IRM** (sténoses et dilatations alternées, « chapelet ») ; pas de traitement curatif médical (corticoïdes inefficaces) ; transplantation pour les formes évoluées, avec **récidive** sur le greffon (~20–25 %). Le dépistage d’une CSP chez un patient MICI repose sur les tests hépatiques (phosphatases alcalines, GGT) puis l’IRM si anomalie."
+      },
+      "lessonLinks": [
+        "bil-csp"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-CHIR-QCM-007",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "CHIR",
+      "teacher": "Hubert",
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "cholécystite",
+        "échographie"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "A propos de la cholecystite aiguë :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Se présente par une cholestase sans syndrome inflammatoire"
+        },
+        {
+          "key": "B",
+          "text": "Se présente par un ictère"
+        },
+        {
+          "key": "C",
+          "text": "A l’écho on a une paroi feuilletée et épaissie et hydrops",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Donne une douleur en FIG"
+        },
+        {
+          "key": "E",
+          "text": "Se traite par ERCP et AB"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 5,
+          "section": "Janvier 2025 — Hubert",
+          "originalNumber": "26"
+        },
+        {
+          "file": "qcm-nc",
+          "page": 27,
+          "section": "Chir Hubert (2025)",
+          "originalNumber": "26"
+        }
+      ],
+      "hints": [
+        "La cholécystite est une inflammation de la vésicule, pas de la voie biliaire principale.",
+        "Quel est l’aspect échographique de la paroi ?",
+        "Quel est son traitement chirurgical ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cholécystite aiguë : douleur de l’**hypochondre droit** > 6 h, fièvre, **syndrome inflammatoire**, **Murphy** ; habituellement **pas d’ictère** (sinon : migration, Mirizzi). Échographie : calcul enclavé, **paroi épaissie et feuilletée**, distension (hydrops), Murphy échographique, liquide péri-vésiculaire. Traitement : antibiotiques + **cholécystectomie précoce** (la CPRE concerne la voie biliaire principale)."
+      },
+      "lessonLinks": [
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-CHIR-QCM-008",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "CHIR",
+      "teacher": "Hubert",
+      "chapter": "biliaire",
+      "subchapter": "chirurgie",
+      "tags": [
+        "cholécystectomie",
+        "laparoscopie",
+        "complications"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Concernant la cholécystectomie par voie laparoscopique : (1 réponse juste)",
+      "options": [
+        {
+          "key": "a",
+          "text": "Le chirurgien occlut par 2 clips l’artère hépatique"
+        },
+        {
+          "key": "b",
+          "text": "Le chirurgien sectionne la voie biliaire"
+        },
+        {
+          "key": "c",
+          "text": "La complication post op qu’on redoute est la plaie de la voie biliaire principale",
+          "expected": true
+        },
+        {
+          "key": "d",
+          "text": "La douleur post opératoire est normale et doit être banalisée"
+        },
+        {
+          "key": "e",
+          "text": "Est indiquée dans la cholécystite alithiasique"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 5,
+          "section": "Janvier 2025 — Hubert",
+          "originalNumber": "27"
+        },
+        {
+          "file": "qcm-nc",
+          "page": 27,
+          "section": "Chir Hubert (2025)",
+          "originalNumber": "27"
+        }
+      ],
+      "hints": [
+        "Quelles structures sont clippées : l’artère et le canal… ?",
+        "Que risque-t-on en confondant les canaux ?",
+        "Une douleur post-opératoire anormale doit-elle inquiéter ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cholécystectomie : on clippe et sectionne l’**artère cystique** et le **canal cystique** (après identification du triangle de Calot, « vue critique de sécurité »). Complication redoutée : **plaie de la voie biliaire principale** (fuite, sténose). Une douleur, une fièvre ou un ictère post-opératoires doivent faire rechercher une fuite biliaire ou un calcul résiduel."
+      },
+      "lessonLinks": [
+        "bil-lithiase"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-RADIO-QCM-002",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "RADIO",
+      "teacher": "Danse",
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "échographie",
+        "colique biliaire",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Patiente de 34ans, douleurs à l’hypochondre droit, on suspecte soit une colique biliaire ou cholécystite. Quel examen faire?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cholangio MR"
+        },
+        {
+          "key": "B",
+          "text": "CT-Scan"
+        },
+        {
+          "key": "C",
+          "text": "écho-endocsopie"
+        },
+        {
+          "key": "D",
+          "text": "Echographie",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "MRCP?"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 6,
+          "section": "Janvier 2025 — Radio",
+          "originalNumber": "32"
+        }
+      ],
+      "duplicateGroup": "bil-cholecystite-echo",
+      "hints": [
+        "Examen de première intention de la vésicule.",
+        "Non irradiant, disponible aux urgences.",
+        "Il voit très bien les calculs vésiculaires."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Pathologie vésiculaire suspectée : **échographie** en première intention. Cholangio-IRM et écho-endoscopie sont réservées à la recherche d’une lithiase de la **voie biliaire principale**."
+      },
+      "lessonLinks": [
+        "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-RADIO-QCM-003",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "RADIO",
+      "teacher": "Danse",
+      "chapter": "biliaire",
+      "subchapter": "cholecystite",
+      "tags": [
+        "cholécystite",
+        "échographie"
+      ],
+      "difficulty": 3,
+      "type": "single",
+      "stem": "En radiologie, parmi les 5 éléments diagnostiques suivants, 3 sont les plus importants pour le diagnostic d’une cholécystite (choisir 1 mauvaise réponse... ? Cette Q n’avait pas de sens) :",
+      "stemNote": "Les retranscripteurs estiment eux-mêmes que la consigne « n’avait pas de sens ». Le prénom des retranscripteurs a été retiré.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Epaississement de la paroi de plus de 4mm"
+        },
+        {
+          "key": "B",
+          "text": "Signe de Murphy échographique"
+        },
+        {
+          "key": "C",
+          "text": "Liquide périvésiculaire visualisé",
+          "note": "marquée en rouge dans la retranscription",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "Augmentation du diamètre transverse de la VB > 4cm"
+        },
+        {
+          "key": "E",
+          "text": "Visualisation de calculs ou de sludge dans la vésicule"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Consigne incohérente (3 importants sur 5, mais « 1 mauvaise » à choisir). En janvier 2024, la même question retient comme importants : Murphy échographique, diamètre transverse > 4 cm et calculs / sludge — ce qui exclurait À LA FOIS l’épaississement pariétal et le liquide péri-vésiculaire. Or l’épaississement pariétal est classiquement un critère majeur. Aucune réponse n’est retenue pour la correction automatique.",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 6,
+          "section": "Janvier 2025 — Radio",
+          "originalNumber": "33"
+        }
+      ],
+      "duplicateGroup": "bil-cholecystite-signes-echo",
+      "hints": [
+        "Comparez avec la question de 2024 sur le même thème.",
+        "Quels signes sont spécifiques, lesquels sont de simples conséquences de l’inflammation ?",
+        "Un liquide péri-vésiculaire peut avoir d’autres causes (ascite)."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Signes échographiques de cholécystite : **calcul** (souvent enclavé), **Murphy échographique**, **paroi épaissie** (> 3–4 mm, feuilletée), **distension** (hydrops, diamètre transverse > 4 cm), **liquide péri-vésiculaire**. Les plus spécifiques sont l’association calcul + Murphy échographique ; le liquide péri-vésiculaire et l’épaississement pariétal sont moins spécifiques (ascite, cirrhose, insuffisance cardiaque)."
+      },
+      "lessonLinks": [
+        "bil-cholecystite"
       ]
     }
   ]

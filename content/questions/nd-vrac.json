@@ -463,6 +463,71 @@
       "lessonLinks": [
         "colon-ccr"
       ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-027",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "biliaire",
+      "subchapter": "lithiase",
+      "tags": [
+        "lithiase pigmentaire"
+      ],
+      "difficulty": 1,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "La lithiase pigmentaire est plus rare que la lithiase cholestérique. Celle-ci est favorisé par ces conditions (2 bonnes réponses):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hypercholestérolémie"
+        },
+        {
+          "key": "B",
+          "text": "Parasitose",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Age avancé"
+        },
+        {
+          "key": "D",
+          "text": "Iléite terminale"
+        },
+        {
+          "key": "E",
+          "text": "Hémolyse chronique",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 43,
+          "section": "En vrac (Dewit)",
+          "originalNumber": "21"
+        }
+      ],
+      "duplicateGroup": "bil-lithiase-pigmentaire",
+      "hints": [
+        "Question très récurrente.",
+        "D’où vient le pigment biliaire ?",
+        "Une infection biliaire favorise aussi ces calculs."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Lithiase pigmentaire : hémolyse chronique, parasitoses / infections biliaires, cirrhose."
+      },
+      "lessonLinks": [
+        "bil-lithiase"
+      ]
     }
   ]
 }
