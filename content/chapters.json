@@ -383,11 +383,53 @@
   {
     "id": "pancreas",
     "title": "Pancréas",
-    "short": "Pancréatites aiguë et chronique, tumeurs",
+    "short": "Pancréatite aiguë (gravité, nécrose), pancréatite chronique et auto-immune, adénocarcinome, tumeurs kystiques",
     "icon": "🧪",
-    "status": "pending",
-    "subchapters": [],
-    "lessons": []
+    "status": "available",
+    "subchapters": [
+      {
+        "id": "aigue",
+        "title": "Pancréatite aiguë"
+      },
+      {
+        "id": "chronique",
+        "title": "Pancréatite chronique et auto-immune, insuffisance exocrine"
+      },
+      {
+        "id": "cancer",
+        "title": "Adénocarcinome du pancréas"
+      },
+      {
+        "id": "kystiques",
+        "title": "Tumeurs kystiques et TIPMP"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "panc-aigue",
+        "title": "Pancréatite aiguë",
+        "file": "pancreas/01-aigue.md",
+        "minutes": 12
+      },
+      {
+        "id": "panc-chronique",
+        "title": "Pancréatite chronique et pancréatites auto-immunes",
+        "file": "pancreas/02-chronique.md",
+        "minutes": 10
+      },
+      {
+        "id": "panc-cancer",
+        "title": "Adénocarcinome du pancréas",
+        "file": "pancreas/03-cancer.md",
+        "minutes": 10
+      },
+      {
+        "id": "panc-kystiques",
+        "title": "Tumeurs kystiques du pancréas",
+        "file": "pancreas/04-kystiques.md",
+        "minutes": 6
+      }
+    ]
   },
   {
     "id": "foie",

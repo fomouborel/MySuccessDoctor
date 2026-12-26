@@ -1801,6 +1801,316 @@
       "lessonLinks": [
         "bil-lithiase"
       ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-VF-002",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "élastase fécale"
+      ],
+      "difficulty": 1,
+      "type": "truefalse",
+      "stem": "propostion a propos du pancreas, les deux justes",
+      "stemNote": "Le retranscripteur ne se souvenait que d’une proposition, citée avec le mot « endocrine » de l’examen (corrigé par lui en « exocrine ») ; elle est présentée ici telle qu’elle figurait à l’examen.",
+      "statements": [
+        {
+          "key": "1",
+          "text": "L’élastase fécale représente la fonction endocrine du pancréas et peut se doser avec ou sans prise de Créon",
+          "expected": false,
+          "note": "« (c’était endocrine) … (c’était faux) »",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "inferred",
+      "answerNote": "Déduit du commentaire du retranscripteur (« c’était endocrine », « c’était faux ») : l’élastase reflète la fonction EXOCRINE.",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Je me souviens plus des justes sorry (retranscripteur)."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 10,
+          "section": "Janvier 2024 — Dewit",
+          "originalNumber": "7"
+        }
+      ],
+      "hints": [
+        "L’élastase est une enzyme digestive.",
+        "Endocrine = hormones (insuline) ; exocrine = enzymes.",
+        "Une seule erreur suffit à rendre la proposition fausse."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "L’élastase fécale explore la fonction **exocrine** ; la seconde partie est exacte (dosable sous Créon)."
+      },
+      "lessonLinks": [
+        "panc-chronique"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-QCM-005",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "pancréatite auto-immune",
+        "calcifications",
+        "IgG4"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "pancreas, dire la fausse",
+      "options": [
+        {
+          "key": "A",
+          "text": "plus de calcifications pancreatiques en cas de pancreatite autoimmune qu’alcoolique",
+          "expected": true,
+          "note": "(l’inverse)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Une pancreatite severe se caracterise par une defaillance d’organe >48h"
+        },
+        {
+          "key": "C",
+          "text": "Dans la pancreatite autoimmune de type I, igG4 retrouvées"
+        }
+      ],
+      "answerStatus": "inferred",
+      "answerNote": "Pas de marquage rouge ; déduit de l’annotation « (l’inverse) » du retranscripteur.",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 10,
+          "section": "Janvier 2024 — Dewit",
+          "originalNumber": "8"
+        }
+      ],
+      "duplicateGroup": "panc-pai",
+      "hints": [
+        "Quelle pancréatite chronique est typiquement calcifiante ?",
+        "Définition de la forme sévère (Atlanta).",
+        "Le type 1 appartient à quelle maladie systémique ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Les **calcifications** sont typiques de la pancréatite chronique **alcoolique** ; rares dans la PAI. Pancréatite sévère (Atlanta révisée) = défaillance d’organe **> 48 h**. PAI type 1 = IgG4."
+      },
+      "lessonLinks": [
+        "panc-chronique"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-QCM-006",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "pancréatite chronique",
+        "endoscopie",
+        "douleur"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "But d’un traitement par endoscopie lors d’une pancréatite chronique:",
+      "options": [
+        {
+          "key": "A",
+          "text": "traiter le diabète"
+        },
+        {
+          "key": "B",
+          "text": "traiter la stéatorrhée"
+        },
+        {
+          "key": "C",
+          "text": "traiter la douleur",
+          "expected": true,
+          "note": "+1 +1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "diminuer le risque de cancer"
+        },
+        {
+          "key": "E",
+          "text": "faire une pancréatectomie par endoscopie"
+        }
+      ],
+      "answerStatus": "proposed",
+      "answerNote": "Réponse issue de votes d’étudiants (+1 +1).",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 11,
+          "section": "Janvier 2024 — Dewit",
+          "originalNumber": "18"
+        }
+      ],
+      "hints": [
+        "Que fait-on par endoscopie : extraire, drainer, dilater ?",
+        "Un Wirsung obstrué par un calcul provoque quoi ?",
+        "L’endoscopie restaure-t-elle la fonction pancréatique ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Endoscopie (± lithotritie extracorporelle) : extraction des **calculs** du Wirsung, **prothèse** d’une sténose, drainage des pseudo-kystes → **soulager la douleur** liée à l’hyperpression canalaire. Elle ne corrige ni le diabète ni l’insuffisance exocrine."
+      },
+      "lessonLinks": [
+        "panc-chronique"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-QCM-007",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "adénocarcinome",
+        "tête du pancréas",
+        "symptômes"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Quels symptômes ne peuvent pas être observés dans un cancer de la tête du pancréas ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "aeg perte de poids"
+        },
+        {
+          "key": "B",
+          "text": "Ictère"
+        },
+        {
+          "key": "C",
+          "text": "Diabète"
+        },
+        {
+          "key": "D",
+          "text": "Sang dans les selles",
+          "expected": true,
+          "note": "+1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Douleurs irradiant dans le dos"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Nuance : un envahissement duodénal peut exceptionnellement saigner."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 11,
+          "section": "Janvier 2024 — Dewit",
+          "originalNumber": "21"
+        }
+      ],
+      "hints": [
+        "Ictère nu, douleur transfixiante, AEG…",
+        "Un diabète récent peut être révélateur.",
+        "Le pancréas n’est pas dans la lumière digestive."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cancer de la tête : **ictère** cholestatique, **douleur épigastrique transfixiante** (envahissement nerveux), **AEG**, **diabète récent**, parfois vomissements (sténose duodénale), Courvoisier-Terrier. Pas de rectorragie (sauf exception)."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-RADIO-QROC-001",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "RADIO",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "imagerie"
+      ],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Examen en premiere intention? Pour patiente aux urgences avec douleurs >48h suspicion pancreatite aigue",
+      "answerStatus": "unavailable",
+      "quality": [
+        "stem-only"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 17,
+          "section": "Janvier 2024 — Radio",
+          "originalNumber": "1"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Scanner abdominal injecté (après 48–72 h, quand le diagnostic est incertain ou pour évaluer la nécrose)"
+        ],
+        "keywords": [
+          "scanner injecté",
+          "48–72 h",
+          "nécrose",
+          "échographie pour la lithiase"
+        ],
+        "optional": [
+          "Échographie abdominale en parallèle pour rechercher une lithiase biliaire",
+          "Le diagnostic repose d’abord sur la clinique et la lipase (> 3 N)"
+        ],
+        "majorErrors": [
+          "Abdomen sans préparation",
+          "Scanner systématique dans les premières heures"
+        ],
+        "exampleAnswer": "Un scanner abdominal injecté : à plus de 48 h du début, il confirme le diagnostic si besoin et évalue la nécrose et les collections ; une échographie recherche en outre une origine biliaire."
+      },
+      "hints": [
+        "Le délai de 48 h est important.",
+        "Quel examen évalue la nécrose ?",
+        "Quel examen cherche une cause biliaire ?"
+      ],
+      "lessonLinks": [
+        "panc-aigue"
+      ]
     }
   ]
 }

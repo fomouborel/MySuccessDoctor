@@ -1846,6 +1846,270 @@
       "lessonLinks": [
         "bil-angiocholite"
       ]
+    },
+    {
+      "id": "DIGEST-2026-01-GASTRO-QCM-003",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "GASTRO",
+      "chapter": "pancreas",
+      "subchapter": "kystiques",
+      "tags": [
+        "tumeurs kystiques",
+        "TIPMP"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Laquelle de ces tumeurs n’est pas une tumeur kystique du pancréas",
+      "stemNote": "Discipline et enseignant non précisés dans la retranscription.",
+      "options": [
+        {
+          "key": "A",
+          "text": "cystadenome mucineux"
+        },
+        {
+          "key": "B",
+          "text": "Cystadenome sereux"
+        },
+        {
+          "key": "C",
+          "text": "Tumeur intracanalaire séreuse et mucineuse TIMPT"
+        },
+        {
+          "key": "D",
+          "text": "Adénocarcinome",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Tumeur stellaire solide ou qqchose comme ça"
+        }
+      ],
+      "answerStatus": "proposed",
+      "answerNote": "Réponse rouge suivie d’un point d’interrogation (« Adénocarcinome ? »).",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "E correspond probablement à la tumeur pseudo-papillaire et solide (de Frantz), qui peut avoir une composante kystique."
+      ],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 4,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "19"
+        }
+      ],
+      "hints": [
+        "Quatre lésions ont une composante kystique.",
+        "Le cancer pancréatique habituel est-il solide ou kystique ?",
+        "TIPMP = tumeur intracanalaire papillaire et mucineuse."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Lésions kystiques du pancréas : **cystadénome séreux** (bénin), **cystadénome mucineux** (femme, corps-queue, précancéreux), **TIPMP**, tumeur pseudo-papillaire et solide, pseudo-kystes. L’**adénocarcinome canalaire** est une tumeur **solide**."
+      },
+      "lessonLinks": [
+        "panc-kystiques"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-RADIO-QCM-002",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "RADIO",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "imagerie",
+        "artériographie"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Quel est la pire méthode pour exclure une anomalie du pancréas",
+      "stemNote": "Le prénom du retranscripteur a été retiré. La même question est citée dans la liste « questions dont je me souviens » (Échographie, Scanner, Artériographie, IRM).",
+      "options": [
+        {
+          "key": "a",
+          "text": "echo"
+        },
+        {
+          "key": "b",
+          "text": "CT"
+        },
+        {
+          "key": "c",
+          "text": "IRM"
+        },
+        {
+          "key": "d",
+          "text": "artériographie"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 5,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "25"
+        },
+        {
+          "file": "jan2026",
+          "page": 11,
+          "section": "Janvier 2026 — questions en vrac",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "hints": [
+        "Quel examen n’explore que la lumière des vaisseaux ?",
+        "Lequel est invasif ?",
+        "Lequel ne montre pas le parenchyme ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire (aucune correction dans les archives).** L’**artériographie** n’explore que les vaisseaux et est invasive : c’est la moins adaptée. (L’échographie, gênée par les gaz, est imparfaite mais reste un examen d’orientation.)"
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-GASTRO-QCM-004",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "GASTRO",
+      "teacher": "Deprez",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "pancréatite chronique",
+        "lipase",
+        "génétique"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Dans le diagnostic différentiel des pancréatites récurrentes ou chroniques, quelle est la proposition fausse (une seule réponse) ?",
+      "stemNote": "Enseignants mentionnés : Lancelot Marique / Pierre Deprez (HBP).",
+      "options": [
+        {
+          "key": "a",
+          "text": "Diagnostic repose sur des signes cliniques et des anomalies radiologiques intra-canalaire et intra-parenchymateux"
+        },
+        {
+          "key": "b",
+          "text": "Lipase toujours augmentée",
+          "expected": true,
+          "note": "dans la pancréatite chronique, parfois douleur importante sans hyperlipasémie",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "c",
+          "text": "Un test génétique sera utile, chez l’enfant ou l’adulte jeune, pour le diagnostic étiologique d’une pancréatite"
+        },
+        {
+          "key": "d",
+          "text": "La cause la + fréquente est toxique (alcool)"
+        },
+        {
+          "key": "e",
+          "text": "Une pancréatite chronique peut être asymptomatique."
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 8,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "37"
+        }
+      ],
+      "hints": [
+        "Méfiez-vous du mot « toujours ».",
+        "Un pancréas détruit peut-il encore libérer beaucoup d’enzymes ?",
+        "Quels gènes rechercher chez le jeune (PRSS1, SPINK1, CFTR) ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Dans la pancréatite chronique évoluée, le parenchyme est détruit : les poussées douloureuses peuvent survenir **sans hyperlipasémie**. Diagnostic : clinique + imagerie (calcifications, anomalies canalaires et parenchymateuses). Chez le sujet jeune : tests génétiques (**PRSS1, SPINK1, CFTR**)."
+      },
+      "lessonLinks": [
+        "panc-chronique"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-08-GASTRO-QCM-001",
+      "revision": 1,
+      "session": "2026-08",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "Grey-Turner"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Parmi ces affirmations concernant la pancréatite, laquelle est fausse ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dans nos régions la pancréatite chronique est liée à l’abus d’alcool"
+        },
+        {
+          "key": "B",
+          "text": "Mortalité liée au nombre d’organes en défaillance"
+        },
+        {
+          "key": "C",
+          "text": "En urgence le CT-scan n’est pas nécessaire"
+        },
+        {
+          "key": "D",
+          "text": "Le signe de Gray-Turner signe une pancréatite œdémateuse",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Un taux de lipases > 3x dans le sang fait partie du diagnostic"
+        }
+      ],
+      "answerStatus": "inferred",
+      "answerNote": "Pas de réponse marquée en août 2026 ; déduite de la question identique de la section Dewit (n° 84), où D est en rouge.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "aug2026",
+          "page": 1,
+          "section": "Août 2026 — Dewit",
+          "originalNumber": "5a"
+        }
+      ],
+      "duplicateGroup": "panc-grey-turner",
+      "hints": [
+        "Question identique à une question de la section Dewit.",
+        "Grey-Turner = ecchymose des flancs.",
+        "Œdémateuse = forme légère."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Grey-Turner = pancréatite nécrotico-hémorragique sévère."
+      },
+      "lessonLinks": [
+        "panc-aigue"
+      ]
     }
   ]
 }

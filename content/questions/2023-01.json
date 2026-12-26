@@ -2286,6 +2286,335 @@
         "bil-lithiase",
         "bil-cholecystite"
       ]
+    },
+    {
+      "id": "DIGEST-2023-01-GASTRO-QCM-006",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "prise en charge"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Question sur la pancréatite aigue trouver la fausse",
+      "stemNote": "« Injection Hartman » = soluté de Hartmann (Ringer lactate). « Signe de collen » = signe de Cullen.",
+      "options": [
+        {
+          "key": "A",
+          "text": "injection Hartman pour éviter le choc"
+        },
+        {
+          "key": "B",
+          "text": "Dans la prise en charge de la pancréatite aigue mesure de Ca et hormone thyroïdienne"
+        },
+        {
+          "key": "C",
+          "text": "signe de collen dans la pancréatique nécrotico-hémorragique"
+        },
+        {
+          "key": "D",
+          "text": "pas faire de CT scan dans l’urgence"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 21,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "19"
+        }
+      ],
+      "hints": [
+        "Le soluté de Hartmann est un cristalloïde.",
+        "Quels dosages font partie du bilan étiologique ?",
+        "Cullen = hématome péri-ombilical."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire (aucune correction dans les archives).** A, C et D sont exactes. **B** est la plus probablement fausse : on dose la **calcémie** et les **triglycérides**, pas les hormones thyroïdiennes."
+      },
+      "lessonLinks": [
+        "panc-aigue"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-GASTRO-COMB-003",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "adénocarcinome",
+        "élastase fécale",
+        "cystadénome"
+      ],
+      "difficulty": 3,
+      "type": "count",
+      "countOf": "true",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "stem": "Combien sont vraies?",
+      "stemNote": "Les choix de réponse n’ont pas été retranscrits ; ils sont remplacés ici par 0 à 5.",
+      "statements": [
+        {
+          "key": "A",
+          "text": "CA 19.9 intervient dans le suivi thérapeutique de l’adénocarcinome du pancréas."
+        },
+        {
+          "key": "B",
+          "text": "La tumeur de la queue du pancréas donne un ictère et des douleurs"
+        },
+        {
+          "key": "C",
+          "text": "Le cystadénome séreux est un précurseur de l’adénocarcinome du pancréas"
+        },
+        {
+          "key": "D",
+          "text": "Le tabac est un plus grand risque que la génétique et l’alcool"
+        },
+        {
+          "key": "E",
+          "text": "Le dosage de l'élastase fécale révèle le fonctionnement exocrine du pancréas et doit être dosé en l’absence de prise de Créon"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 21,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "20"
+        }
+      ],
+      "hints": [
+        "Évaluez chaque proposition, puis comptez.",
+        "Ces propositions reviennent dans la section Dewit.",
+        "La proposition D est jugée différemment selon les retranscriptions."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire (aucune correction dans les archives).** A vraie ; B fausse (queue → pas d’ictère) ; C fausse (séreux bénin) ; E fausse (dosable sous Créon). D : marquée « fausse » dans une question jumelle de Dewit, mais le tabac est bien le premier facteur de risque modifiable → **1 ou 2** vraies selon l’interprétation."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QCM-014",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "adénocarcinome",
+        "ictère",
+        "diabète",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "On découvre récemment un diabète et un ictère chez un patient fumeur. Il a perdu 5 kg le mois dernier. Quel est le diagnostic le plus probable ? (1 réponse)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Métastase hépatique colorectale"
+        },
+        {
+          "key": "B",
+          "text": "Hémangiome hépatique"
+        },
+        {
+          "key": "C",
+          "text": "Tumeur tête pancréas",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Lithiase vésiculaire"
+        },
+        {
+          "key": "E",
+          "text": "??"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 24,
+          "section": "Janvier 2023 — Chirurgie (Kartheuser)",
+          "originalNumber": "35"
+        }
+      ],
+      "duplicateGroup": "panc-ictere-diabete",
+      "hints": [
+        "Trois signes : diabète récent, ictère, amaigrissement.",
+        "Facteur de risque : tabac.",
+        "Quel organe produit l’insuline et est traversé par le cholédoque ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Diabète récent + ictère nu + amaigrissement** chez un fumeur : **adénocarcinome de la tête du pancréas** jusqu’à preuve du contraire → scanner pancréatique."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QCM-015",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "teacher": "Hubert",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "Whipple",
+        "duodéno-pancréatectomie céphalique",
+        "fistule pancréatique"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Chirurgie de whipple, laquelle est fausse",
+      "stemNote": "Question non numérotée, placée entre les n° 46 et 49 (section Hubert).",
+      "options": [
+        {
+          "key": "A",
+          "text": "on enleve les premiers cm du jéjunum (1iere anse grele)"
+        },
+        {
+          "key": "B",
+          "text": "la fistule pancreatique est la complication la plus rare",
+          "expected": true,
+          "note": "+1 +1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "on enleve le duodenum mais on peut preserver l’antre et le pylore"
+        },
+        {
+          "key": "D",
+          "text": "sais plus mais c’etait vrai"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 26,
+          "section": "Janvier 2023 — Chirurgie (Hubert)",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "panc-dpc",
+      "hints": [
+        "Quelle anastomose est la plus fragile ?",
+        "Que deviennent le duodénum et le pylore ?",
+        "Complication spécifique de la chirurgie pancréatique."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Duodéno-pancréatectomie céphalique** (Whipple) : exérèse de la tête du pancréas, du duodénum, de la 1re anse jéjunale, de la voie biliaire distale et de la vésicule (± antre, pylore conservé dans la variante de Traverso-Longmire). La **fistule pancréatique** est la complication **la plus fréquente** (≈ 10–20 %), surtout si pancréas mou et Wirsung fin."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-GASTRO-QROC-005",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "GASTRO",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "sévérité",
+        "Atlanta"
+      ],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Différence entre pancréatite aigue légère et modéré par rapport à la sévère ?",
+      "answerStatus": "unavailable",
+      "quality": [
+        "stem-only"
+      ],
+      "sourceComments": [
+        "Enseignant non précisé dans la liste des QROC de 2023."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 30,
+          "section": "Janvier 2023 — QROC",
+          "originalNumber": "(liste)"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Légère : pas de défaillance d’organe ni de complication",
+          "Modérément sévère : défaillance d’organe transitoire (< 48 h) et/ou complication locale ou systémique",
+          "Sévère : défaillance d’organe persistante (> 48 h)"
+        ],
+        "keywords": [
+          "classification d’Atlanta",
+          "défaillance d’organe",
+          "48 heures",
+          "complications locales"
+        ],
+        "optional": [
+          "Défaillances : respiratoire, rénale, cardiovasculaire (score de Marshall)",
+          "Complications locales : nécrose, collections, pseudo-kystes"
+        ],
+        "majorErrors": [
+          "Définir la sévérité par le taux de lipase"
+        ],
+        "exampleAnswer": "Selon la classification d’Atlanta révisée : la forme légère n’a ni défaillance d’organe ni complication ; la forme modérément sévère a une défaillance d’organe transitoire (< 48 h) et/ou des complications locales ; la forme sévère a une défaillance d’organe persistante (> 48 h)."
+      },
+      "hints": [
+        "Classification internationale.",
+        "Le critère clé est un type de défaillance…",
+        "… et sa durée."
+      ],
+      "lessonLinks": [
+        "panc-aigue"
+      ]
     }
   ]
 }

@@ -63,7 +63,7 @@ Un chapitre correspond à **un organe ou un grand ensemble physiopathologique** 
 | 5 | `colon` | Côlon et rectum | intégré (68 questions, 5 leçons) |
 | 6 | `procto` | Proctologie | à intégrer |
 | 7 | `biliaire` | Voies biliaires | intégré (49 questions, 5 leçons) |
-| 8 | `pancreas` | Pancréas | à intégrer |
+| 8 | `pancreas` | Pancréas | intégré (44 questions, 4 leçons) |
 | 9 | `foie` | Foie | à intégrer |
 | 10 | `urgences` | Abdomen aigu et chirurgie générale | à intégrer |
 | 11 | `pediatrie` | Pédiatrie digestive (toutes les questions d’enfant, voir § 6) | à intégrer |
@@ -158,6 +158,17 @@ Les questions Crohn de la partie « Intestin grêle » de la section Dewit sont 
 | `csp` | Cholangite sclérosante primitive et cholangite à IgG4 |
 | `tumeurs` | Cholangiocarcinome, cancer de la vésicule, Mirizzi |
 | `chirurgie` | Chirurgie biliaire (sans leçon propre : renvoie aux leçons lithiase, angiocholite, tumeurs) |
+
+**Pancréas**
+
+| `id` | Titre |
+|---|---|
+| `aigue` | Pancréatite aiguë |
+| `chronique` | Pancréatite chronique et auto-immune, insuffisance exocrine |
+| `cancer` | Adénocarcinome du pancréas (dont duodéno-pancréatectomie céphalique) |
+| `kystiques` | Tumeurs kystiques et TIPMP |
+
+La question pédiatrique sur la mucoviscidose (stéatorrhée du nourrisson) n’est pas rangée ici : elle ira dans le chapitre Pédiatrie (règle adulte / pédiatrie). Une question de pharmacologie (acide ursodésoxycholique) qui cite la pancréatite seulement comme distracteur ira dans Pharmacologie.
 
 Les questions de chirurgie hépato-bilio-pancréatique de l’ancien titulaire (section BERTRAND) sont dans un fichier source dédié (`nd-bertrand.json`), marquées `formerTeacher`. Seules les questions biliaires y sont pour l’instant ; les questions pancréas et foie de la même section rejoindront ce fichier avec leurs chapitres.
 

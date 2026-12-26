@@ -2168,6 +2168,138 @@
         "bil-lithiase",
         "bil-cholecystite"
       ]
+    },
+    {
+      "id": "DIGEST-2022-01-CHIR-COMB-001",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "CHIR",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "adénocarcinome",
+        "tête du pancréas",
+        "symptômes"
+      ],
+      "difficulty": 2,
+      "type": "count",
+      "countOf": "true",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5 (tout est bon)",
+        "6 (tout est faux)"
+      ],
+      "expectedChoice": "5 (tout est bon)",
+      "stem": "Quels sont les symptômes d’un adénocarcinome de la tête du pancréas ?",
+      "stemNote": "Discipline déduite (bloc de questions de chirurgie de la retranscription 2022).",
+      "statements": [
+        {
+          "key": "A",
+          "text": "Vomissement"
+        },
+        {
+          "key": "B",
+          "text": "Diabète récent"
+        },
+        {
+          "key": "C",
+          "text": "inappétence"
+        },
+        {
+          "key": "D",
+          "text": "Douleur irradiant vers le dos"
+        },
+        {
+          "key": "E",
+          "text": "Jaunisse-ictère"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 34,
+          "section": "Janvier 2022",
+          "originalNumber": "24"
+        }
+      ],
+      "hints": [
+        "Pensez à chaque organe voisin de la tête du pancréas.",
+        "Le duodénum entoure la tête.",
+        "Le pancréas endocrine peut aussi être touché."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Tous possibles : vomissements (sténose duodénale), diabète récent, anorexie / AEG, douleur transfixiante, ictère."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-CHIR-QCM-014",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "CHIR",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite nécrosante",
+        "nécrosectomie"
+      ],
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Pancréatite aiguë avec nécrose",
+      "stemNote": "Discipline déduite (bloc de questions de chirurgie de la retranscription 2022).",
+      "options": [
+        {
+          "key": "A",
+          "text": "Une surveillance à l'étage avec perfusion d’antibiotique est suffisante"
+        },
+        {
+          "key": "B",
+          "text": "Il faut mettre un drain et souvent on devra faire une nécrosectomie",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Si la nécrose se surinfecte, il faudra certainement faire une intervention chirurgicale"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "B est marquée en rouge, mais la nécrose pancréatique STÉRILE se traite de façon conservatrice : drainage et nécrosectomie sont réservés à la nécrose infectée (ou symptomatique), de préférence à distance (≥ 4 semaines, nécrose « organisée ») et selon une approche progressive (drainage percutané ou endoscopique, puis nécrosectomie mini-invasive). La question jumelle de Bertrand (« nécrotique ») retient la même réponse. Corrigée selon la réponse rouge, à confirmer.",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 34,
+          "section": "Janvier 2022",
+          "originalNumber": "26"
+        }
+      ],
+      "duplicateGroup": "panc-necrose",
+      "hints": [
+        "Les antibiotiques prophylactiques sont-ils recommandés ?",
+        "Quand la nécrose doit-elle être drainée ?",
+        "La chirurgie ouverte est-elle encore le premier geste ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Nécrose stérile : traitement médical. **Nécrose infectée** (fièvre, bulles d’air au scanner, ponction) : antibiotiques, puis **step-up approach** — drainage percutané ou endoscopique, puis nécrosectomie (endoscopique ou mini-invasive) si nécessaire ; la laparotomie est le dernier recours. Pas d’antibioprophylaxie systématique."
+      },
+      "lessonLinks": [
+        "panc-aigue"
+      ]
     }
   ]
 }

@@ -474,6 +474,410 @@
       "lessonLinks": [
         "bil-tumeurs"
       ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-043",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "duodéno-pancréatectomie céphalique",
+        "Berger",
+        "fistule pancréatique"
+      ],
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Concernant la duodéno-pancréatectomie céphalique (1 vraie)",
+      "options": [
+        {
+          "key": "a",
+          "text": "Peut être remplacé par une résection de la tête du pancréas avec conservation du cadre duodénal en cas de cancer de la tête du pancréas",
+          "note": "lettre marquée en rouge ; annotation « => Opération de Berger »",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "b",
+          "text": "Peut être un bon traitement en cas de certaines douleurs de pancréatite chronique",
+          "note": "surlignée en vert dans la retranscription",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "c",
+          "text": "Comporte toujours une anastomose entre le jéjunum et le pancréas"
+        },
+        {
+          "key": "d",
+          "text": "Ne comporte pas de risque de fistule biliaire"
+        },
+        {
+          "key": "e",
+          "text": "Comporte toujours un risque de fistule pancréatique d’autant moins que le Wirsung est fin"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Deux marquages concurrents : la lettre a est en rouge, la proposition b en vert. Or l’opération de Berger (résection de la tête avec conservation du duodénum) est une intervention pour la PANCRÉATITE CHRONIQUE, pas pour le cancer, qui impose une exérèse carcinologique (DPC). La proposition b paraît la seule vraie. Aucune réponse n’est retenue pour la correction automatique.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 75,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "2"
+        }
+      ],
+      "duplicateGroup": "panc-dpc",
+      "hints": [
+        "Une résection limitée peut-elle être carcinologique ?",
+        "Quelle maladie bénigne peut donner une masse céphalique douloureuse ?",
+        "Fistule pancréatique : pancréas mou et Wirsung fin, plus ou moins à risque ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La DPC traite les tumeurs de la tête et certaines **pancréatites chroniques** avec masse céphalique douloureuse. Les résections de la tête avec conservation duodénale (Beger, Frey) sont réservées à la pancréatite chronique. L’anastomose pancréatique peut être faite sur le jéjunum ou l’estomac ; le risque de fistule est **plus élevé** si le Wirsung est **fin** et le pancréas mou."
+      },
+      "lessonLinks": [
+        "panc-cancer",
+        "panc-chronique"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-044",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "adénocarcinome",
+        "imagerie",
+        "CPRE"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Patient 78 cancer pancréas. Concernant l'examen complémentaire. 1 seule affirmation fausse",
+      "options": [
+        {
+          "key": "a",
+          "text": "B Cholangiowirsungographie IRM est l’Examen de premier choix",
+          "expected": true,
+          "note": "« +1 seulement thérapeutique »",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "b",
+          "text": "C échographie abdominale peut orienter le diagnostic (voire quasi diagnostic complèt) du cancer"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "L’annotation « seulement thérapeutique » fait penser que la proposition originale portait sur la cholangio-wirsungographie RÉTROGRADE (CPRE), qui n’a plus de place diagnostique."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 76,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "6"
+        }
+      ],
+      "hints": [
+        "Quel est l’examen de référence du cancer du pancréas ?",
+        "La CPRE est-elle diagnostique ?",
+        "Ne retenez que l’examen en coupes injecté."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Examen de premier choix : **scanner thoraco-abdomino-pelvien injecté** (protocole pancréas). L’écho-endoscopie permet la **biopsie** ; la CPRE ne sert qu’au **drainage biliaire** (prothèse)."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-045",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "adénocarcinome",
+        "ictère",
+        "Courvoisier",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Homme de 63 ans, sans ATCD, fumeur, D+ épigastrique irradiante dans le dos, ne passant pas avec les ingestats, supportable. Son entourage lui a fait remarquer qu’il avait le teint jaune depuis peu. A l’anamnèse, le patient confirme qu’il présente des urines foncées. A l’examen clinique, la palpation n’évoque pas de douleur, mais une masse est palpable dans l’hypochondre droit. Aucune autre particularité en dehors de ça. Quel est votre diagnostic et/ou attitude?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ulcère duodénal perforé → on réfère en urgence le patient dans un centre spécialisé"
+        },
+        {
+          "key": "B",
+          "text": "Cholécystite aiguë → on commence d’emblée une antibiothérapie"
+        },
+        {
+          "key": "C",
+          "text": "carcinome de la tête du pancréas → on réfère le patient dans un centre spécialisé pour un bilan d’extension complet",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Hépatite aiguë → on fait une biologie pour confirmer ictère et cytolyse, et on fait une sérologie virale"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 76,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "7"
+        }
+      ],
+      "duplicateGroup": "panc-ictere-diabete",
+      "hints": [
+        "Ictère, urines foncées, masse non douloureuse de l’hypochondre droit.",
+        "Que pourrait être cette « masse » ?",
+        "Douleur transfixiante chez un fumeur."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Ictère cholestatique + **grosse vésicule palpable non douloureuse** (Courvoisier-Terrier) + douleur transfixiante chez un fumeur de 63 ans : **cancer de la tête du pancréas** → bilan (scanner) en centre expert."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-046",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "chirurgie",
+        "nécrose"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Pancréatite aiguë, ce qui ne justifie PAS une discussion pour la chirurgie (1 reponse) :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pancréatite biliaire"
+        },
+        {
+          "key": "B",
+          "text": "Apparition d'un pseudo-kyste volumineux dans le décours de la maladie"
+        },
+        {
+          "key": "C",
+          "text": "Diagnostic de nécrose pancreatique au début de la maladie",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Ct scan chez homme avec hyperleucocytose et fièvre, qui montre nécrose péri-pancréatique et bulles d'air"
+        },
+        {
+          "key": "E",
+          "text": "Perforation angle du colon gauche"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 77,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "12"
+        }
+      ],
+      "duplicateGroup": "panc-necrose",
+      "hints": [
+        "Une pancréatite biliaire implique un geste sur la vésicule.",
+        "Une nécrose récente, non infectée, s’opère-t-elle ?",
+        "Des bulles d’air dans la nécrose signifient quoi ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Une **nécrose précoce non infectée** ne justifie pas de geste. Justifient une discussion : pancréatite **biliaire** (cholécystectomie lors de la même hospitalisation), **pseudo-kyste** volumineux symptomatique, **nécrose infectée** (bulles d’air), **perforation colique**."
+      },
+      "lessonLinks": [
+        "panc-aigue"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCMM-014",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "adénocarcinome",
+        "bilan",
+        "duodéno-pancréatectomie céphalique"
+      ],
+      "difficulty": 3,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Dans un bilan ou traitement d’un adénocarcinome de la tête du pancréas : 2 réponses vraies",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dosage CA19.9 et PET CT",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Duodénopancréatectomie céphalique + résection AMS si elle est envahie"
+        },
+        {
+          "key": "C",
+          "text": "présence de méta au CT scan, on traite l’ictère par une anastomose cholédoque/intestin par laparotomie",
+          "note": "+1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "curage ganglionnaire + résection RO par duodénopancréatectomie céphalique",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "cholangio-wirsungographie rétrograde diagnostique si ictère obstructif"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Un vote (+1) porte aussi sur C. En pratique, chez un patient métastatique, l’ictère est drainé par prothèse endoscopique plutôt que par dérivation chirurgicale ; le TEP-scan n’est pas systématique partout."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 79,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "20"
+        }
+      ],
+      "hints": [
+        "L’envahissement de l’artère mésentérique supérieure rend-il la tumeur résécable ?",
+        "Comment drainer un ictère chez un patient métastatique ?",
+        "La CPRE a-t-elle un rôle diagnostique ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Bilan : scanner injecté, CA 19-9 (± TEP). Tumeur résécable : **DPC avec curage**, résection **R0**. Un envahissement de l’**artère** mésentérique supérieure contre-indique la chirurgie d’emblée (une résection **veineuse** est possible). Métastatique : prothèse biliaire endoscopique et chimiothérapie."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-047",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite nécrosante",
+        "nécrosectomie",
+        "drainage"
+      ],
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Concernant la pancréatite aiguë nécrotique, trouvez l’affirmation correcte ( 1 réponse attendue)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Le dosage de la CRP n’est pas important"
+        },
+        {
+          "key": "B",
+          "text": "L’hémoculture permet de diagnostiquer une surinfection"
+        },
+        {
+          "key": "C",
+          "text": "On garde le patient à l’étage pour 24h avec une perfusion"
+        },
+        {
+          "key": "D",
+          "text": "On fait un drainage percutané ou par endoscopie + nécrosectomie",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "(il y avait un truc avec l’origine biliaire du genre c’est pas très grave si origine biliare mais je sais plus exactement )"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Le drainage / la nécrosectomie concernent la nécrose infectée ou symptomatique (voir la question de janvier 2022)."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 79,
+          "section": "BERTRAND — chirurgie HBP (ancien titulaire)",
+          "originalNumber": "21"
+        }
+      ],
+      "duplicateGroup": "panc-necrose",
+      "hints": [
+        "La CRP est-elle un marqueur de gravité ?",
+        "Comment prouve-t-on une infection de la nécrose ?",
+        "Quelle est l’approche progressive (step-up) ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La **CRP** (> 150 mg/L à 48 h) est un marqueur de gravité. L’infection de la nécrose se prouve par l’imagerie (bulles d’air) ± ponction, pas par l’hémoculture. Traitement de la nécrose infectée : drainage percutané ou endoscopique, puis nécrosectomie si nécessaire."
+      },
+      "lessonLinks": [
+        "panc-aigue"
+      ]
     }
   ]
 }

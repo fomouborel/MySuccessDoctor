@@ -242,3 +242,14 @@ test('Voies biliaires : migration lithiasique et question radiologique contesté
   await page.getByRole('button', { name: 'Valider ma réponse' }).click();
   await expect(page.getByText(/Pas de correction de référence/)).toBeVisible();
 });
+
+test('Pancréas : élastase fécale sous Créon et question contestée', async ({ page }) => {
+  await go(page, '/question/DIGEST-ND-GASTRO-QCM-061');
+  await page.getByRole('button', { name: /^C\. Le dosage de l'élastase/ }).click();
+  await page.getByRole('button', { name: 'Valider ma réponse' }).click();
+  await expect(page.getByText('✅ Bonne réponse')).toBeVisible();
+  await go(page, '/question/DIGEST-ND-CHIR-QCM-043');
+  await page.getByRole('button', { name: /^b\. Peut être un bon traitement/ }).click();
+  await page.getByRole('button', { name: 'Valider ma réponse' }).click();
+  await expect(page.getByText(/Pas de correction de référence/)).toBeVisible();
+});

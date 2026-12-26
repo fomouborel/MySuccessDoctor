@@ -1347,6 +1347,397 @@
       "lessonLinks": [
         "bil-angiocholite"
       ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-008",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "teacher": "Danse / Annet",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "scanner"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Radiologie: Pancréatite ?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Il faut faire d'emblée un CT apres 12 heures"
+        },
+        {
+          "key": "b",
+          "text": "Il faudrait envisager un CT apres 48 heures du début de symptomes",
+          "expected": true
+        },
+        {
+          "key": "c",
+          "text": "Il ne faut jamais demander un US"
+        },
+        {
+          "key": "d",
+          "text": "Il faut faire systématiquement une IRM"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 97,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "1"
+        }
+      ],
+      "hints": [
+        "La nécrose est-elle visible dès les premières heures ?",
+        "L’échographie a-t-elle un rôle ?",
+        "Quel délai minimal ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Scanner injecté à **48–72 h** (ou plus tard) pour évaluer nécrose et collections ; échographie précoce pour la **lithiase biliaire**."
+      },
+      "lessonLinks": [
+        "panc-aigue"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCMM-001",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "teacher": "Danse / Annet",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "cholangio-pancréato-IRM",
+        "pancréatite chronique",
+        "image"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Radiologie: Image IRM des canaux biliaire et pancréatique. 2 réponses",
+      "stemNote": "L’image n’est pas disponible dans les archives.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Une image IRM avec injection de produit de contraste"
+        },
+        {
+          "key": "B",
+          "text": "Un adénocarcinome du pancréas"
+        },
+        {
+          "key": "C",
+          "text": "Une pancréatite chronique",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "IRM pondérée T1"
+        },
+        {
+          "key": "E",
+          "text": "dilatation des canaux en amont d’une sténose",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "image-missing"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 97,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "2"
+        }
+      ],
+      "hints": [
+        "Une cholangio-pancréato-IRM utilise-t-elle un produit de contraste ?",
+        "Quelle pondération rend la bile brillante ?",
+        "Wirsung irrégulier, dilaté, en « chapelet de lacs »…"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La **cholangio-pancréato-IRM** est une séquence fortement pondérée **T2**, **sans injection** (les liquides sont en hypersignal). Pancréatite chronique : Wirsung irrégulier, **dilaté en amont de sténoses**, branches secondaires ectasiques."
+      },
+      "lessonLinks": [
+        "panc-chronique"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-009",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "teacher": "Danse / Annet",
+      "chapter": "pancreas",
+      "subchapter": "kystiques",
+      "tags": [
+        "TIPMP",
+        "image"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quelle est cette pathologie (avec l’image de droite)",
+      "stemNote": "L’image n’est pas disponible dans les archives.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pancréatite chronique"
+        },
+        {
+          "key": "B",
+          "text": "Tumeur intra canalaire pancréatique mucineuse et papillaire",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Adénocarcinome du pancréas"
+        },
+        {
+          "key": "D",
+          "text": "Pancréatite aiguë"
+        },
+        {
+          "key": "E",
+          "text": "Cystadénome séreux"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "image-missing"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 98,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "5"
+        }
+      ],
+      "hints": [
+        "Sans image : quelle lésion kystique communique avec les canaux ?",
+        "Des « grappes » de kystes reliés au Wirsung…",
+        "Lésion mucineuse intracanalaire."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**TIPMP** : dilatation kystique du Wirsung (canal principal) et/ou des branches secondaires (« grappe de raisin »), **communiquant** avec le canal ; lésion **mucineuse**, précancéreuse."
+      },
+      "lessonLinks": [
+        "panc-kystiques"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-010",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "teacher": "Danse / Annet",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "scanner injecté",
+        "nécrose"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "PDC utile dans CT dans la pancréatite aigue??? pour détecter calcification? rehaussement de la paroi? Nécrose du parenchyme?",
+      "options": [
+        {
+          "key": "A",
+          "text": "détection d’une nécrose",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "détection de calcifications"
+        },
+        {
+          "key": "C",
+          "text": "évaluation de la stéatose hépatique"
+        },
+        {
+          "key": "D",
+          "text": "détecter une infiltration locale"
+        },
+        {
+          "key": "E",
+          "text": "Détecter l’épaisseur du canal de wirsung"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 98,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "7"
+        }
+      ],
+      "hints": [
+        "Les calcifications se voient-elles mieux avec ou sans injection ?",
+        "Un parenchyme nécrosé se rehausse-t-il ?",
+        "Le produit de contraste montre la perfusion."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le produit de contraste montre la **perfusion** : la **nécrose** apparaît comme un parenchyme qui **ne se rehausse pas**. Les calcifications se voient sans injection."
+      },
+      "lessonLinks": [
+        "panc-aigue"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-011",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "teacher": "Danse / Annet",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "adénocarcinome",
+        "scanner",
+        "hypovascularisation"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Le CT utilisé dans l’adénocarcinome du pancréas pour: (une réponse fausse)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pour détecter cette lésion hypervascularisée",
+          "expected": true,
+          "note": "faux, hypovascularisée",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Bilan local d’une tumeur"
+        },
+        {
+          "key": "C",
+          "text": "Métastases hépatiques"
+        },
+        {
+          "key": "D",
+          "text": "Dilatation de la voie biliaire principale"
+        },
+        {
+          "key": "E",
+          "text": "Nécrose du parenchyme"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 98,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "8"
+        }
+      ],
+      "hints": [
+        "Un adénocarcinome pancréatique est très fibreux.",
+        "Se rehausse-t-il plus ou moins que le pancréas sain ?",
+        "Quelles tumeurs pancréatiques sont hypervascularisées ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "L’adénocarcinome est **hypodense / hypovascularisé** (stroma fibreux) au temps pancréatique ; les tumeurs **neuro-endocrines** sont hypervascularisées. Le scanner fait le bilan local (vaisseaux), cherche les métastases et la dilatation biliaire et canalaire (« double canal »)."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-012",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "teacher": "Danse / Annet",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "pancréatite chronique",
+        "calcifications",
+        "image"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "A quoi correspond cette image?",
+      "stemNote": "L’image n’est pas disponible dans les archives.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Calcifications le long du trajet de l’artère splénique"
+        },
+        {
+          "key": "B",
+          "text": "Calcifications de pancréatite chronique",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Diverticulite"
+        },
+        {
+          "key": "D",
+          "text": "Pancréas normal"
+        },
+        {
+          "key": "E",
+          "text": "Aucune de ces réponses"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "image-missing"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 99,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "16"
+        }
+      ],
+      "hints": [
+        "Sans image : où se projettent des calcifications pancréatiques ?",
+        "Calcifications intracanalaires disséminées dans la glande.",
+        "Pathologie typiquement alcoolique."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Calcifications **intracanalaires** disséminées dans la loge pancréatique (visibles parfois dès l’ASP, au mieux au scanner sans injection) : **pancréatite chronique calcifiante**, typiquement alcoolique."
+      },
+      "lessonLinks": [
+        "panc-chronique"
+      ]
     }
   ]
 }

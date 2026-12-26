@@ -528,6 +528,78 @@
       "lessonLinks": [
         "bil-lithiase"
       ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-037",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "scanner",
+        "nécrose"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "(Dewit) Le CT scan et la pancreatite aigue (2 bonne reponses)",
+      "stemNote": "Seules les propositions A et E ont été retranscrites.",
+      "options": [
+        {
+          "key": "A",
+          "text": "on doit toujours faire un scanner en urgence devant une pancreatite aigue"
+        },
+        {
+          "key": "B",
+          "text": "?"
+        },
+        {
+          "key": "C",
+          "text": "?"
+        },
+        {
+          "key": "D",
+          "text": "?"
+        },
+        {
+          "key": "E",
+          "text": "le scanner permet de voir les coulés de necrose",
+          "note": "marquée en rouge dans la retranscription",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [
+        "La lettre D porte une marque rouge vide dans la retranscription."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 42,
+          "section": "En vrac (Dewit)",
+          "originalNumber": "11"
+        }
+      ],
+      "hints": [
+        "Le scanner est-il utile dès les premières heures ?",
+        "Quand voit-on le mieux la nécrose ?",
+        "Que montre le scanner injecté ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le scanner n’est **pas systématique en urgence** (sauf doute diagnostique) : il est réalisé après **72–96 h** pour évaluer la **nécrose** et les **collections** (score de Balthazar / CTSI)."
+      },
+      "lessonLinks": [
+        "panc-aigue"
+      ],
+      "answerNote": "Seule une des deux bonnes réponses est connue (E, en rouge) ; les propositions B à D n’ont pas été retranscrites. Pas de correction automatique possible."
     }
   ]
 }

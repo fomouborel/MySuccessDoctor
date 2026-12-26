@@ -1696,6 +1696,140 @@
       "lessonLinks": [
         "bil-cholecystite"
       ]
+    },
+    {
+      "id": "DIGEST-2025-01-GASTRO-QCMM-006",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "traitement",
+        "étiologie"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Dans le cas d’une pancréatite (2 fautes)",
+      "options": [
+        {
+          "key": "A",
+          "text": "on ne donne pas de Morphine afin de ne pas masquer une aggravation",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "la sévérité dépend de l’atteinte des Autres organes et de la durée"
+        },
+        {
+          "key": "C",
+          "text": "Causes : hypocalcémie, hypertriglycérides, nombreux médicaments",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "des taches sur le flanc (grey turner) sont signes d’une pancréatite Nécrotique"
+        },
+        {
+          "key": "E",
+          "text": "Donner ringer lactate en grande quantité pour éviter le choc"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 3,
+          "section": "Janvier 2025 — Dewit",
+          "originalNumber": "14"
+        }
+      ],
+      "hints": [
+        "Il faut cocher les deux FAUSSES.",
+        "La douleur doit-elle être soulagée ?",
+        "Calcium : trop ou pas assez ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La douleur doit être **traitée**, morphiniques compris. Les causes métaboliques sont l’**hypercalcémie** (et non l’hypocalcémie, qui est une conséquence et un signe de gravité) et l’**hypertriglycéridémie** (> 10 g/L). Sévérité = défaillance d’organe et sa **durée** (> 48 h)."
+      },
+      "lessonLinks": [
+        "panc-aigue"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-RADIO-QCMM-001",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "RADIO",
+      "teacher": "Danse",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "imagerie",
+        "scanner",
+        "IRM",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Patiente de 35 ans, dont la mère vient de décéder d’un cancer du pancréas. Elle se plaint de douleur épigastrique depuis 3 mois. On veut faire des examens qui rapportent le plus d’informations sur le pancréas. (2 réponses correctes)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Echo abdominale"
+        },
+        {
+          "key": "B",
+          "text": "CT abdomen",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "IRM abdomen",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Scintigraphie pancréas"
+        },
+        {
+          "key": "E",
+          "text": "Rx abdomen sans préparation"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 6,
+          "section": "Janvier 2025 — Radio",
+          "originalNumber": "31"
+        }
+      ],
+      "hints": [
+        "Le pancréas est rétropéritonéal.",
+        "Quel examen est gêné par les gaz digestifs ?",
+        "Deux examens en coupes."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le pancréas est mal vu en échographie (gaz) : **scanner** injecté et **IRM** (± écho-endoscopie) sont les examens les plus informatifs."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
     }
   ]
 }

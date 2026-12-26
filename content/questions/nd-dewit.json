@@ -6847,6 +6847,958 @@
       "lessonLinks": [
         "bil-angiocholite"
       ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-057",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "Grey-Turner",
+        "diagnostic"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Parmi ces affirmations concernant la pancréatite, laquelle est fausse ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dans nos régions la pancréatite chronique est liée à l’abus d’alcool",
+          "note": "80 % des pancréatites chroniques dues à l’alcool et au tabac",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Mortalité liée au nombre d’organes en défaillance"
+        },
+        {
+          "key": "C",
+          "text": "En urgence le CT-scan n’est pas nécessaire",
+          "note": "le faire après 3–4 jours pour rechercher des complications ; en urgence, échographie pour rechercher une lithiase biliaire",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "Le signe de Gray-Turner signe une pancréatite œdémateuse",
+          "expected": true,
+          "note": "œdémateuse = légère ; Grey-Turner = hématome des flancs, signe de gravité",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Un taux de lipases > 3x dans le sang fait partie du diagnostic",
+          "note": "oui, avec la douleur et l’imagerie : 2 critères sur 3",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Reposée telle quelle en août 2026."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 63,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "84"
+        }
+      ],
+      "duplicateGroup": "panc-grey-turner",
+      "hints": [
+        "Une ecchymose des flancs traduit quoi ?",
+        "Œdémateuse = forme légère.",
+        "Comparez avec le signe de Cullen (ombilic)."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Les signes de **Grey-Turner** (ecchymose des flancs) et de **Cullen** (péri-ombilicale) traduisent une **hémorragie rétropéritonéale** : pancréatite **nécrotico-hémorragique**, sévère — pas œdémateuse. Diagnostic de pancréatite aiguë : **2 critères sur 3** (douleur typique, lipase > 3 N, imagerie). Gravité = **défaillance d’organe** (persistante > 48 h = sévère)."
+      },
+      "lessonLinks": [
+        "panc-aigue"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-032",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "adénocarcinome",
+        "cystadénome",
+        "CA 19-9"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Quelles sont les deux propositions fausses:",
+      "options": [
+        {
+          "key": "A",
+          "text": "CA19.9 permet le suivi du cancer du pancréas",
+          "note": "oui mais pas le diagnostic !",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "La tumeur de la queue du pancréas donne un ictère et des douleurs",
+          "expected": true,
+          "note": "si cholestase : tumeur de la tête du pancréas",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Cystadénome séreux est le précurseur de l’adénocarcinome du pancréas",
+          "expected": true,
+          "note": "le séreux n’évolue JAMAIS en cancer ; c’est le cystadénome mucineux",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "?"
+        },
+        {
+          "key": "E",
+          "text": "?"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 64,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "85"
+        }
+      ],
+      "duplicateGroup": "panc-queue-ictere",
+      "hints": [
+        "Il faut cocher les deux FAUSSES.",
+        "Où passe le cholédoque ?",
+        "Séreux ou mucineux : lequel dégénère ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le cholédoque traverse la **tête** du pancréas : seule une tumeur céphalique donne un **ictère** (tumeur du corps / de la queue : douleurs, AEG, découverte tardive). Le **cystadénome séreux** est bénin ; ce sont les lésions **mucineuses** (cystadénome mucineux, TIPMP) qui sont précancéreuses. CA 19-9 : suivi, pas diagnostic."
+      },
+      "lessonLinks": [
+        "panc-cancer",
+        "panc-kystiques"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-058",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "adénocarcinome",
+        "facteurs de risque"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Qu’est-ce qui prédispose le plus à un adénocarcinome du pancréas ? (1 réponse vraie)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cancer du pancréas chez deux apparentés du premier degré",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "HNPCC"
+        },
+        {
+          "key": "C",
+          "text": "Mucoviscidose",
+          "note": "pancréatite",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "Tabac",
+          "note": "pancréatite",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Pancréatite chronique éthylique"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "NB des archives : facteurs de risque = tabac, diabète, obésité / sédentarité, groupe sanguin non O, hérédité ; homme > 40 ans."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 64,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "86"
+        }
+      ],
+      "hints": [
+        "Cherchez le risque relatif le plus élevé.",
+        "Une forme familiale multiplie fortement le risque.",
+        "Le tabac est le facteur le plus fréquent, mais pas le plus puissant."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le **cancer pancréatique familial** (≥ 2 apparentés au 1er degré) multiplie le risque par ~6 à 30 : c’est le facteur le plus puissant. Le **tabac** est le facteur **modifiable le plus fréquent** (risque ×2). Autres : pancréatite chronique, diabète récent, obésité, mutations BRCA2, Peutz-Jeghers, Lynch (risque modéré)."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-033",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "adénocarcinome",
+        "survie",
+        "CA 19-9"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Lesquelles de ces propositions sont fausses (2 réponses)",
+      "options": [
+        {
+          "key": "A",
+          "text": "CA 19.9 intervient dans le suivi thérapeutique de l’adénocarcinome du pancréas.",
+          "note": "oui mais pas diagnostic !",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "La tumeur de la queue du pancréas donne un ictère et des douleurs",
+          "expected": true,
+          "note": "si cholestase : tumeur de la tête",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Le cystadénome muqueux est un précurseur de l’adénocarcinome du pancréas",
+          "note": "oui ; le séreux n’évolue JAMAIS en cancer",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "La survie au cancer du pancréas est de 20% à 5 ans",
+          "expected": true,
+          "note": "< 5 % à 5 ans ; < 20 % si chirurgie « curative »",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "?"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 64,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "87"
+        }
+      ],
+      "duplicateGroup": "panc-queue-ictere",
+      "hints": [
+        "Il faut cocher les deux FAUSSES.",
+        "Quel cancer digestif a le plus mauvais pronostic ?",
+        "Où siège la tumeur qui donne un ictère ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Survie globale à 5 ans du cancer du pancréas : **< 10 %** (≈ 20–30 % après résection suivie de chimiothérapie). Ictère = tumeur de la **tête**."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-059",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "pancréatite auto-immune",
+        "IgG4"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Concernant les pancréatites auto-immunes : 1 réponse fausse",
+      "options": [
+        {
+          "key": "A",
+          "text": "La type II est associée à un taux élevé d’IgG4",
+          "expected": true,
+          "note": "c’est le type I",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "La type I touche plus fréquemment les hommes âgés",
+          "note": "± 10 ans de plus",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "La type II est associée à une IBD dans 30% des cas"
+        },
+        {
+          "key": "D",
+          "text": "Dans les pancréatites auto-immunes, il n’y a pas de pseudokystes, contrairement aux pancréatites chroniques alcooliques.",
+          "note": "atteinte autour des canaux entraînant leur destruction et oblitération, au lieu de calcifications et pseudo-kystes",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "La type I et la type II n’ont pas les mêmes caractéristiques histologiques",
+          "note": "IgG4 dans le type I",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 64,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "88"
+        }
+      ],
+      "duplicateGroup": "panc-pai",
+      "hints": [
+        "Un type fait partie d’une maladie systémique à IgG4.",
+        "L’autre est associé aux MICI.",
+        "Lequel touche l’homme âgé ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**PAI de type 1** : maladie systémique à **IgG4** (cholangite IgG4, sialadénite, fibrose rétropéritonéale), **homme âgé**, histologie LPSP, rechutes fréquentes. **Type 2** : IgG4 normales, sujet plus jeune, **homme = femme**, lésions granulocytaires épithéliales (GEL), associée à une **MICI** (≈ 20–30 %). Les deux répondent aux **corticoïdes** ; peu de calcifications et de pseudo-kystes."
+      },
+      "lessonLinks": [
+        "panc-chronique"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-060",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "lipase",
+        "bilan étiologique"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Concernant la pancréatite : 1 fausse",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dosage Ca++ et cholestérol pdt la prise en charge",
+          "note": "étiologie !",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Echo est utile pour exclure une pancréatite biliaire"
+        },
+        {
+          "key": "C",
+          "text": "?"
+        },
+        {
+          "key": "D",
+          "text": "Le CT n’est pas obligatoire en aigu",
+          "note": "sauf doute diagnostique ; 3–4 j après pour évaluer les complications",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Le suivi de la lipasémie est fait 1x/semaine à visée pronostic",
+          "expected": true,
+          "note": "inutile : ne change pas en fonction de la sévérité",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [
+        "Le bilan étiologique dose plutôt les triglycérides que le cholestérol."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 65,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "89"
+        }
+      ],
+      "hints": [
+        "La lipase sert-elle au pronostic ?",
+        "Son taux est-il corrélé à la gravité ?",
+        "Une fois le diagnostic posé, faut-il la redoser ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La lipase sert au **diagnostic** (> 3 N) ; son taux n’a **aucune valeur pronostique** et ne doit pas être suivi. Bilan étiologique : échographie (lithiase), calcémie, triglycérides, alcool, médicaments ; puis écho-endoscopie / IRM si idiopathique."
+      },
+      "lessonLinks": [
+        "panc-aigue"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-061",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "élastase fécale",
+        "insuffisance exocrine",
+        "cystadénome mucineux"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Trouvez la réponse fausse",
+      "options": [
+        {
+          "key": "A",
+          "text": "Le traitement curatif de l’adénocarcinome du pancréas est composé de chirurgie et Chimiothérapie.",
+          "note": "stades I–II : chirurgie et chimiothérapie ; III : chimio- et radiothérapie ; IV : palliatif",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Le cancer de la tête du pancréas présente notamment de la douleur et ictère",
+          "note": "oui, cholestase",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Le dosage de l'élastase fécale révèle le fonctionnement exocrine du pancréas et doit être dosé en l’absence de prise de Créon",
+          "expected": true,
+          "note": "dosage immunologique : interprétable que le patient soit traité ou non par Créon (normal > 200 µg/g de selles)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "Le cystadénome mucineux est précurseur du cancer du pancréas"
+        },
+        {
+          "key": "E",
+          "text": "Le dosage du CA19.9 permet de suivre cancer pancréas",
+          "note": "oui, pas diagnostic !",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Question très récurrente (Dewit ×4, 2023, 2024)."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 65,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "90"
+        }
+      ],
+      "duplicateGroup": "panc-elastase-creon",
+      "hints": [
+        "Le Créon est d’origine porcine.",
+        "Le dosage de l’élastase est immunologique et spécifique de l’élastase humaine.",
+        "Faut-il arrêter les enzymes avant ce dosage ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "L’**élastase fécale** est dosée par une méthode immunologique spécifique de l’élastase **humaine** : les extraits pancréatiques porcins (Créon) ne l’influencent pas → dosage possible **sous traitement**. Valeur normale > 200 µg/g ; < 100 µg/g = insuffisance exocrine sévère."
+      },
+      "lessonLinks": [
+        "panc-chronique"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-062",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "pancréatite chronique",
+        "étiologie",
+        "TIGAR-O"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "En occident, la pancréatite chronique adulte est principalement due (une réponse)",
+      "options": [
+        {
+          "key": "1",
+          "text": "À l’association tabagisme et consommation excessive d’alcool",
+          "expected": true,
+          "note": "80 %",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "2",
+          "text": "Aux infections chroniques des canaux pancréatiques"
+        },
+        {
+          "key": "3",
+          "text": "Aux médicaments",
+          "note": "étiologie",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "4",
+          "text": "Au diabète"
+        },
+        {
+          "key": "5",
+          "text": "Aux causes génétiques héréditaires",
+          "note": "étiologie",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "NB des archives : TIGAR-O = Toxique, Idiopathique, Génétique, Auto-immune, Récidives de pancréatite aiguë, Obstruction."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 65,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "91"
+        }
+      ],
+      "duplicateGroup": "panc-chronique-etiologie",
+      "hints": [
+        "Question très récurrente.",
+        "Deux toxiques s’associent.",
+        "Classification TIGAR-O : le T vient en premier."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Pancréatite chronique de l’adulte en Occident : **alcool** (≈ 70–80 %), avec un rôle aggravant et indépendant du **tabac**."
+      },
+      "lessonLinks": [
+        "panc-chronique"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-034",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "aigue",
+      "tags": [
+        "pancréatite aiguë",
+        "Cullen",
+        "tabac",
+        "facteurs de risque"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "2 réponses fausses ( ?? une pour moi)",
+      "options": [
+        {
+          "key": "1",
+          "text": "Le risque de cancer du pancréas est surtout lié à la consommation tabagique plus qu'à la consommation d'alcool ou à la génétique",
+          "expected": true,
+          "note": "FR de l’adénocarcinome = fumeurs, diabétiques, obèses / sédentaires, groupe sanguin autre que O, hérédité",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "2",
+          "text": "Le traitement de la pancréatite aiguë constitue notamment en la perfusion de grandes quantités de Lactate Ringer pour éviter le choc",
+          "note": "+ diète jusqu’à diminution des douleurs, antalgiques, puis réalimentation orale",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "3",
+          "text": "La mortalité de la pancréatite aiguë est fonction de la défaillance d'organes associée"
+        },
+        {
+          "key": "4",
+          "text": "En cas de pancréatite aiguë, le ct scan ne doit pas être réalisé en urgence sauf en cas de doute diagnostic"
+        },
+        {
+          "key": "5",
+          "text": "Le signe de Cullen se retrouve dans la pancréatite œdémateuse",
+          "expected": true,
+          "note": "Cullen = hématome péri-ombilical, signe de gravité",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Les propositions 1 et 5 sont marquées en rouge, mais le retranscripteur ne trouvait qu’une fausse (« ?? une pour moi ») : la proposition 1 est discutable, car le tabac est bien le principal facteur de risque modifiable (une forme familiale reste un risque plus puissant, d’où peut-être le « faux »). La proposition 5 est fausse sans ambiguïté. Corrigée selon les réponses rouges, à confirmer.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 65,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "92"
+        }
+      ],
+      "duplicateGroup": "panc-grey-turner",
+      "hints": [
+        "Il faut cocher les deux FAUSSES.",
+        "Un hématome péri-ombilical traduit-il une forme légère ?",
+        "Comparez tabac, alcool et génétique pour le cancer."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cullen et Grey-Turner = formes **sévères** hémorragiques. Pour le cancer : le tabac est le premier facteur de risque modifiable ; une prédisposition familiale forte est plus puissante mais rare."
+      },
+      "lessonLinks": [
+        "panc-aigue",
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-035",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "élastase fécale",
+        "pancréatite auto-immune"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "2 réponses fausses",
+      "options": [
+        {
+          "key": "1",
+          "text": "L’élastase fécale peut être dosée pour voir une insuffisance exocrine du pancréas mais cela doit se faire en l’absence de créon",
+          "expected": true,
+          "note": "dosage possible que le patient soit traité ou non par Créon",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "2",
+          "text": "Le traitement curatif de l’adénocarcinome du pancréas est composé de chimio et de chirurgie"
+        },
+        {
+          "key": "3",
+          "text": "Le cancer de la tête de pancréas peut donner des douleurs et un ictère"
+        },
+        {
+          "key": "4",
+          "text": "L’adénocarcinome mucineux a un potentiel malin"
+        },
+        {
+          "key": "5",
+          "text": "En cas de pancréatite auto-immune non à IgG4, les hommes sont plus touchés",
+          "expected": true,
+          "note": "autant les hommes que les femmes",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Proposition 4 : probablement « cystadénome mucineux » (retranscription)."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 66,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "93"
+        }
+      ],
+      "duplicateGroup": "panc-elastase-creon",
+      "hints": [
+        "Il faut cocher les deux FAUSSES.",
+        "Le dosage de l’élastase est-il gêné par le Créon ?",
+        "La PAI de type 2 a-t-elle une prédominance de sexe ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Élastase dosable sous Créon ; PAI de type 2 (non IgG4) : homme = femme."
+      },
+      "lessonLinks": [
+        "panc-chronique"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-063",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "CA 19-9",
+        "marqueurs tumoraux"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Marqueur tumoraux pour la cancer du pancréas ?",
+      "options": [
+        {
+          "key": "1",
+          "text": "CA19.9",
+          "expected": true,
+          "note": "pas mal de faux négatifs, élevé seulement si tumeur > 3 cm",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "2",
+          "text": "CA 125",
+          "note": "cancer de l’ovaire",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "3",
+          "text": "Alpha foetoprotéine",
+          "note": "hépatocarcinome, cancers de l’ovaire et du testicule ; peut augmenter en cas d’hépatite ou de cirrhose",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "4",
+          "text": "CEA",
+          "note": "cancer colorectal",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 66,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "94"
+        }
+      ],
+      "hints": [
+        "Un marqueur aussi élevé en cas de cholestase.",
+        "Il est utilisé pour le suivi.",
+        "Le chiffre 19 vous dit-il quelque chose ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**CA 19-9** : marqueur du cancer du pancréas (et des voies biliaires), utile pour le **suivi** et le pronostic ; faux positifs en cas de **cholestase** / angiocholite, faux négatifs chez les sujets Lewis négatifs (~5–10 %)."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-036",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "élastase fécale",
+        "adénocarcinome localement avancé"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Choissisez les 2 propositions vraies:",
+      "options": [
+        {
+          "key": "1",
+          "text": "L’élastase fécale peut être dosée pour voir une insuffisance exocrine du pancréas même si le patient est sous enzyme de substitution",
+          "expected": true
+        },
+        {
+          "key": "2",
+          "text": "Le cancer de la queue du pancréas se manifeste par un ictère et une douleur."
+        },
+        {
+          "key": "3",
+          "text": "Le traitement de l’adénocarcinome du pancréas au stade localement avancé est la chirurgie d’exérèse et la radiothérapie",
+          "expected": true,
+          "note": "annotation à côté de la réponse rouge : « chimiothérapie et radiothérapie »",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "4",
+          "text": "Adénome séreux a un potentiel malin",
+          "note": "séreux : JAMAIS de cancérisation",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "5",
+          "text": "En cas de pancréatite auto-immune non à IG4, les hommes sont plus touchés.",
+          "note": "autant hommes que femmes",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "La proposition 3 est en rouge, mais l’annotation écrite juste à côté la corrige (« chimiothérapie et radiothérapie ») : un cancer localement avancé n’est par définition pas résécable d’emblée. Seule la proposition 1 est clairement vraie ; la retranscription a peut-être perdu une proposition. Corrigée selon les réponses rouges, à confirmer.",
+      "quality": [
+        "transcription-error-suspected"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 66,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "95"
+        }
+      ],
+      "duplicateGroup": "panc-elastase-creon",
+      "hints": [
+        "Le Créon gêne-t-il le dosage de l’élastase humaine ?",
+        "« Localement avancé » = envahissement vasculaire : est-ce résécable d’emblée ?",
+        "Séreux ou mucineux ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Élastase dosable sous Créon. Cancer **localement avancé** (envahissement artériel) : **chimiothérapie** (FOLFIRINOX), ± radiothérapie, puis chirurgie seulement si la tumeur devient résécable."
+      },
+      "lessonLinks": [
+        "panc-chronique",
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-064",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "pancreas",
+      "subchapter": "chronique",
+      "tags": [
+        "pancréatite chronique",
+        "étiologie"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Concernant les étiologies de la pancréatite chronique dans nos pays (1 réponse)",
+      "options": [
+        {
+          "key": "1",
+          "text": "Elle est surtout héréditaire"
+        },
+        {
+          "key": "2",
+          "text": "Elle est surtout due au tabagisme et a l’alcoolisme excessif",
+          "expected": true,
+          "note": "80 %",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "3",
+          "text": "Elle est surtout du a des lithiases de la voie biliaire."
+        },
+        {
+          "key": "4",
+          "text": "?"
+        },
+        {
+          "key": "5",
+          "text": "Un truc avec l’obésité"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 66,
+          "section": "DEWIT — Pancréas",
+          "originalNumber": "96"
+        }
+      ],
+      "duplicateGroup": "panc-chronique-etiologie",
+      "hints": [
+        "Question très récurrente.",
+        "La lithiase biliaire cause surtout des pancréatites aiguës.",
+        "Deux toxiques."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Alcool et tabac. La lithiase biliaire donne des pancréatites **aiguës**, rarement chroniques."
+      },
+      "lessonLinks": [
+        "panc-chronique"
+      ]
     }
   ]
 }
