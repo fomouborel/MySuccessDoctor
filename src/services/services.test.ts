@@ -1,5 +1,5 @@
 import { describe, expect, it, beforeEach } from 'vitest';
-import { audienceOf, type Question } from '../content/schema';
+import { audienceOf, audiencesOf, inChapter, type Question } from '../content/schema';
 import { applyFilters, EMPTY_FILTERS } from '../features/quizzes/Filters';
 import { emptyAnswer, grade, isGradable } from './scoring';
 import { DAY, chapterMastery, computeState, coverage, computeAllStates, dueQuestions, schedule, type Attempt } from './progress';
@@ -157,6 +157,14 @@ describe('public adulte / pédiatrie', () => {
     expect(audienceOf(single)).toBe('adult');
     expect(audienceOf({ ...single, chapter: 'pediatrie' })).toBe('pedia');
     expect(audienceOf({ ...single, discipline: 'CHIRPED' })).toBe('pedia');
+  });
+  it('un·e adolescent·e d’un cours adulte est dans les deux chapitres et les deux publics', () => {
+    const ado = { ...single, chapter: 'mici', alsoInChapters: ['pediatrie'] } as Question;
+    expect(audiencesOf(ado)).toEqual(['adult', 'pedia']);
+    expect(inChapter(ado, 'mici') && inChapter(ado, 'pediatrie')).toBe(true);
+    expect(applyFilters([ado], { ...EMPTY_FILTERS, audience: 'adult' }, new Map())).toHaveLength(1);
+    expect(applyFilters([ado], { ...EMPTY_FILTERS, audience: 'pedia' }, new Map())).toHaveLength(1);
+    expect(applyFilters([ado], { ...EMPTY_FILTERS, chapter: 'pediatrie' }, new Map())).toHaveLength(1);
   });
   it('le filtre Adulte / Pédiatrie sélectionne les bonnes questions', () => {
     const ped = { ...single, id: 'P1', chapter: 'pediatrie', discipline: 'PEDIA' } as Question;

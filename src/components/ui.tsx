@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import type { AnswerStatus, Question } from '../content/schema';
-import { DISCIPLINE_LABELS, audienceOf } from '../content/schema';
+import { DISCIPLINE_LABELS, audiencesOf } from '../content/schema';
 import { sessionLabel } from '../content';
 import { STATUS_LABELS, type QuestionStatus, MASTERY_LABELS, type MasteryLevel } from '../services/progress';
 
@@ -68,7 +68,9 @@ export function QuestionMeta({ q }: { q: Question }) {
 }
 
 export function AudienceBadge({ q }: { q: Question }) {
-  return audienceOf(q) === 'pedia' ? <span className="badge pedia">👶 Pédiatrie</span> : null;
+  const a = audiencesOf(q);
+  if (a.length === 2) return <span className="badge pedia" title="Question d’un cours adulte, aussi rangée en Pédiatrie">👶 Adolescent · aussi en Pédiatrie</span>;
+  return a[0] === 'pedia' ? <span className="badge pedia">👶 Pédiatrie</span> : null;
 }
 
 export function SourceLine({ q }: { q: Question }) {

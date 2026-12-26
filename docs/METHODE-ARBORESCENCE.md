@@ -192,6 +192,7 @@ Chaque question d’archives reçoit, dans `content/questions/*.json` :
 | Champ | Règle |
 |---|---|
 | `chapter` | l’organe **principal** de la question (une seule valeur) |
+| `alsoInChapters` | chapitres **secondaires** où la question apparaît aussi (usage actuel : adolescents d’un cours adulte → `pediatrie`) |
 | `subchapter` | le thème dans ce chapitre (doit exister dans `chapters.json`) |
 | `lessonLinks` | 1 à 2 leçons qui permettent d’y répondre (affichées après la correction : « Revoir le cours ») |
 | `tags` | mots-clés libres : notion (« Zenker »), modalité (« imagerie »), « cas clinique »… |
@@ -217,6 +218,7 @@ Les examens séparent une partie **adulte** (« Gastro-entérologie adulte » De
 | **Public d’une question** | calculé automatiquement : **Pédiatrie** si `chapter = pediatrie` ou discipline `PEDIA` / `CHIRPED`, sinon **Adulte**. Une question d’enfant posée dans une autre discipline (ex. une QCM « clinique » ou de radiologie sur une invagination) est rangée dans `pediatrie` pour être comptée comme pédiatrique. |
 | **Filtre** | « Adulte / Pédiatrie » dans Entraînement et Anciens examens (banque complète) |
 | **Badge** | « 👶 Pédiatrie » sur chaque question d’enfant (rien n’est ajouté sur les questions adultes, pour ne pas surcharger l’affichage) |
+| **Adolescents posés dans un cours ADULTE** (décision du 26/12/2026) | rangés **dans les deux** : chapitre d’organe (principal) **et** chapitre `pediatrie` via le champ `alsoInChapters: ["pediatrie"]` ; ils comptent pour les deux publics (filtre Adulte et filtre Pédiatrie) ; badge « 👶 Adolescent · aussi en Pédiatrie ». Exemples : « Ado Crohn depuis 6 ans » (chirurgie Léonard 2024), « jeune fille de 16 ans, biopsie duodénale » (anatomo-pathologie 2017). |
 
 **Pour ENDOCRINO ACADEMY** : appliquer la même règle si les examens comportent une partie pédiatrique (endocrinologie pédiatrique dans son propre chapitre, filtre et badge identiques). Adapter la fonction `audienceOf` si la partie pédiatrique y porte un autre nom.
 

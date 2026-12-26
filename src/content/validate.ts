@@ -62,6 +62,10 @@ export function validateContent(input: ContentInput): { errors: string[]; questi
     // Décision : les questions pédiatriques sont rangées UNIQUEMENT dans le chapitre Pédiatrie.
     if ((q.discipline === 'PEDIA' || q.discipline === 'CHIRPED') && q.chapter !== 'pediatrie')
       errors.push(`${where} : question pédiatrique hors du chapitre « pediatrie »`);
+    for (const extra of q.alsoInChapters ?? []) {
+      if (!chapters.some((c) => c.id === extra)) errors.push(`${where} : chapitre secondaire inconnu ${extra}`);
+      if (extra === q.chapter) errors.push(`${where} : chapitre secondaire identique au chapitre principal`);
+    }
     for (const l of q.lessonLinks ?? []) if (!lessonIds.has(l)) errors.push(`${where} : leçon liée inconnue ${l}`);
 
     if (input.mediaFiles) for (const m of q.media ?? []) if (!input.mediaFiles.includes(m.src)) errors.push(`${where} : image introuvable ${m.src}`);

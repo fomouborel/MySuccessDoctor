@@ -3,7 +3,7 @@
  */
 import chaptersRaw from '../../content/chapters.json';
 import examsRaw from '../../content/exams.json';
-import { chapterSchema, examSchema, questionFileSchema, type Chapter, type Exam, type Question } from './schema';
+import { chapterSchema, examSchema, inChapter, questionFileSchema, type Chapter, type Exam, type Question } from './schema';
 
 const questionModules = import.meta.glob('../../content/questions/*.json', { eager: true, import: 'default' });
 const lessonModules = import.meta.glob('../../content/lessons/**/*.md', { eager: true, query: '?raw', import: 'default' });
@@ -25,7 +25,7 @@ export function lessonMarkdown(file: string): string | undefined {
 export const lessonById = new Map(chapters.flatMap((c) => c.lessons.map((l) => [l.id, { ...l, chapterId: c.id }] as const)));
 
 export function questionsOfChapter(chapterId: string): Question[] {
-  return questions.filter((q) => q.chapter === chapterId);
+  return questions.filter((q) => inChapter(q, chapterId));
 }
 
 /** Ordre « examen d'origine » : par page, puis numéro d'origine. */

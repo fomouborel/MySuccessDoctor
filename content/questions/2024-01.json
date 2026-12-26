@@ -1073,7 +1073,7 @@
       "answerStatus": "proposed",
       "quality": [],
       "sourceComments": [
-        "Question posée dans la partie chirurgie adulte (Léonard) : rangée ici malgré l’âge du patient (adolescent)."
+        "Adolescent·e dans un cours adulte : question rangée dans ce chapitre ET dans le chapitre Pédiatrie (décision du 26/12/2026)."
       ],
       "provenance": [
         {
@@ -1095,6 +1095,9 @@
       },
       "lessonLinks": [
         "mici-chirurgie"
+      ],
+      "alsoInChapters": [
+        "pediatrie"
       ]
     }
   ]

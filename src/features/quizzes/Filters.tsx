@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { usePersistentState } from '../../state/usePersistentState';
 import { chapters, questions, sessionLabel } from '../../content';
 import type { Question } from '../../content/schema';
-import { DISCIPLINE_LABELS, audienceOf } from '../../content/schema';
+import { DISCIPLINE_LABELS, audiencesOf, inChapter } from '../../content/schema';
 import { STATUS_LABELS, type QuestionState, type QuestionStatus } from '../../services/progress';
 import { TYPE_LABELS } from '../../components/ui';
 
@@ -24,11 +24,11 @@ export const EMPTY_FILTERS: FilterValues = { session: '', teacher: '', disciplin
 export function applyFilters(qs: Question[], f: FilterValues, states: Map<string, QuestionState>): Question[] {
   return qs.filter(
     (q) =>
-      (!f.audience || audienceOf(q) === f.audience) &&
+      (!f.audience || audiencesOf(q).includes(f.audience as 'adult' | 'pedia')) &&
       (!f.session || q.session === f.session) &&
       (!f.teacher || (q.teacher ?? '—') === f.teacher) &&
       (!f.discipline || q.discipline === f.discipline) &&
-      (!f.chapter || q.chapter === f.chapter) &&
+      (!f.chapter || inChapter(q, f.chapter)) &&
       (!f.subchapter || q.subchapter === f.subchapter) &&
       (!f.type || q.type === f.type) &&
       (!f.difficulty || String(q.difficulty) === f.difficulty) &&
@@ -68,7 +68,7 @@ export function Filters({ value, onChange, compact }: { value: FilterValues; onC
           <select aria-label="Chapitre" value={value.chapter} onChange={set('chapter')}>
             <option value="">Tous</option>
             {chapters
-              .filter((c) => questions.some((q) => q.chapter === c.id))
+              .filter((c) => questions.some((q) => inChapter(q, c.id)))
               .map((c) => (
                 <option key={c.id} value={c.id}>
                   {c.title}
@@ -80,10 +80,10 @@ export function Filters({ value, onChange, compact }: { value: FilterValues; onC
           Adulte / Pédiatrie
           <select aria-label="Adulte / Pédiatrie" value={value.audience} onChange={set('audience')}>
             <option value="">Les deux</option>
-            <option value="adult">Adulte ({questions.filter((q) => audienceOf(q) === 'adult').length})</option>
+            <option value="adult">Adulte ({questions.filter((q) => audiencesOf(q).includes('adult')).length})</option>
             <option value="pedia">
-              Pédiatrie ({questions.filter((q) => audienceOf(q) === 'pedia').length}
-              {questions.some((q) => audienceOf(q) === 'pedia') ? '' : ' — chapitre à venir'})
+              Pédiatrie ({questions.filter((q) => audiencesOf(q).includes('pedia')).length}
+              {questions.some((q) => audiencesOf(q).includes('pedia')) ? '' : ' — chapitre à venir'})
             </option>
           </select>
         </label>

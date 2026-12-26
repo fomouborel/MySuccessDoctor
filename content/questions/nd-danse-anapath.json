@@ -485,7 +485,8 @@
       "tags": [
         "maladie cœliaque",
         "image",
-        "cas clinique"
+        "cas clinique",
+        "adolescent"
       ],
       "clinical": true,
       "difficulty": 1,
@@ -525,7 +526,8 @@
       "answerStatus": "proposed",
       "quality": [],
       "sourceComments": [
-        "Image extraite de la Compilation (p.107) ; l’association image ↔ question est déduite de la mise en page (la même image figure p.105 et p.109)."
+        "Image extraite de la Compilation (p.107) ; l’association image ↔ question est déduite de la mise en page (la même image figure p.105 et p.109).",
+        "Adolescent·e dans un cours adulte : question rangée dans ce chapitre ET dans le chapitre Pédiatrie (décision du 26/12/2026)."
       ],
       "provenance": [
         {
@@ -548,6 +550,9 @@
       },
       "lessonLinks": [
         "grele-malabsorption"
+      ],
+      "alsoInChapters": [
+        "pediatrie"
       ]
     },
     {

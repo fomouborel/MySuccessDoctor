@@ -23,8 +23,27 @@ export const DISCIPLINE_LABELS: Record<Discipline, string> = {
 
 /** Public visé par la question : partie adulte ou partie pédiatrique de l'examen. */
 export type Audience = 'adult' | 'pedia';
-export function audienceOf(q: { chapter: string; discipline: Discipline }): Audience {
-  return q.chapter === 'pediatrie' || q.discipline === 'PEDIA' || q.discipline === 'CHIRPED' ? 'pedia' : 'adult';
+type ChapterRef = { chapter: string; alsoInChapters?: string[]; discipline: Discipline };
+
+/** La question appartient-elle à ce chapitre (chapitre principal ou chapitre secondaire) ? */
+export function inChapter(q: ChapterRef, chapterId: string): boolean {
+  return q.chapter === chapterId || (q.alsoInChapters?.includes(chapterId) ?? false);
+}
+
+/**
+ * Publics d'une question.
+ * - chapitre Pédiatrie ou discipline pédiatrique → Pédiatrie ;
+ * - adolescents posés dans un cours adulte, rangés aussi en Pédiatrie (alsoInChapters) → Adulte ET Pédiatrie ;
+ * - sinon → Adulte.
+ */
+export function audiencesOf(q: ChapterRef): Audience[] {
+  if (q.chapter === 'pediatrie' || q.discipline === 'PEDIA' || q.discipline === 'CHIRPED') return ['pedia'];
+  if (q.alsoInChapters?.includes('pediatrie')) return ['adult', 'pedia'];
+  return ['adult'];
+}
+/** Public principal (rétro-compatibilité). */
+export function audienceOf(q: ChapterRef): Audience {
+  return audiencesOf(q)[0];
 }
 export const AUDIENCE_LABELS: Record<Audience, string> = { adult: 'Adulte', pedia: 'Pédiatrie' };
 
@@ -97,6 +116,8 @@ const baseFields = {
   teacher: z.string().optional(),
   formerTeacher: z.boolean().optional(),
   chapter: z.string().min(1),
+  /** Chapitres secondaires où la question apparaît aussi (ex. adolescent d'un cours adulte → 'pediatrie'). */
+  alsoInChapters: z.array(z.string()).optional(),
   subchapter: z.string().optional(),
   tags: z.array(z.string()),
   clinical: z.boolean().optional(),

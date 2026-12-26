@@ -4,7 +4,7 @@ import { exams, questions, questionsOfExam, questionById, caseSteps, chapters, s
 
 const availableChapters = () => chapters.filter((c) => c.status === 'available').map((c) => c.title).join(', ');
 import type { Question } from '../../content/schema';
-import { DISCIPLINE_LABELS } from '../../content/schema';
+import { DISCIPLINE_LABELS, inChapter } from '../../content/schema';
 import { useProgress } from '../../state/ProgressContext';
 import { db, type ExamSession } from '../../services/db';
 import { emptyAnswer, grade, isAnswered, type Grade, type UserAnswer } from '../../services/scoring';
@@ -238,7 +238,7 @@ export function MockExamsPage() {
     let title: string;
     let kind: ExamSession['kind'] = 'custom';
     if (source === 'mix') {
-      pool = keepCasesTogether(shuffle(questions.filter((q) => !chapter || q.chapter === chapter)).slice(0, count), questions);
+      pool = keepCasesTogether(shuffle(questions.filter((q) => !chapter || inChapter(q, chapter))).slice(0, count), questions);
       title = `Examen blanc personnalisé (${pool.length} questions)`;
     } else {
       pool = keepCasesTogether(questionsOfExam(source), questions);
