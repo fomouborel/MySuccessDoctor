@@ -1471,6 +1471,461 @@
       "lessonLinks": [
         "mici-traitement"
       ]
+    },
+    {
+      "id": "DIGEST-2022-01-CHIR-QCM-009",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "CHIR",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "diverticulite",
+        "chirurgie urgente",
+        "péritonite"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "On diagnostique une diverticulite à un patient. Laquelle des situations suivantes justifie une prise en charge chirurgicale urgente?",
+      "options": [
+        {
+          "key": "A",
+          "text": "abcès au méso-sigmoïde de 3 cm"
+        },
+        {
+          "key": "B",
+          "text": "péritonite généralisée",
+          "expected": true,
+          "note": "car perforation donc risque de péritonite",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "épaississement symétrique des parois du sigmoïde"
+        },
+        {
+          "key": "D",
+          "text": "épaississement asymétrique des parois du sigmoïde"
+        },
+        {
+          "key": "E",
+          "text": "une image au CT avec des bulles d’air extra-digestive à côté du sigmoïde"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 32,
+          "section": "Janvier 2022",
+          "originalNumber": "6"
+        }
+      ],
+      "hints": [
+        "Un petit abcès se traite-t-il chirurgicalement ?",
+        "Quelques bulles d’air localisées = perforation couverte.",
+        "Quelle situation est une urgence chirurgicale absolue ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Diverticulite : **péritonite généralisée** (Hinchey III–IV) = chirurgie urgente. Abcès < 3–4 cm : antibiotiques ; plus gros : drainage percutané. Quelques bulles d’air péri-sigmoïdiennes (perforation couverte) : traitement médical sous surveillance le plus souvent."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-CHIR-QCM-010",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "CHIR",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "Hartmann"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "On réalise une opération de Hartmann dans quel cas ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Colite aiguë fulminante"
+        },
+        {
+          "key": "B",
+          "text": "Volvulus"
+        },
+        {
+          "key": "C",
+          "text": "Cancer transverse du côlon"
+        },
+        {
+          "key": "D",
+          "text": "Péritonite sur diverticulite",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Diverticulite non compliquée"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 33,
+          "section": "Janvier 2022",
+          "originalNumber": "10"
+        }
+      ],
+      "duplicateGroup": "colon-hartmann-indication",
+      "hints": [
+        "Question très récurrente.",
+        "Abdomen septique.",
+        "On évite l’anastomose."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Hartmann : péritonite sur diverticulite."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-CHIR-QCMM-001",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "CHIR",
+      "chapter": "colon",
+      "subchapter": "rectum",
+      "tags": [
+        "cancer du rectum",
+        "Buess"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "homme, 65 ans: dans quelles conditions on peut envisager une résection de la tumeur par voie transanale (buess)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "lésion < 3cm",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "tumeur uT3N0M0"
+        },
+        {
+          "key": "c",
+          "text": "tumeurs bien différenciée",
+          "expected": true
+        },
+        {
+          "key": "d",
+          "text": "tumeur non différenciée"
+        },
+        {
+          "key": "e",
+          "text": "tumeur uT2N0M0"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 33,
+          "section": "Janvier 2022",
+          "originalNumber": "12"
+        }
+      ],
+      "duplicateGroup": "colon-buess",
+      "hints": [
+        "Question très récurrente.",
+        "Faible risque ganglionnaire.",
+        "Taille et différenciation."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Exérèse locale : uT1N0, < 3 cm, bien différencié."
+      },
+      "lessonLinks": [
+        "colon-rectum"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-CHIR-QCM-011",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "CHIR",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer du côlon droit",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Une femme de 64 ans présente une masse en FID avec des douleurs vagues depuis 3 mois. Elle a une dyspnée de novo de grade 3 et a perdu du poids (poids de forme 66 kg). Quel est le diagnostic le plus probable ?",
+      "stemNote": "Énoncé légèrement corrigé (« a ,kgtpoids de forme 66 kg » dans la retranscription).",
+      "options": [
+        {
+          "key": "A",
+          "text": "Iléite"
+        },
+        {
+          "key": "B",
+          "text": "Tumeur caecale",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Maladie de Crohn"
+        },
+        {
+          "key": "D",
+          "text": "RCUH"
+        },
+        {
+          "key": "E",
+          "text": "Colite"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 33,
+          "section": "Janvier 2022",
+          "originalNumber": "15"
+        }
+      ],
+      "duplicateGroup": "colon-masse-fid-agee",
+      "hints": [
+        "L’âge oriente.",
+        "La dyspnée traduit une anémie.",
+        "Masse + anémie sans occlusion : quel côté du côlon ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Femme âgée, masse de la FID, amaigrissement, dyspnée (anémie) : cancer du cæcum."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-CHIR-QCM-012",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "CHIR",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer du sigmoïde",
+        "occlusion"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Quel est le symptôme typique du cancer sigmoÏde?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Anémie"
+        },
+        {
+          "key": "B",
+          "text": "Occlusion",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Fièvre"
+        },
+        {
+          "key": "D",
+          "text": "Douleurs abdominales"
+        },
+        {
+          "key": "E",
+          "text": "Diarrhées"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 33,
+          "section": "Janvier 2022",
+          "originalNumber": "16"
+        }
+      ],
+      "duplicateGroup": "colon-sigmoide-occlusion",
+      "hints": [
+        "Question très récurrente.",
+        "Lumière étroite à gauche.",
+        "Le côlon droit donne plutôt une anémie."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cancer du sigmoïde : occlusion."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-ANAPATH-QCMM-001",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "ANAPATH",
+      "chapter": "colon",
+      "subchapter": "rectum",
+      "tags": [
+        "cancer du rectum",
+        "anatomo-pathologie",
+        "mésorectum"
+      ],
+      "difficulty": 3,
+      "type": "multiple",
+      "expectedCount": 3,
+      "stem": "Anat path: Cancer rectum chez patient 49 ans, rôle de l’anatomopathologiste ( 3 propo justes)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Confirmer que c’est un ADC",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Staging (c’était plus développé mais en gros c’est ça)",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Évaluer réponse au TT via « Drozak » et confirmer ADC"
+        },
+        {
+          "key": "D",
+          "text": "Voir la circonférence de la résection du mésorectum",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "(proposition non retranscrite, fausse)"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "« Drozak » = probablement la classification de Dworak (régression tumorale après traitement néo-adjuvant). Cette proposition paraît elle aussi juste en pratique ; elle a peut-être été jugée fausse pour une autre partie de sa formulation."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 36,
+          "section": "Janvier 2022 — Anatomo-pathologie",
+          "originalNumber": "36"
+        }
+      ],
+      "hints": [
+        "Avant, pendant et après le traitement : que doit dire le pathologiste ?",
+        "Que signifie « marge circonférentielle » ?",
+        "La qualité de l’exérèse du mésorectum est un facteur pronostique."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Rôle du pathologiste dans le cancer du rectum : **confirmer l’adénocarcinome** (biopsie), **stadifier** la pièce (pTNM, nombre de ganglions examinés, emboles, engainements), évaluer la **marge circonférentielle** et la **qualité du mésorectum** (facteurs pronostiques majeurs), et le **grade de régression** après traitement néo-adjuvant (Dworak, Mandard)."
+      },
+      "lessonLinks": [
+        "colon-rectum"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-GASTRO-QROC-003",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "diverticulite",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Un patient âgé de 65 ans se présente pour douleurs abdominales intenses depuis 24 heures. A l'examen clinique FC 72 bpm fièvre a 37.8 sensibilité et défense au niveau de l'hypochondre gauche. Il arrive en consultation et se plaint de modification de son transit. A noter qu'il prend comme médicament metformine et beta bloquant.\nQuel est votre diagnostic ?",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse retranscrite avec un point d’interrogation (« Diverticulite ? »).",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "La FC normale s’explique probablement par le bêta-bloquant (piège de l’énoncé)."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 41,
+          "section": "Janvier 2022 — QROC Dewit",
+          "originalNumber": "98"
+        }
+      ],
+      "duplicateGroup": "colon-diverticulite-qroc",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Diverticulite sigmoïdienne (ou du côlon gauche)"
+        ],
+        "keywords": [
+          "diverticulite",
+          "fosse iliaque gauche",
+          "fièvre",
+          "scanner"
+        ],
+        "optional": [
+          "Confirmation par scanner abdomino-pelvien injecté (classification de Hinchey)",
+          "Le bêta-bloquant masque la tachycardie"
+        ],
+        "majorErrors": [
+          "Ne pas évoquer de cause infectieuse colique gauche"
+        ],
+        "exampleAnswer": "Une diverticulite du côlon gauche / sigmoïde (douleur et défense à gauche, fébricule, trouble du transit chez un sujet de 65 ans), à confirmer par scanner ; la fréquence cardiaque est faussement rassurante sous bêta-bloquant."
+      },
+      "hints": [
+        "Douleur et défense à gauche, fièvre, âge.",
+        "Le traitement en cours peut masquer un signe de gravité.",
+        "Quelle pathologie colique gauche fréquente donne ce tableau ?"
+      ],
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
     }
   ]
 }

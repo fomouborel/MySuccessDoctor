@@ -2159,6 +2159,856 @@
       "lessonLinks": [
         "mici-chirurgie"
       ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCMM-010",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "rectum",
+      "tags": [
+        "cancer du rectum",
+        "exérèse transanale",
+        "Buess"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Vous découvrez un cancer du rectum chez un homme de 30 ans. Pour quelle situation pouvez vous proposer une exérèse locale par voie transanale (BUESS ou exérèse transanale conventionnelle) (2 bonnes réponses) :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Stade uT2N0"
+        },
+        {
+          "key": "B",
+          "text": "T Bien différenciée",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Stade uT3N0"
+        },
+        {
+          "key": "D",
+          "text": "Lésion < 3 cm",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "T mal différenciée"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Question posée au moins 5 fois (Kartheuser ×3, janvier 2022, janvier 2023)."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 81,
+          "section": "KARTHEUSER",
+          "originalNumber": "10"
+        }
+      ],
+      "duplicateGroup": "colon-buess",
+      "hints": [
+        "Une exérèse locale ne retire pas les ganglions du mésorectum.",
+        "Il faut donc un risque ganglionnaire très faible.",
+        "Taille, profondeur et différenciation comptent."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "L’exérèse locale transanale (TEM / Buess) ne traite que la paroi : elle est réservée aux tumeurs à **très faible risque ganglionnaire** : **uT1N0**, **< 3 cm**, **bien différenciées**, sans emboles, occupant < 1/3 de la circonférence. uT2 et uT3 imposent une proctectomie avec exérèse totale du mésorectum (± traitement néo-adjuvant)."
+      },
+      "lessonLinks": [
+        "colon-rectum"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-027",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "Hartmann",
+        "diverticulite",
+        "péritonite"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Pourquoi fait-on une opération d’Hartmann?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Volvulus du sigmoïde"
+        },
+        {
+          "key": "B",
+          "text": "Péritonite sur diverticulite",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Colite aigüe (?)"
+        },
+        {
+          "key": "D",
+          "text": "Diverticule simple"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [
+        "Question posée au moins 6 fois dans les archives."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 81,
+          "section": "KARTHEUSER",
+          "originalNumber": "4"
+        }
+      ],
+      "duplicateGroup": "colon-hartmann-indication",
+      "hints": [
+        "L’opération de Hartmann ne rétablit pas la continuité digestive.",
+        "Dans quelle situation une anastomose est-elle dangereuse ?",
+        "Pensez à un abdomen septique."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Opération de Hartmann** : résection du sigmoïde (ou du côlon gauche), **colostomie terminale** en fosse iliaque gauche et **fermeture du moignon rectal**, sans anastomose. Indication classique : **péritonite** (purulente ou stercorale) sur diverticulite perforée, ou tumeur perforée / occlusive chez un patient fragile, quand une anastomose serait trop risquée. Rétablissement de la continuité secondairement."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-028",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer du côlon droit",
+        "anémie",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Patiente de 67ans, dyspnée grade 3, masse FID, perte de poids. Quel est le diagnostic le plus probable ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Crohn"
+        },
+        {
+          "key": "B",
+          "text": "RCUH"
+        },
+        {
+          "key": "C",
+          "text": "Cancer du Caecum",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "(deux autres propositions liées à de l’inflammation)"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 82,
+          "section": "KARTHEUSER",
+          "originalNumber": "5"
+        }
+      ],
+      "duplicateGroup": "colon-masse-fid-agee",
+      "hints": [
+        "L’âge change tout par rapport à la jeune femme de 24 ans.",
+        "La dyspnée traduit probablement une anémie.",
+        "Quel cancer donne masse et anémie sans occlusion ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Patiente âgée, **masse de la FID**, amaigrissement, **dyspnée d’effort** (anémie ferriprive par saignement occulte) : **cancer du cæcum / côlon droit**. À comparer avec la jeune femme de 24 ans (Crohn iléo-cæcal)."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-029",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "diverticulite",
+        "examen clinique"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "la diverticulite, quel signe n’y est pas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "défense FIG"
+        },
+        {
+          "key": "B",
+          "text": "masse palpable"
+        },
+        {
+          "key": "C",
+          "text": "Rovsing",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "signe du psoas"
+        },
+        {
+          "key": "E",
+          "text": "signe de l’obturateur"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 84,
+          "section": "KARTHEUSER",
+          "originalNumber": "20"
+        }
+      ],
+      "hints": [
+        "Un signe est spécifique d’une autre pathologie de la fosse iliaque droite.",
+        "Que recherche-t-on en appuyant à gauche pour déclencher une douleur à droite ?",
+        "Le psoas et l’obturateur peuvent être irrités à gauche aussi."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Diverticulite sigmoïdienne : douleur et **défense de la FIG**, fièvre, parfois **masse** (plastron, abcès) ; un abcès pelvien peut donner un signe du **psoas** ou de l’**obturateur**. Le signe de **Rovsing** (douleur en FID à la palpation de la FIG) est un signe d’**appendicite**."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-030",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer obstructif",
+        "occlusion colique",
+        "ischémie cæcale",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Patiente de 72 ans aux urgences, arrêt de matières et de gaz depuis 1 semaine. Ventre très ballonné. Mal dans la FIG. On retrouve un cancer obstructif du côlon gauche sur scanner, avec une dilatation de 15cm du caecum, qui au scanner montre des microbulles au niveau de sa paroi. On fait quoi en urgence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Colostomie en amont."
+        },
+        {
+          "key": "B",
+          "text": "Operation de Hartman"
+        },
+        {
+          "key": "C",
+          "text": "Colectomie totale + Anastomose iléo-rectale (AIR)",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Sigmoidectomie + ACR"
+        },
+        {
+          "key": "E",
+          "text": "Endoprothese metallique"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Même vignette posée deux fois dans la section Kartheuser avec deux réponses rouges différentes : « colectomie totale + anastomose iléo-rectale » (ici) et « coloproctectomie totale + anastomose iléo-anale » (n° 32). Le raisonnement chirurgical habituel retient la colectomie (sub)totale emportant le cæcum ischémique et la tumeur, avec anastomose iléo-rectale ou iléostomie ; le rectum sain n’a pas à être retiré. Réponse de cette occurrence conservée, à confirmer.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 84,
+          "section": "KARTHEUSER",
+          "originalNumber": "21"
+        }
+      ],
+      "duplicateGroup": "colon-occlusion-caecum-ischemique",
+      "hints": [
+        "Deux lésions doivent être traitées : la tumeur ET le cæcum.",
+        "Que signifient des microbulles dans la paroi du cæcum ?",
+        "Une colostomie en amont laisserait-elle en place le cæcum menacé ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Occlusion colique sur cancer gauche avec valvule de Bauhin continente : le cæcum se distend (> 12 cm = risque de perforation diastatique). Des **microbulles pariétales** (pneumatose) signent une **ischémie / nécrose** du cæcum → il faut retirer le cæcum **et** la tumeur : **colectomie totale ou subtotale** avec anastomose iléo-rectale (ou iléo-sigmoïdienne) si l’état le permet, sinon iléostomie. Une colostomie de décharge ou une prothèse ne traiteraient pas la nécrose cæcale."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCMM-011",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "rectum",
+      "tags": [
+        "cancer du rectum",
+        "exérèse transanale"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 3,
+      "stem": "Cancer rectal, on décide d’opérer. Dans quelles conditions peut-on faire une résection par voie naturelle? 3 réponses",
+      "options": [
+        {
+          "key": "A",
+          "text": "uT2N0"
+        },
+        {
+          "key": "B",
+          "text": "uT1N0",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "< 3cm",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "moins de 10cm entre la tumeur et les sphincters"
+        },
+        {
+          "key": "E",
+          "text": "bien différencié",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 84,
+          "section": "KARTHEUSER",
+          "originalNumber": "22"
+        }
+      ],
+      "duplicateGroup": "colon-buess",
+      "hints": [
+        "Trois critères de faible risque ganglionnaire.",
+        "Profondeur d’invasion la plus faible possible.",
+        "La distance aux sphincters n’est pas un critère de cette technique."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Exérèse locale transanale : **uT1N0**, **< 3 cm**, **bien différencié**."
+      },
+      "lessonLinks": [
+        "colon-rectum"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCMM-012",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "diverticulite perforée",
+        "Hinchey",
+        "chirurgie"
+      ],
+      "difficulty": 3,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Diverticulite perforée en péritoine libre avec Hinchey III. Au scan on voit que c’est hinchey III ou IV puis on ouvre et on voit que c’est le III ? 2 bonnes réponses",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sigmoïdectomie tout de suite, avec anastomose colo-rectal termino-term"
+        },
+        {
+          "key": "B",
+          "text": "Laparotomie et Hartmann"
+        },
+        {
+          "key": "C",
+          "text": "Laparoscopie et nettoyage, drainage..",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Antibiothérapie"
+        },
+        {
+          "key": "E",
+          "text": "Chirurgie élective plus tard",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Le lavage-drainage laparoscopique des Hinchey III est une option discutée dans la littérature ; la résection (Hartmann ou anastomose protégée) reste aussi admise. À vérifier selon le cours."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 86,
+          "section": "KARTHEUSER",
+          "originalNumber": "31"
+        }
+      ],
+      "hints": [
+        "Hinchey III = péritonite purulente, Hinchey IV = péritonite fécale (stercorale).",
+        "Une péritonite purulente sans perforation ouverte peut être lavée.",
+        "Le sigmoïde malade devra-t-il être retiré plus tard ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Classification de **Hinchey** : I abcès péricolique, II abcès pelvien / à distance, III **péritonite purulente**, IV **péritonite fécale**. Hinchey III : lavage-drainage laparoscopique possible (sans résection) puis sigmoïdectomie élective à distance, ou résection d’emblée (Hartmann ou anastomose protégée) selon l’équipe et le patient. Hinchey IV : résection (Hartmann le plus souvent)."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-031",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer obstructif",
+        "occlusion colique",
+        "ischémie cæcale",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Question avec la mamie de 72 ans, qui a un cancer obstructif du côlon descendant, avec une dilatation de 15cm du colon droit, qui au scanner montre des microbulles au niveau de sa paroi (pour dire que c’est nécrosé je pense). On fait quoi ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Colostromie en amont"
+        },
+        {
+          "key": "B",
+          "text": "Operation de Hartmann"
+        },
+        {
+          "key": "C",
+          "text": "Coloproctectomie totale + Anastomose iléo-anale"
+        },
+        {
+          "key": "D",
+          "text": "Sigmoidectomie + ACR"
+        },
+        {
+          "key": "E",
+          "text": "Endoprothese metallique"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "La retranscription marque « coloproctectomie totale + anastomose iléo-anale », alors que la même vignette (n° 21) marque « colectomie totale + anastomose iléo-rectale ». Retirer un rectum sain n’est pas logique dans un cancer du côlon descendant : la proposition retenue ici est probablement une erreur de retranscription. Aucune réponse n’est retenue pour la correction automatique.",
+      "quality": [
+        "transcription-error-suspected"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 86,
+          "section": "KARTHEUSER",
+          "originalNumber": "32"
+        }
+      ],
+      "duplicateGroup": "colon-occlusion-caecum-ischemique",
+      "hints": [
+        "Même cas que la question n° 21.",
+        "Le rectum est-il malade ?",
+        "Il faut retirer le cæcum nécrosé et la tumeur."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Voir la question jumelle : colectomie (sub)totale emportant la tumeur et le cæcum ischémique ; le rectum sain est conservé."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-032",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer du sigmoïde",
+        "occlusion"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Qu'est-ce qui est spécifique du cancer du côlon sigmoïde et ne se retrouve pas dans les autres cancers? (une réponse attendue)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Perte de poids"
+        },
+        {
+          "key": "B",
+          "text": "anémie"
+        },
+        {
+          "key": "C",
+          "text": "obstruction",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "fièvre"
+        },
+        {
+          "key": "E",
+          "text": "douleur-crampes abdominales"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 88,
+          "section": "KARTHEUSER",
+          "originalNumber": "42"
+        }
+      ],
+      "duplicateGroup": "colon-sigmoide-occlusion",
+      "hints": [
+        "Question très récurrente.",
+        "Lumière étroite et selles solides à gauche.",
+        "Le côlon droit donne plutôt une anémie."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cancer du sigmoïde : tumeur souvent sténosante → **occlusion**."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-033",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "Hartmann"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Indication pour l’opération de Hartmann (2 propositions bonnes je pense)",
+      "stemNote": "Le nombre de réponses attendues est incertain et les propositions D et E n’ont pas été retranscrites.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tumeur du côlon transverse",
+          "note": "+1, « Y avait pas ça il me semble »",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Diverticulite simple, non compliquée"
+        },
+        {
+          "key": "C",
+          "text": "Péritonite sur diverticulite",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 88,
+          "section": "KARTHEUSER",
+          "originalNumber": "44"
+        }
+      ],
+      "duplicateGroup": "colon-hartmann-indication",
+      "hints": [
+        "Question très récurrente.",
+        "Une diverticulite simple se traite-t-elle chirurgicalement ?",
+        "Le Hartmann concerne le côlon gauche / sigmoïde."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Hartmann : péritonite sur diverticulite (ou tumeur sigmoïdienne compliquée). Pas pour une diverticulite simple ; un cancer du transverse relève d’une colectomie transverse ou étendue."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-034",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "diverticulite",
+        "urgence",
+        "péritonite"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Pour quelle affection faut-il agir en urgence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "diverticulite compliquée d’une péritonite",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Septicémie"
+        },
+        {
+          "key": "C",
+          "text": "Diverticulite non compliquée"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 88,
+          "section": "KARTHEUSER",
+          "originalNumber": "45"
+        }
+      ],
+      "hints": [
+        "Quelle situation est chirurgicale ?",
+        "Une diverticulite simple se traite médicalement.",
+        "Péritonite = chirurgie urgente."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La **péritonite** (diverticulite perforée Hinchey III–IV) est une urgence chirurgicale. La diverticulite simple se traite médicalement (antibiotiques non systématiques)."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-035",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "polypes",
+      "tags": [
+        "PAF",
+        "APC",
+        "génétique"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quelle proposition est fausse à propos de la polypose adénomateuse familiale ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cela concerne une mutation du gène APC"
+        },
+        {
+          "key": "B",
+          "text": "Cette maladie se transmet de manière autosomique dominante"
+        },
+        {
+          "key": "C",
+          "text": "Si aucun traitement n’est mis en place, 80% des personnes atteintes développeront un cancer colorectal"
+        },
+        {
+          "key": "D",
+          "text": "Il ne peut pas y avoir de polypes au niveau du rectum"
+        },
+        {
+          "key": "E",
+          "text": "Le traitement chirurgical curatif consiste à réaliser une colectomie totale avec anastomose iléo-anale avec réservoir en J"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Consigne « 1 fausse » mais TROIS propositions sont en rouge (C, D, E). Médicalement, C est fausse (le risque est d’environ 100 %, pas 80 %), D est fausse (le rectum est atteint) et la formulation de E est imprécise (on parle de COLOPROCTECTOMIE totale avec anastomose iléo-anale, ou de colectomie totale avec anastomose iléo-rectale si le rectum est peu atteint). Aucune réponse n’est retenue pour la correction automatique.",
+      "quality": [
+        "transcription-error-suspected"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 89,
+          "section": "KARTHEUSER",
+          "originalNumber": "46"
+        }
+      ],
+      "duplicateGroup": "colon-paf",
+      "hints": [
+        "Évaluez chaque proposition séparément.",
+        "Quel est le risque de cancer sans chirurgie dans la PAF ?",
+        "Le rectum est-il épargné ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**PAF** : mutation germinale du gène **APC**, transmission **autosomique dominante**, centaines à milliers d’adénomes colorectaux (rectum compris) dès l’adolescence, cancérisation **quasi constante (~100 %)** vers 40 ans sans chirurgie. Traitement prophylactique : **coloproctectomie totale avec anastomose iléo-anale (réservoir en J)**, ou colectomie totale avec anastomose iléo-rectale si le rectum est peu touché (surveillance du rectum restant). Surveiller aussi le duodénum (ampullome)."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-036",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "rectum",
+      "tags": [
+        "cancer du rectum",
+        "Buess"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Un homme de 50 ans, cancer du rectum ⅓ inf, excision du cancer du rectum par buess peut se faire si: (1 réponses vraies)",
+      "stemNote": "Les étudiants s’étonnaient qu’il n’y ait qu’une réponse, alors que les autres années en comptaient deux.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tumeur <3cm",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Tumeur moyennement différenciée"
+        },
+        {
+          "key": "C",
+          "text": "Stade T2N0"
+        },
+        {
+          "key": "D",
+          "text": "Stade T3N0"
+        },
+        {
+          "key": "E",
+          "text": "Tumeur mal différenciée"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 89,
+          "section": "KARTHEUSER",
+          "originalNumber": "47"
+        }
+      ],
+      "duplicateGroup": "colon-buess",
+      "hints": [
+        "Même critères que les autres années.",
+        "« Moyennement » différenciée suffit-il ?",
+        "Quelle profondeur d’invasion est acceptable ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Critères d’exérèse locale : uT1N0, < 3 cm, **bien** différencié. Parmi les propositions, seule « < 3 cm » est un critère."
+      },
+      "lessonLinks": [
+        "colon-rectum"
+      ]
     }
   ]
 }

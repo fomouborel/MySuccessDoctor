@@ -1640,6 +1640,391 @@
       "lessonLinks": [
         "mici-chirurgie"
       ]
+    },
+    {
+      "id": "DIGEST-2023-01-GASTRO-QCM-005",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "coloscopie",
+        "changement du transit",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Dame 55 ans, diabétique, anxio-depressive, depuis 4 mois a des alternance de diarrhées- constipation. Colosopie réalisée il y a 3 ans ok. Examen clinique normal / Examen biologique normal. Quelle attitude prioritaire ?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Traiter sa constipation par des laxatifs osmotiques et conseiller un régime riche en fibres"
+        },
+        {
+          "key": "b",
+          "text": "Traitement antispasmodique"
+        },
+        {
+          "key": "c",
+          "text": "Recherche de sang occulte"
+        },
+        {
+          "key": "d",
+          "text": "Colo-Scanner"
+        },
+        {
+          "key": "e",
+          "text": "Coloscopie",
+          "expected": true,
+          "note": "> 50 ans + diabète et anxio-dépressive",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "inferred",
+      "answerNote": "Pas de marquage rouge pour cette occurrence ; la justification notée à côté de e et la question jumelle de la section Dewit désignent la coloscopie. Attention : dans cette version, une coloscopie normale a été faite il y a 3 ans, ce qui rend la réponse plus discutable.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 20,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "12"
+        }
+      ],
+      "duplicateGroup": "colon-changement-transit-55ans",
+      "hints": [
+        "Le trouble du transit est récent.",
+        "Un examen endoscopique normal il y a 3 ans exclut-il tout ?",
+        "Pensez aussi aux médicaments (antidépresseurs, antidiabétiques)."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Changement récent du transit après 50 ans : coloscopie (avec biopsies étagées si normale, pour une colite microscopique). Une coloscopie normale 3 ans plus tôt rend un cancer moins probable mais ne l’exclut pas (cancers d’intervalle) ; penser aussi aux causes médicamenteuses (metformine, antidépresseurs)."
+      },
+      "lessonLinks": [
+        "colon-ccr",
+        "colon-sii"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QCMM-001",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "chapter": "colon",
+      "subchapter": "rectum",
+      "tags": [
+        "cancer du rectum",
+        "Buess"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "homme, 65 ans: dans quelles conditions on peut envisager une résection de la tumeur par voie transanale (buess)?",
+      "stemNote": "Numéro et enseignant non précisés dans la retranscription.",
+      "options": [
+        {
+          "key": "A",
+          "text": "lésion < 3cm",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "tumeur uT3N0M0"
+        },
+        {
+          "key": "c",
+          "text": "tumeurs bien différenciée",
+          "expected": true
+        },
+        {
+          "key": "d",
+          "text": "tumeur non différenciée"
+        },
+        {
+          "key": "e",
+          "text": "tumeur uT2N0M0"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 20,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "colon-buess",
+      "hints": [
+        "Question très récurrente.",
+        "Critères de très faible risque ganglionnaire.",
+        "Taille et différenciation."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Exérèse locale : uT1N0, < 3 cm, bien différencié."
+      },
+      "lessonLinks": [
+        "colon-rectum"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QCM-010",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer du sigmoïde",
+        "occlusion"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Signe spécifique du cancer du sigmoïde qui permet de le différencier des autres cancer du colon",
+      "options": [
+        {
+          "key": "A",
+          "text": "Douleur"
+        },
+        {
+          "key": "B",
+          "text": "Fièvre"
+        },
+        {
+          "key": "C",
+          "text": "Anémie"
+        },
+        {
+          "key": "D",
+          "text": "Occlusion",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Transit modifié"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 24,
+          "section": "Janvier 2023 — Chirurgie (Kartheuser)",
+          "originalNumber": "34"
+        }
+      ],
+      "duplicateGroup": "colon-sigmoide-occlusion",
+      "hints": [
+        "Question très récurrente.",
+        "Lumière étroite à gauche.",
+        "Le côlon droit donne plutôt une anémie."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cancer du sigmoïde : sténosant → occlusion."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QCM-011",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "polypes",
+      "tags": [
+        "PAF"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "laquelle est fausse",
+      "stemNote": "Thème : polypose adénomateuse familiale. La proposition E n’a pas été retranscrite.",
+      "options": [
+        {
+          "key": "A",
+          "text": "PAF est autosomique domiant"
+        },
+        {
+          "key": "B",
+          "text": "il peut ne pas avoir de polype dans le rectum"
+        },
+        {
+          "key": "C",
+          "text": "on envisage une coloprotectomie totale"
+        },
+        {
+          "key": "D",
+          "text": "il y a 100% de cancerisation si on intervient pas"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 24,
+          "section": "Janvier 2023 — Chirurgie (Kartheuser)",
+          "originalNumber": "36"
+        }
+      ],
+      "duplicateGroup": "colon-paf",
+      "hints": [
+        "Le rectum est-il épargné dans la PAF classique ?",
+        "Quel est le risque de cancer sans chirurgie ?",
+        "Quel mode de transmission ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire (aucune correction dans les archives).** A, C et D sont vraies. B est la plus probablement fausse : dans la PAF classique, le rectum est atteint (dans la forme atténuée, il peut être relativement épargné, d’où des débats). La question jumelle de la section Kartheuser marque d’ailleurs « il ne peut pas y avoir de polypes dans le rectum » comme fausse."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QCM-012",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "Hartmann"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "(Kartheuser) Dans quelle situation faut-il faire l’opéraiton de Hartmann?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Colite aiguë fulminante"
+        },
+        {
+          "key": "B",
+          "text": "Volvulus du sigmoïde"
+        },
+        {
+          "key": "C",
+          "text": "Péritonite sur maladie diverticulaire",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Diverticulite non compliquée"
+        },
+        {
+          "key": "E",
+          "text": "Cancer transverse du côlon"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 26,
+          "section": "Janvier 2023 — Chirurgie (Kartheuser)",
+          "originalNumber": "50"
+        }
+      ],
+      "duplicateGroup": "colon-hartmann-indication",
+      "hints": [
+        "Question très récurrente.",
+        "Abdomen septique.",
+        "On évite l’anastomose."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Hartmann : péritonite sur diverticulite. Une colite aiguë grave relève d’une colectomie subtotale ; un volvulus du sigmoïde est d’abord détordu par endoscopie."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-GASTRO-QROC-003",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "GASTRO",
+      "chapter": "colon",
+      "subchapter": "colites",
+      "tags": [
+        "colite ischémique",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "QO: Patient 76 ans diabétique fumeur hypertendu vient pour une coloscopie prescrite par son médecin traitant car il avait des douleurs abdominales et dés diarrhées glairosanglante, pas de plainte chronique.\nA la coloscopie on voit: atteinte segmentaire de la fin du colon transverse et début du colon descendant sur 15cm (ulcère œdème). Le diagnostic ?",
+      "answerStatus": "disputed",
+      "answerNote": "Réponse retranscrite « colite ischémique +1 ici, ou Crohn ? » : hésitation entre deux diagnostics. Le terrain vasculaire, l’âge, le caractère aigu et l’atteinte segmentaire de l’angle gauche orientent fortement vers la colite ischémique.",
+      "quality": [],
+      "sourceComments": [
+        "La question est retranscrite deux fois dans le document."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 30,
+          "section": "Janvier 2023 — QROC",
+          "originalNumber": "80"
+        }
+      ],
+      "duplicateGroup": "colon-colite-ischemique",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Colite ischémique"
+        ],
+        "keywords": [
+          "ischémie",
+          "angle gauche",
+          "segmentaire",
+          "terrain vasculaire"
+        ],
+        "optional": [
+          "Facteurs de risque : âge, diabète, tabac, HTA",
+          "Évolution le plus souvent favorable sous traitement conservateur"
+        ],
+        "majorErrors": [
+          "MICI retenue en premier sans argument (pas de plainte chronique)"
+        ],
+        "exampleAnswer": "Une colite ischémique : sujet âgé aux multiples facteurs de risque vasculaire, épisode aigu, atteinte segmentaire de l’angle gauche (zone de jonction vasculaire) avec ulcérations et œdème."
+      },
+      "hints": [
+        "Relevez les facteurs de risque.",
+        "L’angle gauche est une zone de jonction artérielle.",
+        "Pas de plainte chronique : une MICI est-elle probable ?"
+      ],
+      "lessonLinks": [
+        "colon-colites"
+      ]
     }
   ]
 }

@@ -4525,6 +4525,1140 @@
       "lessonLinks": [
         "mici-crohn"
       ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-038",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "coloscopie",
+        "changement du transit",
+        "signes d’alarme",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Dame 55 ans, diabétique, anxio-depressive, depuis 4 mois a des alternance de diarrhées-constipation. Examen clinique normal / Examen biologique normal. Quelle attitude prioritaire ?",
+      "options": [
+        {
+          "key": "1",
+          "text": "Traiter sa constipation par des laxatifs osmotiques et conseiller un régime riche en fibres"
+        },
+        {
+          "key": "2",
+          "text": "Traitement antispasmodique"
+        },
+        {
+          "key": "3",
+          "text": "Recherche de sang occulte"
+        },
+        {
+          "key": "4",
+          "text": "Colo-Scanner"
+        },
+        {
+          "key": "5",
+          "text": "Coloscopie",
+          "expected": true,
+          "note": "> 50 ans + diabète et anxio-dépressive (médicaments antidépresseurs) peuvent être des causes organiques",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Question retrouvée en janvier 2023 (avec une coloscopie normale 3 ans plus tôt) et sous forme de QROC."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 56,
+          "section": "DEWIT — Côlon",
+          "originalNumber": "53"
+        }
+      ],
+      "duplicateGroup": "colon-changement-transit-55ans",
+      "hints": [
+        "Le trouble du transit est RÉCENT (4 mois).",
+        "À partir de quel âge un changement de transit impose-t-il une exploration ?",
+        "Quel examen voit ET biopsie le côlon ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Un **changement récent du transit après 50 ans** est un signe d’alarme : il impose une **coloscopie** (cancer colorectal) avant de parler de trouble fonctionnel. La recherche de sang occulte est un test de **dépistage** chez l’asymptomatique, pas un examen diagnostique chez un patient symptomatique ; le coloscanner est une alternative seulement si la coloscopie est impossible."
+      },
+      "lessonLinks": [
+        "colon-ccr",
+        "colon-sii"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-039",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "colites",
+      "tags": [
+        "colite ischémique",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Homme de 72 ans, a eu une douleur abdominale brutale il y a 8 jours et une diarrhée sanglante. A la colonoscopie on voit au niveau de l’angle descendant du colon un ulcère et de l’œdème sur 20cm. Diagnostic?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Colite infectieuse"
+        },
+        {
+          "key": "B",
+          "text": "Colite ischémique",
+          "expected": true,
+          "note": "angle gauche (zone de jonction vasculaire, arcade de Riolan) ; facteurs de risque cardiovasculaires ; perfusion et antibiotiques",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Abus de laxatifs"
+        },
+        {
+          "key": "D",
+          "text": "Colite ulcéreuse"
+        },
+        {
+          "key": "E",
+          "text": "?"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 56,
+          "section": "DEWIT — Côlon",
+          "originalNumber": "54"
+        }
+      ],
+      "duplicateGroup": "colon-colite-ischemique",
+      "hints": [
+        "Âge, douleur brutale, puis diarrhée sanglante.",
+        "L’angle gauche est une zone de jonction entre deux territoires artériels.",
+        "Atteinte segmentaire sur 20 cm."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Sujet âgé vasculaire, **douleur brutale** puis **rectorragies / diarrhée sanglante**, atteinte **segmentaire** de l’**angle gauche** (zone « frontière » entre mésentérique supérieure et inférieure) : **colite ischémique**. Traitement le plus souvent conservateur (repos digestif, réhydratation, antibiotiques selon la gravité) ; chirurgie si forme gangréneuse. Pas de surveillance coloscopique prolongée une fois guérie."
+      },
+      "lessonLinks": [
+        "colon-colites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-040",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "colites",
+      "tags": [
+        "colite microscopique"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Concernant la colite microscopique (trouvez la fausse):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Le traitement peut se faire par corticoides topiques (budésonide) au long cours si récidives fréquentes"
+        },
+        {
+          "key": "B",
+          "text": "Elle peut être due à des médicament",
+          "note": "oui ou idiopathique ou infectieuse",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "A la biopsie on voit un infiltrat lymphocytaire et/ou un épaississement du collagène"
+        },
+        {
+          "key": "D",
+          "text": "Généralement la muqueuse a un aspect normal à l’endoscopie",
+          "note": "oui : microscopique, on ne voit la lésion qu’à la biopsie",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Un traitement antiparasitaire empirique est souvent efficace",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 57,
+          "section": "DEWIT — Côlon",
+          "originalNumber": "55"
+        }
+      ],
+      "duplicateGroup": "colon-colite-microscopique",
+      "hints": [
+        "Le nom de la maladie dit où se voit la lésion.",
+        "Quelle est la cause : infection parasitaire ou inflammation ?",
+        "Pensez aux médicaments en cause (IPP, AINS, ISRS…)."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Colite microscopique** (lymphocytaire ou collagène) : diarrhée chronique **aqueuse**, souvent femme > 50 ans ; **coloscopie normale**, diagnostic sur **biopsies** systématiques (lymphocytes intra-épithéliaux > 20 / 100, ou bande collagène sous-épithéliale épaissie > 10 µm). Causes : idiopathique, médicaments (IPP, AINS, ISRS, statines…), auto-immunité. Traitement : arrêt du médicament suspect, **budésonide**. Les antiparasitaires n’ont pas de place."
+      },
+      "lessonLinks": [
+        "colon-colites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-041",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer colorectal",
+        "facteurs de risque"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Maladie n’évoluant pas vers un cancer du côlon:",
+      "options": [
+        {
+          "key": "A",
+          "text": "RCUH",
+          "note": "5 % à 30 ans",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Crohn Iléal",
+          "note": "l’inflammation chronique est un moteur de cancérisation",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "PAF",
+          "note": "100 % si pas de résection",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "Polype villeux",
+          "note": "polypes qui risquent le plus d’évoluer vers le cancer",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Colite ischémique",
+          "expected": true,
+          "note": "risque de nécrose ou d’infection",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "La retranscription marque E, mais la proposition B porte aussi une marque rouge vide. Un Crohn strictement ILÉAL n’augmente pas le risque de cancer du CÔLON (seule l’atteinte colique étendue et ancienne le fait) : B pourrait donc aussi être une bonne réponse. À vérifier dans le cours.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 57,
+          "section": "DEWIT — Côlon",
+          "originalNumber": "56"
+        }
+      ],
+      "hints": [
+        "Cherchez une atteinte aiguë qui guérit sans laisser de lésion précancéreuse.",
+        "Le risque de cancer dans les MICI dépend de l’atteinte du côlon.",
+        "Un polype villeux est-il précancéreux ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Favorisent le cancer colorectal : RCUH et Crohn **colique** étendus et anciens (surtout avec cholangite sclérosante), **PAF**, Lynch, **adénomes** (surtout villeux, > 1 cm, dysplasie de haut grade). La **colite ischémique** est un accident aigu sans potentiel malin. Le Crohn purement iléal ne favorise pas le cancer colique (mais l’adénocarcinome du grêle)."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-042",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "sii",
+      "tags": [
+        "côlon irritable"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Symptôme clef du syndrome du côlon irritable",
+      "options": [
+        {
+          "key": "A",
+          "text": "Douleur abdominale chronique",
+          "expected": true,
+          "note": "crises matinales en FID, FIG, hypogastre, soulagées par gaz/selles et augmentées par stress",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Perturbation du transit intestinal possible"
+        },
+        {
+          "key": "C",
+          "text": "Ballonnement possible"
+        },
+        {
+          "key": "D",
+          "text": "Dyschésie",
+          "note": "non, mais alternance constipation-diarrhée + diarrhée motrice",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Crampes abdominaux"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "NB des archives : pas d’AEG, contexte de vie stressante, diagnostic d’élimination, symptômes anciens."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 57,
+          "section": "DEWIT — Côlon",
+          "originalNumber": "57"
+        }
+      ],
+      "duplicateGroup": "colon-sii-symptome-cle",
+      "hints": [
+        "Les critères de Rome partent d’un symptôme obligatoire.",
+        "Les troubles du transit sont associés, mais pas obligatoires.",
+        "Sans ce symptôme, on parle d’une autre entité fonctionnelle."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Critères de **Rome IV** : **douleur abdominale récurrente** (≥ 1 jour / semaine depuis 3 mois, début ≥ 6 mois) associée à ≥ 2 critères : liée à la défécation, changement de fréquence ou d’aspect des selles. Sans douleur, on parle de constipation ou diarrhée fonctionnelle."
+      },
+      "lessonLinks": [
+        "colon-sii"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-025",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "polypes",
+      "tags": [
+        "surveillance coloscopique"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Toutes les pathologies ou situations suivantes nécessitent un suivi par colonoscopie sauf deux. Lesquelles ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ischémie colique",
+          "expected": true,
+          "note": "pas de suivi nécessaire une fois la colite soignée",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Présence de polypes",
+          "note": "tous les 3 à 5 ans (1 an si risque élevé)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Une diverticulose",
+          "expected": true,
+          "note": "pas de suivi ; une coloscopie à distance d’une diverticulite, JAMAIS pendant la crise (risque de perforation)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "Syndrome HNPCC",
+          "note": "80 % de risque de CCR",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Exérèse chirurgicale curative d’un cancer colorectal"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 57,
+          "section": "DEWIT — Côlon",
+          "originalNumber": "58"
+        }
+      ],
+      "hints": [
+        "Il faut cocher les DEUX situations sans surveillance.",
+        "Quelles situations laissent un risque de cancer persistant ?",
+        "Des hernies de la muqueuse à travers la paroi colique sont-elles précancéreuses ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Surveillance coloscopique : après **polypectomie** d’adénomes (intervalle selon le nombre, la taille, l’histologie), **Lynch / HNPCC** (tous les 1–2 ans), après **résection d’un cancer** colorectal (à 1 an puis selon les résultats), MICI coliques anciennes. Pas de surveillance pour une **diverticulose** ni après une **colite ischémique** guérie."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCMM-026",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "colites",
+      "tags": [
+        "colite microscopique"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Concernant la colite microscopique, deux propositions sont correctes",
+      "options": [
+        {
+          "key": "A",
+          "text": "L’utilisation de corticoïdes topiques (budésonide) per os est préconisée",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "On note la présence d’un infiltrat lymphocytaire intra-épithélial ainsi qu’un épaississement de la muscularis mucosae",
+          "note": "épaississement de la bande collagène sous-épithéliale (colite collagène), pas de la musculaire muqueuse",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "A l’endoscopie, des stries longitudinales sont visibles sur la muqueuse colique",
+          "note": "on ne voit rien à l’endoscopie, diagnostic sur biopsies",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "Un traitement anti-parasitaire est généralement efficace"
+        },
+        {
+          "key": "E",
+          "text": "L’agent causal peut-être médicamenteux",
+          "expected": true,
+          "note": "ou idiopathique ou infectieux",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 57,
+          "section": "DEWIT — Côlon",
+          "originalNumber": "59"
+        }
+      ],
+      "duplicateGroup": "colon-colite-microscopique",
+      "hints": [
+        "Quel corticoïde agit surtout localement dans l’intestin ?",
+        "Quelle couche est épaissie dans la forme collagène ?",
+        "Pensez aux médicaments responsables."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Traitement de référence : **budésonide** oral (corticoïde à action locale). Causes médicamenteuses fréquentes. Histologie : lymphocytes intra-épithéliaux (forme lymphocytaire) ou **bande collagène sous-épithéliale** épaissie (forme collagène) ; endoscopie normale."
+      },
+      "lessonLinks": [
+        "colon-colites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-043",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer colorectal",
+        "facteurs de risque",
+        "PAF"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quelles sont les 2 situations qui prédisposent le plus au cancer colorectal sans prise en charge appropriée (1 réponse)\n1) PAF\n2) Maladie de Crohn colique\n3) Rectocolite avec cholangite sclérosante\n4) Homme de 50 ans dont le grand père est décédé à 75 ans d’un cancer colo-rectal",
+      "options": [
+        {
+          "key": "1",
+          "text": "1+2"
+        },
+        {
+          "key": "2",
+          "text": "1+3",
+          "expected": true
+        },
+        {
+          "key": "3",
+          "text": "1+4"
+        },
+        {
+          "key": "4",
+          "text": "2+3"
+        },
+        {
+          "key": "5",
+          "text": "3+4"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Commentaire des archives : PAF → 100 % de cancer sans prise en charge."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 58,
+          "section": "DEWIT — Côlon",
+          "originalNumber": "60"
+        }
+      ],
+      "duplicateGroup": "colon-risque-ccr-combinaisons",
+      "hints": [
+        "Une maladie génétique donne un risque quasi certain.",
+        "Dans les MICI, quelle association multiplie le risque de cancer ?",
+        "Un grand-parent atteint tardivement compte-t-il comme antécédent familial à risque ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**PAF** : cancérisation quasi constante sans colectomie. **RCUH + cholangite sclérosante primitive** : risque de cancer colorectal très élevé (surveillance coloscopique annuelle dès le diagnostic de CSP). Un Crohn colique augmente aussi le risque, mais moins. Un grand-père atteint à 75 ans n’est pas un antécédent « à risque élevé » (seuls les apparentés au 1er degré, surtout < 60 ans, comptent)."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-044",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "sii",
+      "tags": [
+        "côlon irritable",
+        "traitement"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Syndrome du côlon irritable, laquelle est vraie ?",
+      "options": [
+        {
+          "key": "1",
+          "text": "C’est un syndrome d’exclusion, il faut toujours faire une colonoscopie",
+          "note": "le diagnostic repose sur l’anamnèse et l’examen clinique ; pas d’examen complémentaire sauf signes d’alarme",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "2",
+          "text": "Le symptôme clé est un trouble du transit chronique",
+          "note": "symptôme clé = douleurs abdominales chroniques (> 3 mois)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "3",
+          "text": "L’incidence est la même pour les 2 sexes",
+          "note": "2 à 3 fois plus de femmes, 20 % de la population",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "4",
+          "text": "La présence de sang est corrélée à la sévérité",
+          "note": "pas de sang dans cette maladie",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "5",
+          "text": "On peut donner parfois des antidépresseurs tricycliques",
+          "expected": true,
+          "note": "faible dose pendant 4 à 8 semaines pour moduler la sensibilité viscérale + antispasmodique",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 58,
+          "section": "DEWIT — Côlon",
+          "originalNumber": "61"
+        }
+      ],
+      "hints": [
+        "Le côlon irritable est un trouble de l’axe intestin-cerveau.",
+        "Le sang dans les selles est-il compatible avec un trouble fonctionnel ?",
+        "Quel médicament module la sensibilité viscérale à faible dose ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Côlon irritable : diagnostic **positif** (critères de Rome) en l’absence de signes d’alarme ; coloscopie seulement si signes d’alarme ou âge ≥ 45–50 ans avec symptômes récents. Prédominance **féminine**. Pas de sang. Traitement : explication, régime pauvre en **FODMAP**, antispasmodiques, laxatifs ou lopéramide selon le transit, **antidépresseurs tricycliques à faible dose** (neuromodulation)."
+      },
+      "lessonLinks": [
+        "colon-sii"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-045",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer colorectal",
+        "facteurs de risque",
+        "polypes"
+      ],
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Lesquels des patients suivants seront le plus à risque de développer un cancer colorectal sans prise en charge correcte? (une réponse correcte)\n1) femme de 18 ans polypose adénomateuse familiale\n2) Homme 53 ans asymptomatique avec grand-mère maternelle décédée du cancer colorectal à 68 ans\n3) femme de 24 ans atteinte d’un crohn iléal\n4) homme (environ 60 ans je sais plus trop l’âge) diagnostiqué de 3 polypes adénomateux deux ans auparavant",
+      "options": [
+        {
+          "key": "1",
+          "text": "1+2"
+        },
+        {
+          "key": "2",
+          "text": "1+3"
+        },
+        {
+          "key": "3",
+          "text": "1+4"
+        },
+        {
+          "key": "4",
+          "text": "2+3"
+        },
+        {
+          "key": "5",
+          "text": "3+4"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Deux combinaisons sont marquées en rouge (1+3 et 1+4). Un Crohn ILÉAL n’augmente pas le risque de cancer colorectal, alors que des adénomes multiples, oui : 1+4 paraît plus logique. Dans la version de la section « En vrac », la proposition 4 est « homme RCUH + cholangite sclérosante » et c’est 1+4 qui est marquée. Aucune réponse n’est retenue pour la correction automatique.",
+      "quality": [
+        "uncertain-wording",
+        "transcription-error-suspected"
+      ],
+      "sourceComments": [
+        "Commentaire sur la proposition 4 : « évolution très lente, 10 à 20 ans »."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 58,
+          "section": "DEWIT — Côlon",
+          "originalNumber": "62"
+        }
+      ],
+      "duplicateGroup": "colon-risque-ccr-combinaisons",
+      "hints": [
+        "La PAF fait évidemment partie de la réponse.",
+        "Le Crohn iléal touche-t-il le côlon ?",
+        "Des adénomes multiples sont-ils une situation à risque ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire.** PAF : risque quasi constant. Adénomes multiples (≥ 3) : risque accru, justifiant une surveillance rapprochée. Crohn iléal pur : pas de risque colique accru. Grand-mère atteinte à 68 ans : pas d’antécédent au 1er degré."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-046",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "diverticulose",
+        "rectorragie"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Question sur la diverticulose, quelle est la vraie ?",
+      "options": [
+        {
+          "key": "1",
+          "text": "AINS et obésité sont des facteurs favorisants"
+        },
+        {
+          "key": "2",
+          "text": "diverticulose est la première cause d’hémorragie basse",
+          "expected": true
+        },
+        {
+          "key": "3",
+          "text": "Un antibiotique est administré dans chaque cas de diverticulite compliquée",
+          "note": "Commentaire : « pas d’effet prouvé, régime sans résidu, chirurgie si diverticulite compliquée »",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "4",
+          "text": "?"
+        },
+        {
+          "key": "5",
+          "text": "?"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "La retranscription marque la proposition 2. Pourtant l’obésité et les AINS sont des facteurs reconnus de diverticulite et d’hémorragie diverticulaire (proposition 1). La proposition 3 est elle aussi discutable : les antibiotiques sont indiqués dans la diverticulite COMPLIQUÉE (abcès), ce sont les formes simples qui peuvent s’en passer. À vérifier dans le cours.",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 58,
+          "section": "DEWIT — Côlon",
+          "originalNumber": "63"
+        }
+      ],
+      "hints": [
+        "Quelle est la cause la plus fréquente de rectorragie abondante chez le sujet âgé ?",
+        "Les diverticules contiennent des artérioles étirées au collet.",
+        "Distinguez diverticulite simple et compliquée pour les antibiotiques."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La **diverticulose** est la **première cause d’hémorragie digestive basse** abondante (souvent colon droit / sigmoïde, s’arrête spontanément dans ~80 % des cas). Facteurs de diverticulite / hémorragie : âge, **obésité**, sédentarité, **AINS**, aspirine, tabac. Diverticulite **simple** chez un patient immunocompétent : antibiotiques non systématiques ; **compliquée** (abcès, péritonite) : antibiotiques ± drainage / chirurgie."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-COMB-002",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "rectorragie"
+      ],
+      "difficulty": 2,
+      "type": "count",
+      "countOf": "true",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "0"
+      ],
+      "expectedChoice": "4",
+      "stem": "Combien de ces lésions peuvent donner une rectorragie?",
+      "stemNote": "Choix originaux : A = 1, B = 2, C = 3, D = 4, E = aucune.",
+      "statements": [
+        {
+          "key": "1",
+          "text": "Œsophagite de grade C",
+          "expected": false,
+          "note": "pas d’hémorragie",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "2",
+          "text": "Angiodysplasie caecale",
+          "expected": true,
+          "note": "une des causes principales avec la diverticulose",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "3",
+          "text": "Ulcère du bulbe postérieur du duodénum",
+          "expected": true,
+          "note": "si hémorragie sévère, rectorragie possible",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "4",
+          "text": "Diverticulose sigmoïdienne",
+          "expected": true,
+          "note": "1/3 des rectorragies, s’arrête spontanément dans 80 % des cas",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "5",
+          "text": "Colite ischémique du côlon transverse",
+          "expected": true,
+          "note": "oui, un des symptômes",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 67,
+          "section": "DEWIT — Mix",
+          "originalNumber": "97"
+        }
+      ],
+      "hints": [
+        "Une hémorragie haute très abondante peut sortir rouge.",
+        "Une seule lésion ne saigne pas de façon significative.",
+        "Pensez aux grandes causes d’hémorragie basse du sujet âgé."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Rectorragies : diverticulose, angiodysplasies, colites (ischémique, infectieuse, MICI), cancers et polypes, causes proctologiques — et **hémorragie haute massive** (ulcère bulbaire) quand le transit est accéléré. Une œsophagite, même sévère, ne donne pas de rectorragie (4 lésions sur 5)."
+      },
+      "lessonLinks": [
+        "colon-ccr",
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QROC-009",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "changement du transit",
+        "coloscopie",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Cas clinique d’une femme de plus de 50 ans (68 ans) ayant de l’anxiété, dépression,...Que faut-il faire ?",
+      "stemNote": "Énoncé très résumé par le retranscripteur ; une version plus complète figure dans la même section (femme anxio-dépressive > 60 ans, modification récente du transit, examen normal).",
+      "answerStatus": "unavailable",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 111,
+          "section": "QROC — DEWIT",
+          "originalNumber": "3"
+        },
+        {
+          "file": "qroc-nc",
+          "page": 1,
+          "section": "Dewit",
+          "originalNumber": "3"
+        }
+      ],
+      "duplicateGroup": "colon-changement-transit-55ans",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Coloscopie (totale, avec biopsies si besoin)",
+          "car changement récent du transit après 50 ans = signe d’alarme"
+        ],
+        "keywords": [
+          "coloscopie",
+          "signes d’alarme",
+          "cancer colorectal",
+          "> 50 ans"
+        ],
+        "optional": [
+          "Ne pas conclure à un côlon irritable ou à un trouble psychosomatique avant d’avoir éliminé une cause organique",
+          "Revoir les médicaments (antidépresseurs)"
+        ],
+        "majorErrors": [
+          "Conclure d’emblée à un trouble fonctionnel lié à l’anxiété"
+        ],
+        "exampleAnswer": "Une coloscopie : un changement récent du transit chez une patiente de plus de 50 ans est un signe d’alarme qui impose d’éliminer un cancer colorectal avant de retenir un trouble fonctionnel."
+      },
+      "hints": [
+        "L’âge est un élément clé.",
+        "Un terrain anxieux ne doit pas faire oublier…",
+        "Quel cancer fréquent faut-il éliminer ?"
+      ],
+      "lessonLinks": [
+        "colon-ccr",
+        "colon-sii"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QROC-010",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "changement du transit",
+        "coloscopie",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Femme anxio-dépressive de > 60 ans qui vient car elle a depuis quelques mois une modification de son transit : diarrhée/constipation, ce qui la gène beaucoup à tel point qu’elle évite de sortir le matin (?) De plus, l’examen clinique est normal. Que lui conseillez-vous ?",
+      "answerStatus": "unavailable",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 111,
+          "section": "QROC — DEWIT",
+          "originalNumber": "16"
+        },
+        {
+          "file": "qroc-nc",
+          "page": 1,
+          "section": "Dewit",
+          "originalNumber": "16"
+        }
+      ],
+      "duplicateGroup": "colon-changement-transit-55ans",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Coloscopie",
+          "changement récent du transit après 50 ans"
+        ],
+        "keywords": [
+          "coloscopie",
+          "signes d’alarme",
+          "cancer colorectal"
+        ],
+        "optional": [
+          "Biopsies coliques étagées (colite microscopique) si la coloscopie est normale et la diarrhée prédomine",
+          "Traitement symptomatique ensuite"
+        ],
+        "majorErrors": [
+          "Antispasmodiques ou anxiolytiques sans exploration"
+        ],
+        "exampleAnswer": "Je lui conseille une coloscopie : un trouble du transit récent après 60 ans doit faire éliminer un cancer colorectal (et, en cas de diarrhée, une colite microscopique par biopsies) avant d’évoquer un côlon irritable."
+      },
+      "hints": [
+        "Même logique que la question précédente.",
+        "Depuis quand les symptômes existent-ils ?",
+        "Quel examen faut-il avant tout traitement symptomatique ?"
+      ],
+      "lessonLinks": [
+        "colon-ccr",
+        "colon-sii"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QROC-011",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "rectorragie",
+        "coloscopie",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Informaticien de 44 ans qui a du sang dans les selles depuis 1 mois, pas d’antécédents importants, cholécystectomie il y’a 8 mois avec arrêt du tabac a ce moment. Appendicectomie quand il était petit. Il pèse 99kg pour 1,75m, traité pour hypercholestérolémie.",
+      "stemNote": "La question posée (probablement l’attitude / l’examen à proposer) n’a pas été retranscrite.",
+      "answerStatus": "unavailable",
+      "quality": [
+        "stem-only",
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 112,
+          "section": "QROC — DEWIT",
+          "originalNumber": "76"
+        },
+        {
+          "file": "qroc-nc",
+          "page": 2,
+          "section": "Dewit",
+          "originalNumber": "76"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Examen proctologique (toucher rectal, anuscopie) puis coloscopie",
+          "rectorragies persistantes = examen endoscopique même avant 50 ans"
+        ],
+        "keywords": [
+          "toucher rectal",
+          "anuscopie",
+          "coloscopie",
+          "rectorragie"
+        ],
+        "optional": [
+          "Facteurs de risque de cancer colorectal présents : obésité, tabac",
+          "Ne pas attribuer les saignements à des hémorroïdes sans exploration"
+        ],
+        "majorErrors": [
+          "Traiter des hémorroïdes sans exploration endoscopique"
+        ],
+        "exampleAnswer": "Devant des rectorragies persistantes depuis un mois, même à 44 ans : examen proctologique (toucher rectal, anuscopie) puis coloscopie complète, d’autant que le patient a des facteurs de risque (obésité, tabagisme récent)."
+      },
+      "hints": [
+        "Du sang dans les selles depuis un mois.",
+        "L’âge seul ne dispense pas d’une exploration.",
+        "Quels facteurs de risque relevez-vous ?"
+      ],
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QROC-012",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "colites",
+      "tags": [
+        "colite ischémique",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Cas avec lésion de 20 cm (ulcère et oedème), rectorragie",
+      "stemNote": "Énoncé très résumé ; version proche du QCM « homme de 72 ans, douleur brutale, ulcère et œdème de l’angle gauche sur 20 cm ».",
+      "answerStatus": "unavailable",
+      "quality": [
+        "stem-only",
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 112,
+          "section": "QROC — DEWIT",
+          "originalNumber": "86"
+        },
+        {
+          "file": "qroc-nc",
+          "page": 2,
+          "section": "Dewit",
+          "originalNumber": "86"
+        }
+      ],
+      "duplicateGroup": "colon-colite-ischemique",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Colite ischémique"
+        ],
+        "keywords": [
+          "ischémie",
+          "segmentaire",
+          "angle gauche",
+          "sujet âgé"
+        ],
+        "optional": [
+          "Terrain vasculaire, douleur brutale suivie de rectorragies",
+          "Traitement le plus souvent conservateur"
+        ],
+        "majorErrors": [
+          "MICI sans argument (atteinte segmentaire brutale du sujet âgé)"
+        ],
+        "exampleAnswer": "Une colite ischémique : atteinte segmentaire (ulcérations, œdème) sur une vingtaine de centimètres, révélée par des rectorragies, typiquement chez un sujet âgé vasculaire."
+      },
+      "hints": [
+        "Atteinte segmentaire, aiguë.",
+        "Quel terrain est typique ?",
+        "Quelle colite épargne le rectum et touche l’angle gauche ?"
+      ],
+      "lessonLinks": [
+        "colon-colites"
+      ]
     }
   ]
 }

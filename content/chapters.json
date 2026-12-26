@@ -244,11 +244,67 @@
   {
     "id": "colon",
     "title": "Côlon et rectum",
-    "short": "Cancer colorectal, dépistage, diverticules, côlon irritable, colites",
+    "short": "Cancer colorectal et dépistage, polypes et polyposes, cancer du rectum, diverticules, côlon irritable, colites",
     "icon": "🧬",
-    "status": "pending",
-    "subchapters": [],
-    "lessons": []
+    "status": "available",
+    "subchapters": [
+      {
+        "id": "ccr",
+        "title": "Cancer colorectal, dépistage et rectorragies"
+      },
+      {
+        "id": "polypes",
+        "title": "Polypes, polyposes et surveillance"
+      },
+      {
+        "id": "rectum",
+        "title": "Cancer du rectum"
+      },
+      {
+        "id": "diverticules",
+        "title": "Diverticulose, diverticulite et opération de Hartmann"
+      },
+      {
+        "id": "sii",
+        "title": "Côlon irritable et troubles fonctionnels"
+      },
+      {
+        "id": "colites",
+        "title": "Colites ischémique, microscopique et infectieuses"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "colon-ccr",
+        "title": "Cancer colorectal, polypes, dépistage et rectorragies",
+        "file": "colon/01-ccr.md",
+        "minutes": 14
+      },
+      {
+        "id": "colon-rectum",
+        "title": "Cancer du rectum",
+        "file": "colon/02-rectum.md",
+        "minutes": 10
+      },
+      {
+        "id": "colon-diverticules",
+        "title": "Diverticulose, diverticulite et opération de Hartmann",
+        "file": "colon/03-diverticules.md",
+        "minutes": 12
+      },
+      {
+        "id": "colon-sii",
+        "title": "Côlon irritable",
+        "file": "colon/04-sii.md",
+        "minutes": 8
+      },
+      {
+        "id": "colon-colites",
+        "title": "Colites ischémique, microscopique et infectieuses",
+        "file": "colon/05-colites.md",
+        "minutes": 10
+      }
+    ]
   },
   {
     "id": "procto",

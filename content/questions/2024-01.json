@@ -1099,6 +1099,513 @@
       "alsoInChapters": [
         "pediatrie"
       ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-QCMM-003",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "colites",
+      "tags": [
+        "colite microscopique"
+      ],
+      "difficulty": 1,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Question sur colite microscopique trouver les 2 fausses:",
+      "options": [
+        {
+          "key": "A",
+          "text": "on voit des lésions dans œsophage à l'endoscopie",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "traiter par un antiparasitaire est toujours efficace",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "cause souvent avec des médicaments"
+        },
+        {
+          "key": "D",
+          "text": "diarrhées choniques"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 10,
+          "section": "Janvier 2024 — Dewit",
+          "originalNumber": "5"
+        }
+      ],
+      "duplicateGroup": "colon-colite-microscopique",
+      "hints": [
+        "Il faut cocher les deux FAUSSES.",
+        "Où siège la colite microscopique ?",
+        "Une cause parasitaire est-elle en jeu ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Colite microscopique : diarrhée chronique aqueuse, souvent médicamenteuse ou idiopathique ; côlon d’aspect normal, diagnostic sur biopsies ; traitement par budésonide."
+      },
+      "lessonLinks": [
+        "colon-colites"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-QCM-004",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "rectorragie",
+        "hémorroïdes",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Homme avec diabète type 2 et obésité (age pas précisé). A déjà eu une rectoraggie (l'année passée??). Ils disent que c'est des hémorroïdes. Il revient pour récidive. Vous faites quoi ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "envoyer chez hematologue"
+        },
+        {
+          "key": "B",
+          "text": "Toucher rectal et endoscopie après si examen clinique normal",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Anesthesie general pour endoscopie et eventuelle hemorroidectomie"
+        },
+        {
+          "key": "D",
+          "text": "Traitement des hémorroïdes"
+        }
+      ],
+      "answerStatus": "inferred",
+      "answerNote": "Aucune réponse marquée pour cette occurrence ; réponse déduite de la même vignette posée par Léonard la même année (« toucher rectal puis endoscopie », +1 +1).",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 10,
+          "section": "Janvier 2024 — Dewit",
+          "originalNumber": "15"
+        }
+      ],
+      "duplicateGroup": "colon-rectorragie-hemorroides",
+      "hints": [
+        "Peut-on attribuer des rectorragies récidivantes à des hémorroïdes sans exploration ?",
+        "Quel examen simple commence le bilan ?",
+        "Obésité et diabète sont des facteurs de risque de cancer colorectal."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Rectorragies récidivantes : ne jamais conclure aux hémorroïdes sans **toucher rectal**, anuscopie et **endoscopie** (coloscopie) — le patient a de plus des facteurs de risque de cancer colorectal (obésité, diabète)."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-QCMM-004",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "sii",
+      "tags": [
+        "côlon irritable"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "colon irritable - 2 vraies",
+      "options": [
+        {
+          "key": "A",
+          "text": "souvent associé dyspepsie fonctionnelle"
+        },
+        {
+          "key": "B",
+          "text": "Hypersensibilité viscérale"
+        },
+        {
+          "key": "C",
+          "text": "Régime faible en fodmap en première intention"
+        },
+        {
+          "key": "D",
+          "text": "Coloscopie pour diagnostic"
+        },
+        {
+          "key": "E",
+          "text": "suite à une gastro (rarement <5%)"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 12,
+          "section": "Janvier 2024 — Dewit",
+          "originalNumber": "24"
+        }
+      ],
+      "duplicateGroup": "colon-sii-2vraies",
+      "hints": [
+        "Le côlon irritable est un trouble de l’interaction intestin-cerveau.",
+        "Les troubles fonctionnels digestifs se chevauchent souvent.",
+        "Un côlon irritable post-infectieux est-il rare ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire (aucune correction dans les archives).** Vraies : **association fréquente à la dyspepsie fonctionnelle** (A) et **hypersensibilité viscérale** (B). Discutables / fausses : le régime pauvre en FODMAP est souvent proposé en **deuxième intention** (après les conseils diététiques simples) ; la coloscopie n’est pas nécessaire au diagnostic en l’absence de signe d’alarme ; le côlon irritable **post-infectieux** survient chez environ 10 % des patients après une gastro-entérite (donc pas « < 5 % »)."
+      },
+      "lessonLinks": [
+        "colon-sii"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-QROC-003",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "changement du transit",
+        "coloscopie",
+        "côlon irritable",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Patiente de 61 ans qui a des “douleurs abdominales diffuses” depuis son adolescence avec une constipation chronique (1 selle tous les 3 jours). Des ballonements (je pense) soulagés par l’émission de gaz et de selles. Depuis qq mois son ballonnement a augmenté alors que son transit est de 3 selles par jour avec diarrhée. TR normal, abdomen souple un peu sensible. Pas d’AEG, pas d’amaigrissement. Prise de sang normale, petite ferriprivation mais sans anémie.\nQue proposez vous?",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 12,
+          "section": "Janvier 2024 — QROC Dewit",
+          "originalNumber": "(QROC 2)"
+        }
+      ],
+      "duplicateGroup": "colon-changement-transit-55ans",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Coloscopie",
+          "justifiée par l’âge > 50 ans, la ferriprivation et le changement récent du transit"
+        ],
+        "keywords": [
+          "coloscopie",
+          "signes d’alarme",
+          "ferriprivation",
+          "changement de transit"
+        ],
+        "optional": [
+          "Un côlon irritable ancien n’exclut pas une lésion organique récente",
+          "Biopsies coliques étagées si la coloscopie est normale (colite microscopique)"
+        ],
+        "majorErrors": [
+          "Conclure au côlon irritable sans exploration"
+        ],
+        "exampleAnswer": "Une coloscopie : malgré des symptômes fonctionnels anciens, l’âge > 50 ans, la ferriprivation et le changement récent du transit sont des signes d’alarme qui imposent d’éliminer un cancer colorectal."
+      },
+      "hints": [
+        "Des symptômes anciens peuvent masquer une maladie récente.",
+        "Combien de signes d’alarme relevez-vous ?",
+        "Quel examen permet de les explorer ?"
+      ],
+      "lessonLinks": [
+        "colon-ccr",
+        "colon-sii"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-CHIR-QCM-006",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "CHIR",
+      "teacher": "Léonard",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "rectorragie",
+        "hémorroïdes",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Patient obèse avec diabète de type 2, il a des rectorragies depuis une semaine. Il en a déjà présenté dans le passé et on a diag une maladie hémorroïdaire il y a un an, vous faites quoi ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "On l’envoie chez le proctologue pour traiter la maladie hémorroïdaire"
+        },
+        {
+          "key": "B",
+          "text": "On fait une rectoscopie sous anesthésie générale et hémorroïdectomie à l’occasion"
+        },
+        {
+          "key": "C",
+          "text": "On fait un test de sang occulte pour vérifier la présence de sang dans les selles"
+        },
+        {
+          "key": "D",
+          "text": "On fait un toucher rectal puis une endoscopie digestive si l’examen clinique est négatif",
+          "expected": true,
+          "note": "+1 +1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "On prescrit un traitement topique pour les hémorroïdes"
+        }
+      ],
+      "answerStatus": "proposed",
+      "answerNote": "Réponse issue de votes d’étudiants (+1 +1).",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 15,
+          "section": "Janvier 2024 — Léonard",
+          "originalNumber": "9"
+        }
+      ],
+      "duplicateGroup": "colon-rectorragie-hemorroides",
+      "hints": [
+        "Même vignette que chez Dewit la même année.",
+        "Un test de sang occulte a-t-il un sens chez quelqu’un qui saigne ?",
+        "Commencez par l’examen clinique le plus simple."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Rectorragies récidivantes : toucher rectal + anuscopie, puis **coloscopie** ; le test de sang occulte est un outil de **dépistage** chez l’asymptomatique, inutile chez un patient qui saigne."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-CHIR-QCM-007",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "CHIR",
+      "teacher": "Léonard",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer obstructif",
+        "occlusion colique"
+      ],
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Colon en occlusion sur néoplasie gauche ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Colostomie en amont",
+          "expected": true,
+          "note": "+1 +1 +1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Hartmann"
+        },
+        {
+          "key": "C",
+          "text": "Colectomie totale et anastomose ileorectale",
+          "note": "+1",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Votes partagés (colostomie en amont +3, colectomie totale +1). Un étudiant cite en rouge un article (« colostomie en amont plus favorable », BJS Open 2023) que DIGEST ACADEMY n’a pas vérifié. La bonne attitude dépend de l’état du cæcum : s’il est ischémique ou perforé → colectomie (sub)totale (voir la vignette Kartheuser) ; sinon, colostomie de décharge (ou prothèse) puis chirurgie à froid, ou résection d’emblée selon l’état du patient.",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 15,
+          "section": "Janvier 2024 — Léonard",
+          "originalNumber": "11"
+        }
+      ],
+      "hints": [
+        "Tout dépend de l’état du côlon en amont.",
+        "Un cæcum menacé change la stratégie.",
+        "Une stomie de décharge permet de préparer une chirurgie programmée."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Occlusion sur cancer du côlon gauche sans souffrance cæcale : options **colostomie de décharge** (ou prothèse colique) puis résection programmée après bilan, ou **résection d’emblée** (Hartmann ou anastomose protégée) chez un patient en bon état. Cæcum distendu ischémique / perforé : **colectomie subtotale**."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-CHIR-QROC-001",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "CHIR",
+      "teacher": "Léonard",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "Hartmann",
+        "péritonite"
+      ],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Indication operation Harrtman ?",
+      "stemNote": "La forme exacte de la question (QCM ou réponse courte) n’est pas connue ; seule la réponse a été retranscrite.",
+      "answerStatus": "proposed",
+      "quality": [
+        "stem-only"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 14,
+          "section": "Janvier 2024 — Léonard",
+          "originalNumber": "4"
+        }
+      ],
+      "duplicateGroup": "colon-hartmann-indication",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Péritonite sur diverticulite (sigmoïdite perforée)"
+        ],
+        "keywords": [
+          "péritonite",
+          "diverticulite",
+          "colostomie",
+          "sans anastomose"
+        ],
+        "optional": [
+          "Tumeur sigmoïdienne perforée / occlusive chez un patient fragile"
+        ],
+        "majorErrors": [
+          "Diverticulite simple"
+        ],
+        "exampleAnswer": "Une péritonite sur diverticulite sigmoïdienne perforée : résection du sigmoïde avec colostomie terminale, sans anastomose en milieu septique."
+      },
+      "hints": [
+        "Question très récurrente.",
+        "Dans quelle situation évite-t-on une anastomose ?",
+        "Pensez à un abdomen septique."
+      ],
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-CHIR-QROC-002",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "CHIR",
+      "teacher": "Léonard",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "diverticulite récidivante",
+        "sigmoïdectomie"
+      ],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Une femme âgée avec une diverticulite qui récidive… quel sera votre attitude ?",
+      "stemNote": "Énoncé abrégé ; seule la réponse votée a été retranscrite.",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse issue d’un vote d’étudiant (+1).",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 14,
+          "section": "Janvier 2024 — Léonard",
+          "originalNumber": "5"
+        }
+      ],
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Sigmoïdectomie élective (à froid) avec anastomose colo-rectale",
+          "en prévenant que la récidive reste possible"
+        ],
+        "keywords": [
+          "sigmoïdectomie",
+          "anastomose colo-rectale",
+          "à froid",
+          "récidive"
+        ],
+        "optional": [
+          "Décision individualisée (fréquence et gravité des épisodes, qualité de vie, comorbidités) ; le nombre d’épisodes n’est plus à lui seul une indication",
+          "Coloscopie préalable pour éliminer un cancer"
+        ],
+        "majorErrors": [
+          "Opération de Hartmann à froid"
+        ],
+        "exampleAnswer": "Une sigmoïdectomie programmée à distance de la crise, avec anastomose colo-rectale, après coloscopie, en informant la patiente que des récidives restent possibles ; la décision est individualisée."
+      },
+      "hints": [
+        "On opère à froid, hors de la crise.",
+        "Quel segment retire-t-on ?",
+        "Rétablit-on la continuité dans ce contexte non septique ?"
+      ],
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
     }
   ]
 }

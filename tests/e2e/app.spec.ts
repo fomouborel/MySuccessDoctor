@@ -168,7 +168,9 @@ test('filtre Adulte / Pédiatrie disponible dans l’entraînement', async ({ pa
   await select.selectOption('adult');
   await expect(page.getByRole('heading', { name: /question\(s\) disponible\(s\)/ })).toBeVisible();
   await select.selectOption('pedia');
-  await expect(page.getByRole('heading', { name: /^0 question/ })).toBeVisible();
+  // Les adolescents posés dans un cours adulte apparaissent aussi côté Pédiatrie.
+  await expect(page.getByRole('heading', { name: /^2 question/ })).toBeVisible();
+  await expect(page.getByText('👶 Adolescent · aussi en Pédiatrie').first()).toBeVisible();
 });
 
 test('Intestin grêle : question « combien ? » et question sur image', async ({ page }) => {
@@ -215,4 +217,17 @@ test('les filtres sont conservés après avoir ouvert une question puis être re
   await page.getByRole('button', { name: '← Retour' }).click();
   await expect(page.getByRole('tab', { name: /Banque complète/ })).toHaveAttribute('aria-selected', 'true');
   await expect(page.getByLabel('Chapitre', { exact: true })).toHaveValue('mici');
+});
+
+test('Côlon et rectum : critères d’exérèse transanale (Buess) et question contestée', async ({ page }) => {
+  await go(page, '/question/DIGEST-ND-CHIR-QCMM-010');
+  await page.getByRole('button', { name: /^B\. T Bien différenciée/ }).click();
+  await page.getByRole('button', { name: /^D\. Lésion < 3 cm/ }).click();
+  await page.getByRole('button', { name: 'Valider ma réponse' }).click();
+  await expect(page.getByText('✅ Bonne réponse')).toBeVisible();
+  await go(page, '/question/DIGEST-ND-CHIR-QCM-031');
+  await page.getByRole('button', { name: /^C\. Coloproctectomie/ }).click();
+  await page.getByRole('button', { name: 'Valider ma réponse' }).click();
+  await expect(page.getByText(/Pas de correction de référence/)).toBeVisible();
+  await expect(page.getByText(/erreur de retranscription/).first()).toBeVisible();
 });

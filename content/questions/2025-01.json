@@ -945,6 +945,334 @@
       "lessonLinks": [
         "mici-rcuh"
       ]
+    },
+    {
+      "id": "DIGEST-2025-01-GASTRO-QCM-002",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "coloscopie",
+        "changement du transit",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Femme de 63 ans qui a des problèmes digestifs depuis ses 20 ans. Changement du transit depuis qq mois, légère ferriprivation. Coloscopie négative il y a 9 ans que faire ? (1 seul réponse)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Coloscopie",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Antispasmodiques"
+        },
+        {
+          "key": "C",
+          "text": "Colo-scanner"
+        },
+        {
+          "key": "D",
+          "text": "rectosigmoïdoscopie"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 2,
+          "section": "Janvier 2025 — Dewit",
+          "originalNumber": "8"
+        },
+        {
+          "file": "jan2025",
+          "page": 2,
+          "section": "Dewit",
+          "originalNumber": "8"
+        }
+      ],
+      "duplicateGroup": "colon-changement-transit-55ans",
+      "hints": [
+        "Des troubles anciens n’excluent pas une lésion récente.",
+        "Deux signes d’alarme sont présents.",
+        "Un examen normal réalisé il y a 9 ans protège-t-il encore ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Changement **récent** du transit + **ferriprivation** après 50 ans = signes d’alarme → **coloscopie complète**, même chez une patiente aux troubles fonctionnels anciens et malgré une coloscopie normale il y a 9 ans. La rectosigmoïdoscopie ne voit pas le côlon droit (cause classique de ferriprivation)."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-GASTRO-QCMM-004",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "coloscopie",
+        "dépistage",
+        "surveillance"
+      ],
+      "difficulty": 3,
+      "type": "multiple",
+      "stem": "chez quels patients réaliseriez vous un coloscopie de dépistage? (Il faut tous les mettre 1+2+3 ou 2+4+5 etc)",
+      "stemNote": "Les combinaisons proposées n’ont pas été retranscrites : cochez les patients concernés.",
+      "options": [
+        {
+          "key": "A",
+          "text": "femme 28 ans avec des douleurs abdominales chroniques et transit alternant diarrhées - constipations depuis plusieurs années. Elle a plein d’atcd de cancer dans sa famille dont 1 CCR"
+        },
+        {
+          "key": "B",
+          "text": "homme de 55 ans avec rectorragies depuis 2 semaines"
+        },
+        {
+          "key": "C",
+          "text": "femme 38 ans asymptomatique avec crohn iléal depuis ses 18 ans"
+        },
+        {
+          "key": "D",
+          "text": "homme de 45 ans asymptomatique avec 1 atcd de cancer colo rectal chez son grand père (à 83 ans?)"
+        },
+        {
+          "key": "E",
+          "text": "homme de 45 ans avec 5 polypes adénomateux de bas grades réséqués il y a cinq ans"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 2,
+          "section": "Janvier 2025 — Dewit",
+          "originalNumber": "9"
+        }
+      ],
+      "duplicateGroup": "colon-indication-coloscopie",
+      "hints": [
+        "« Dépistage » s’adresse à des personnes sans symptôme.",
+        "Un patient qui saigne relève d’une coloscopie… diagnostique.",
+        "Quels antécédents personnels imposent une surveillance ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire (aucune correction dans les archives).** Une coloscopie de **surveillance / dépistage ciblé** est justifiée pour E (≥ 5 adénomes réséqués : contrôle à 3 ans, donc en retard) et pour A si le CCR familial concerne un apparenté au 1er degré (les « nombreux cancers » font aussi évoquer un Lynch). B relève d’une coloscopie **diagnostique** (rectorragies), pas de dépistage. C : un Crohn iléal pur ne justifie pas de surveillance coloscopique du cancer. D : un grand-père atteint à 83 ans → dépistage de population (test immunologique), pas de coloscopie. La réponse dépend donc de la distinction dépistage / diagnostic voulue par l’enseignant."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-CHIR-QCM-005",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "CHIR",
+      "teacher": "Hubert",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "diverticulite",
+        "fistule"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Concernant la maladie diverticulaire sigmoidienne, 1 vraie :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Un radio abdomen à blanc est l’examen de choix"
+        },
+        {
+          "key": "B",
+          "text": "Il peut il y a avoir comme complication une fistule vaginale et vésicale",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "La colectomie subtotale avec anastomose iléorectale est la chirurgie de choix"
+        },
+        {
+          "key": "D",
+          "text": "La péritonite fécale est la complication la plus fréquente"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 4,
+          "section": "Janvier 2025 — Hubert",
+          "originalNumber": "19"
+        },
+        {
+          "file": "qcm-nc",
+          "page": 26,
+          "section": "Chir Hubert (2025)",
+          "originalNumber": "19"
+        }
+      ],
+      "hints": [
+        "Le sigmoïde est au contact de la vessie et du vagin.",
+        "Quel examen confirme une diverticulite ?",
+        "La complication la plus fréquente est-elle la plus grave ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Complications de la diverticulite : abcès (la plus fréquente des formes compliquées), péritonite (purulente, rarement fécale), **fistules** (colo-**vésicale** → pneumaturie, fécalurie, infections urinaires ; colo-**vaginale**), sténose. Examen de référence : **scanner** abdomino-pelvien injecté. Chirurgie : **sigmoïdectomie** (pas de colectomie subtotale)."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-CHIR-QCM-006",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "CHIR",
+      "teacher": "Hubert",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "Hartmann"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Concernant l’opération de Hartmann",
+      "options": [
+        {
+          "key": "A",
+          "text": "Il s’agit d’une résection de l’œsophage"
+        },
+        {
+          "key": "B",
+          "text": "Elle comprend une colostomie dans la fosse iliaque G",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Il s’agit d’un triple abord (cervical, thoracique et abdominal)"
+        },
+        {
+          "key": "D",
+          "text": "On la fait dans le cancer du rectum"
+        },
+        {
+          "key": "E",
+          "text": "Résection du rectum et du canal anal"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 4,
+          "section": "Janvier 2025 — Hubert",
+          "originalNumber": "20"
+        },
+        {
+          "file": "qcm-nc",
+          "page": 26,
+          "section": "Chir Hubert (2025)",
+          "originalNumber": "20"
+        }
+      ],
+      "duplicateGroup": "colon-hartmann-indication",
+      "hints": [
+        "Le Hartmann est une intervention sur le côlon gauche.",
+        "Rétablit-on la continuité dans le même temps ?",
+        "Où se trouve alors la stomie ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Hartmann : résection du sigmoïde, **colostomie terminale en fosse iliaque gauche**, moignon rectal fermé. Ce n’est pas une amputation du rectum (celle-ci emporte rectum et canal anal : amputation abdomino-périnéale)."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-CLIN-QCM-004",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "CLIN",
+      "chapter": "colon",
+      "subchapter": "rectum",
+      "tags": [
+        "cancer du rectum",
+        "bilan d’extension",
+        "cTNM"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "cancer rectum ct tnm",
+      "stemNote": "Seules deux propositions ont été retranscrites. Le prénom du retranscripteur a été retiré.",
+      "options": [
+        {
+          "key": "A",
+          "text": "On fait toujours IRM + pet ct dans le bilan"
+        },
+        {
+          "key": "B",
+          "text": "cTNM afin de déterminer la prise en charge adéquate.",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options",
+        "stem-only"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 7,
+          "section": "Janvier 2025 — Cliniques",
+          "originalNumber": "40"
+        }
+      ],
+      "duplicateGroup": "colon-rectum-ctnm",
+      "hints": [
+        "Méfiez-vous du mot « toujours ».",
+        "Le TEP-scan est-il systématique ?",
+        "La stadification décide de la stratégie."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le **cTNM** (IRM pelvienne pour le T, le N et la marge circonférentielle ; scanner thoraco-abdominal pour les métastases ; écho-endoscopie pour les petites tumeurs) détermine la stratégie (exérèse locale, chirurgie d’emblée, traitement néo-adjuvant). Le **TEP-scan n’est pas systématique**."
+      },
+      "lessonLinks": [
+        "colon-rectum"
+      ]
     }
   ]
 }

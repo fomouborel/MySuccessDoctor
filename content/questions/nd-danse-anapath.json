@@ -950,6 +950,201 @@
       "lessonLinks": [
         "mici-diagnostic"
       ]
+    },
+    {
+      "id": "DIGEST-AP2016-ANAPATH-QCM-002",
+      "revision": 1,
+      "session": "AP2016",
+      "discipline": "ANAPATH",
+      "chapter": "colon",
+      "subchapter": "polypes",
+      "tags": [
+        "PAF",
+        "image"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Une bonne réponse",
+      "stemNote": "Question posée sur une image (pièce de colectomie, vraisemblablement couverte de polypes) qui ne peut pas être identifiée avec certitude dans les archives.",
+      "options": [
+        {
+          "key": "a",
+          "text": "PAF",
+          "expected": true
+        },
+        {
+          "key": "b",
+          "text": "RCUH"
+        },
+        {
+          "key": "c",
+          "text": "HNPCC"
+        },
+        {
+          "key": "d",
+          "text": "Crohn"
+        },
+        {
+          "key": "e",
+          "text": "?"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "image-missing",
+        "stem-only"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 106,
+          "section": "ANAPATH — 2016",
+          "originalNumber": "4"
+        }
+      ],
+      "duplicateGroup": "colon-paf",
+      "hints": [
+        "Sans l’image, pensez à l’aspect macroscopique typique de chaque maladie.",
+        "Des centaines de polypes tapissant le côlon…",
+        "Le syndrome de Lynch donne-t-il de nombreux polypes ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Aspect attendu : côlon tapissé de **centaines à milliers d’adénomes** → **PAF**. Le syndrome de Lynch (HNPCC) donne peu de polypes (cancer « non polyposique »)."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-AP2017-ANAPATH-QCM-003",
+      "revision": 1,
+      "session": "AP2017",
+      "discipline": "ANAPATH",
+      "chapter": "colon",
+      "subchapter": "rectum",
+      "tags": [
+        "cancer du rectum",
+        "facteurs pronostiques"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Parmi les propositions suivantes laquelle n’est pas un facteur pronostic dans le cancer du rectum",
+      "options": [
+        {
+          "key": "a",
+          "text": "Qualité du mésorectum"
+        },
+        {
+          "key": "b",
+          "text": "CRM"
+        },
+        {
+          "key": "c",
+          "text": "Nombre de ganglions atteints"
+        },
+        {
+          "key": "d",
+          "text": "Stade"
+        },
+        {
+          "key": "e",
+          "text": "Présence d’ulcération de la muqueuse"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 107,
+          "section": "ANAPATH — 2017",
+          "originalNumber": "3"
+        }
+      ],
+      "hints": [
+        "CRM = marge de résection circonférentielle.",
+        "Quatre propositions décrivent l’extension ou la qualité de l’exérèse.",
+        "Une seule décrit un simple aspect de surface."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire (aucune correction dans les archives).** Facteurs pronostiques du cancer du rectum : stade (pT, pN), nombre de ganglions envahis, **marge circonférentielle (CRM)**, **qualité de l’exérèse du mésorectum**, emboles, engainements, réponse au traitement néo-adjuvant. L’**ulcération** de la muqueuse n’est pas un facteur pronostique reconnu : réponse probable e."
+      },
+      "lessonLinks": [
+        "colon-rectum"
+      ]
+    },
+    {
+      "id": "DIGEST-AP2018-ANAPATH-QCMM-001",
+      "revision": 1,
+      "session": "AP2018",
+      "discipline": "ANAPATH",
+      "chapter": "colon",
+      "subchapter": "colites",
+      "tags": [
+        "colite pseudo-membraneuse",
+        "image"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Face à ce type de photo (la photo dans le cours avec le champignon) qu’elle est la présentation clinique. Personne qui a des diarrhées : (2 bonnes réponses)",
+      "stemNote": "La photo (aspect « en champignon », typique des pseudo-membranes) n’est pas disponible dans les archives.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Une colite aiguë dû à la prise d’AINS"
+        },
+        {
+          "key": "B",
+          "text": "Une colite aiguë suite à crohn"
+        },
+        {
+          "key": "C",
+          "text": "Une colite aiguë hémorragique suite à une RCHU"
+        },
+        {
+          "key": "D",
+          "text": "Une colite aiguë suite à la prise d’antibiotique",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Une colite aiguë suite à un épisode infectieux",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "image-missing"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 108,
+          "section": "ANAPATH — 2018",
+          "originalNumber": "1"
+        }
+      ],
+      "hints": [
+        "Un aspect « en champignon » ou « en volcan » en histologie évoque des pseudo-membranes.",
+        "Quelle bactérie est en cause ?",
+        "Quel médicament la favorise ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Aspect histologique « en volcan / champignon » (fibrine, mucus et polynucléaires jaillissant des cryptes) : **colite pseudo-membraneuse** à *Clostridioides difficile*, infection favorisée par une **antibiothérapie** récente."
+      },
+      "lessonLinks": [
+        "colon-colites"
+      ]
     }
   ]
 }

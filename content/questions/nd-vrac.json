@@ -328,6 +328,141 @@
       "lessonLinks": [
         "grele-carences"
       ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-026",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer du sigmoïde",
+        "occlusion"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Personne avec cancer du sigmoïde, quel signe est spécifique de cette localisation (une réponse)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Anémie"
+        },
+        {
+          "key": "B",
+          "text": "Obstruction",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Fièvre"
+        },
+        {
+          "key": "D",
+          "text": "Douleur abdo"
+        },
+        {
+          "key": "E",
+          "text": "Perte de poids"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Question posée au moins 4 fois (Kartheuser, janvier 2022, janvier 2023, « En vrac »)."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 42,
+          "section": "En vrac (Kartheuser)",
+          "originalNumber": "9"
+        }
+      ],
+      "duplicateGroup": "colon-sigmoide-occlusion",
+      "hints": [
+        "Le calibre du côlon gauche est étroit et les selles y sont solides.",
+        "Comparez avec le côlon droit, plus large, à contenu liquide.",
+        "Quel tableau aigu révèle souvent un cancer gauche ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cancer du **côlon gauche / sigmoïde** : selles solides, lumière étroite, tumeurs souvent sténosantes → troubles du transit, **occlusion**. Cancer du **côlon droit** : lumière large, contenu liquide → **anémie ferriprive**, masse, AEG, rarement occlusion."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-GASTRO-QCM-047",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "cancer colorectal",
+        "facteurs de risque",
+        "cholangite sclérosante"
+      ],
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Lesquels des patients suivants seront le plus à risque de développer un cancer colorectal sans prise en charge correcte? (une réponse correcte)\n1) femme de 18 ans polypose adénomateuse familiale\n2) Homme 53 ans asymptomatique avec grand-mère maternelle décédée du cancer colorectal à 68 ans\n3) femme de 24 ans atteinte d’un crohn iléal\n4) Homme rcuh + cholangite sclérosante et asymptomatique\n5) homme (environ 60 ans) diagnostiqué de 3 polypes adénomateux deux ans auparavant",
+      "options": [
+        {
+          "key": "1",
+          "text": "1+2"
+        },
+        {
+          "key": "2",
+          "text": "1+3"
+        },
+        {
+          "key": "3",
+          "text": "1+4",
+          "expected": true
+        },
+        {
+          "key": "4",
+          "text": "2+3"
+        },
+        {
+          "key": "5",
+          "text": "3+4"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Commentaires des archives : PAF 100 % (+1) ; polypes adénomateux : évolution très lente, 10 à 20 ans."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 43,
+          "section": "En vrac (Dewit)",
+          "originalNumber": "20"
+        }
+      ],
+      "duplicateGroup": "colon-risque-ccr-combinaisons",
+      "hints": [
+        "Une maladie génétique donne un risque quasi certain.",
+        "Quelle association, dans les MICI, est la plus à risque ?",
+        "Le Crohn iléal touche-t-il le côlon ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "PAF et **RCUH + cholangite sclérosante primitive** sont les deux situations au risque le plus élevé."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
     }
   ]
 }

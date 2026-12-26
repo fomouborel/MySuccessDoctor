@@ -1132,6 +1132,514 @@
       "lessonLinks": [
         "mici-chirurgie"
       ]
+    },
+    {
+      "id": "DIGEST-2026-01-GASTRO-QCMM-002",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "ccr",
+      "tags": [
+        "coloscopie",
+        "dépistage"
+      ],
+      "difficulty": 3,
+      "type": "multiple",
+      "stem": "Parmi toutes ces personnes, chez qui prescrivez-vous une colonoscopie ? (Pas précisé si dépistage ou diagnostic)",
+      "stemNote": "Les combinaisons de réponses (type « 1+2+4 ») n’ont pas été retranscrites : cochez les personnes concernées.",
+      "options": [
+        {
+          "key": "e",
+          "text": "Une femme (jsp l’âge mais jeune) avec des douleurs abdominales depuis plusieurs années, alternance diarrhées-constipation, une colonoscopie faite il y a 8 ans dans le cadre de ces symptômes revenue négative, sa maman a eu un cancer colorectal à 38 ans"
+        },
+        {
+          "key": "f",
+          "text": "Une jeune femme asymptomatique avec crohn iléal depuis des années (>10 ans)"
+        },
+        {
+          "key": "g",
+          "text": "Un homme de 55 ans avec rectorragies depuis 2 semaines"
+        },
+        {
+          "key": "h",
+          "text": "Homme de 47 ans asymptomatique dont la grand-mère paternelle a eu un cancer colorectal à 75 ans"
+        },
+        {
+          "key": "i",
+          "text": "Homme de ?? ans avec polypes adénomateux de faible grade enlevés il y a 5 ans"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Version 2026 de la question de janvier 2025 : la mère (1er degré) a eu un cancer à 38 ans."
+      ],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 2,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "8"
+        }
+      ],
+      "duplicateGroup": "colon-indication-coloscopie",
+      "hints": [
+        "Ici, dépistage OU diagnostic : toute indication compte.",
+        "Un apparenté au 1er degré atteint avant 50 ans change tout.",
+        "Un Crohn purement iléal justifie-t-il une surveillance colique ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire (aucune correction dans les archives).** Coloscopie indiquée : **e** (mère atteinte à 38 ans → risque élevé, suspicion de Lynch ; coloscopie tous les 5 ans dès 40 ans ou 10 ans avant l’âge du cas index, la dernière date de 8 ans), **g** (rectorragies à 55 ans : coloscopie diagnostique), **i** (surveillance après adénomes). Pas d’indication : **f** (Crohn iléal pur), **h** (grand-mère à 75 ans → dépistage de population par test immunologique)."
+      },
+      "lessonLinks": [
+        "colon-ccr"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-CHIR-QCMM-001",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "CHIR",
+      "teacher": "Hubert",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "Hartmann",
+        "Hinchey"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Hartmann ( Hubert ) : deux vraies",
+      "options": [
+        {
+          "key": "A",
+          "text": "Indiquée dans Hinchey 4",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Ne peut pas se faire par laparoscopie"
+        },
+        {
+          "key": "C",
+          "text": "Indiquée dans diverticulite sigmoïdien compliqué d’un abcès de plus de 2 cm"
+        },
+        {
+          "key": "D",
+          "text": "Résection sigmoïde avec colostomie terminale",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Colectomie totale machin",
+          "note": "elle était fausse",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 4,
+          "section": "Janvier 2026 — Hubert",
+          "originalNumber": "18"
+        }
+      ],
+      "duplicateGroup": "colon-hartmann-indication",
+      "hints": [
+        "Hinchey IV = péritonite fécale.",
+        "Que comporte exactement l’intervention ?",
+        "Un abcès se draine-t-il ou s’opère-t-il d’emblée ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Hartmann = **résection du sigmoïde + colostomie terminale** (moignon rectal fermé), indiquée surtout dans la **péritonite fécale (Hinchey IV)** ou purulente chez un patient fragile ; faisable par laparoscopie. Un abcès se traite par antibiotiques ± drainage percutané."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-CHIR-QCM-002",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "CHIR",
+      "teacher": "Hubert",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "diverticulite",
+        "coloscopie"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "A propos de la diverticulite sigmoïdienne (1vraie)",
+      "stemNote": "Discipline déduite (bloc chirurgie de la retranscription).",
+      "options": [
+        {
+          "key": "a",
+          "text": "entero IRM est le meilleur exam"
+        },
+        {
+          "key": "b",
+          "text": "Présentation souvent par perforation avec péritonite fécale"
+        },
+        {
+          "key": "c",
+          "text": "faire coloscopie à distance de l’épisode aigu",
+          "expected": true
+        },
+        {
+          "key": "d",
+          "text": "recto sigmoïdectomie a 6semaine de la diverticulite non compliquée"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 4,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "21"
+        }
+      ],
+      "hints": [
+        "Quel examen confirme une diverticulite ?",
+        "Pourquoi revoir le côlon après l’épisode ?",
+        "Une diverticulite simple justifie-t-elle une chirurgie ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Après une diverticulite (surtout compliquée ou sans coloscopie récente), on réalise une **coloscopie à distance** (6–8 semaines) pour éliminer un cancer. Le diagnostic aigu repose sur le **scanner** ; la péritonite fécale est rare ; une diverticulite simple ne justifie pas de chirurgie systématique."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-CLIN-QCM-004",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "CLIN",
+      "teacher": "Philippe",
+      "chapter": "colon",
+      "subchapter": "rectum",
+      "tags": [
+        "cancer du rectum",
+        "cTNM",
+        "mésorectum"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quelle proposition est vraie sur le cancer localement avancé du rectum (une seule réponse) ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "L’adénocarcinome et le carcinome épidermoïde sont les types histologiques les plus fréquents"
+        },
+        {
+          "key": "B",
+          "text": "Une évaluation permettant la stadification cTNM est essentielle pour déterminer la prise en charge thérapeutique"
+        },
+        {
+          "key": "C",
+          "text": "On fait toujours un PET-CT et une IRM dans le bilan d’extension"
+        },
+        {
+          "key": "D",
+          "text": "On fait toujours une radio-chimiothérapie préopératoire suivie d’une chirurgie d’exérèse"
+        },
+        {
+          "key": "E",
+          "text": "Une prise en charge chirurgicale nécessite une résection partielle du mésorectum et un curage ganglionnaire mésentérique inférieur"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 7,
+          "section": "Janvier 2026 — Cliniques",
+          "originalNumber": "34"
+        }
+      ],
+      "duplicateGroup": "colon-rectum-ctnm",
+      "hints": [
+        "Méfiez-vous des mots « toujours ».",
+        "Le carcinome épidermoïde concerne quel organe voisin ?",
+        "Pour le rectum, l’exérèse du mésorectum est-elle partielle ou totale ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire (aucune correction dans les archives).** Vraie : **B** (le cTNM guide la stratégie). Fausses : A (le carcinome épidermoïde est un cancer de l’**anus**), C (TEP non systématique), D (« toujours » : schémas variables, dont chimiothérapie totale néo-adjuvante ou chirurgie d’emblée), E (exérèse **totale** du mésorectum pour le rectum moyen et bas)."
+      },
+      "lessonLinks": [
+        "colon-rectum"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-RADIO-QCM-001",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "RADIO",
+      "teacher": "Philippe",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "diverticulite",
+        "imagerie",
+        "Hinchey"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quelle est la moins bonne proposition en imagerie pour suspicion de diverticulite aigue (une seule réponse) ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Le CT permet de faire Hindchey"
+        },
+        {
+          "key": "B",
+          "text": "Le CT permet de différencier une diverticulite simple d’un cancer infecté"
+        },
+        {
+          "key": "C",
+          "text": "L’échographie permet de faire Hindchey sans irradier les patients",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Le CT permet de poser le diagnostic de diverticulite perforée"
+        },
+        {
+          "key": "E",
+          "text": "Le CT permet de vérifier l’absence d’une pyléphlébite"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Nuance : le scanner ne distingue pas toujours une diverticulite d’un cancer infecté (proposition B), d’où la coloscopie à distance."
+      ],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 8,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "36"
+        }
+      ],
+      "hints": [
+        "Quel examen est la référence pour la diverticulite ?",
+        "L’échographie voit-elle bien un abcès pelvien ou une péritonite ?",
+        "Une pyléphlébite est une thrombose septique de quel vaisseau ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le **scanner injecté** est l’examen de référence : diagnostic, **classification de Hinchey** (abcès, péritonite), complications (perforation, fistule, **pyléphlébite** = thrombophlébite septique de la veine porte). L’échographie peut évoquer le diagnostic mais ne permet pas une classification fiable."
+      },
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-GASTRO-QCM-002",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "GASTRO",
+      "chapter": "colon",
+      "subchapter": "sii",
+      "tags": [
+        "côlon irritable"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Concernant le Syndrome de l’intestin irritable :",
+      "stemNote": "Seules 3 propositions ont été retranscrites, sans réponse.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Présentation clinique similaire à la maladie coeliaque"
+        },
+        {
+          "key": "b",
+          "text": "Epidemiologie : 4 hommes pour 1 femme"
+        },
+        {
+          "key": "c",
+          "text": "Une histoire de gastro-entérite exclu son diagnotistic"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 8,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "38"
+        }
+      ],
+      "hints": [
+        "Pourquoi recherche-t-on parfois une maladie cœliaque devant un côlon irritable ?",
+        "Quel sexe est le plus touché ?",
+        "Existe-t-il un côlon irritable post-infectieux ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Analyse complémentaire.** a : plutôt vraie (symptômes proches, d’où la sérologie cœliaque devant un côlon irritable à diarrhée). b : fausse (prédominance **féminine**, ~2 femmes pour 1 homme). c : fausse (le côlon irritable **post-infectieux** existe)."
+      },
+      "lessonLinks": [
+        "colon-sii"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-GASTRO-QROC-003",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "diverticules",
+      "tags": [
+        "diverticulite",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Patiente de 58 ans avec douleur en fosse iliaque gauche et température à 38°C. A l’examen clinique : 100 BPM, sensibilité en FIG sans défense. Bio : hyperleucocytose : 18 000 et CRP à 150. L’imagerie indique un épaississement du sigmoïde avec une infiltration de la graisse péri-colique. Quel est votre diagnostic ?",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 8,
+          "section": "Janvier 2026 — QROC Dewit",
+          "originalNumber": "2"
+        }
+      ],
+      "duplicateGroup": "colon-diverticulite-qroc",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Diverticulite sigmoïdienne aiguë",
+          "non compliquée (pas d’abcès, pas de perforation)"
+        ],
+        "keywords": [
+          "diverticulite",
+          "sigmoïde",
+          "non compliquée",
+          "infiltration de la graisse"
+        ],
+        "optional": [
+          "Classification de Hinchey : stade 0 / Ia",
+          "Traitement médical ; coloscopie à distance"
+        ],
+        "majorErrors": [
+          "Diverticulite compliquée sans argument (pas d’abcès ni d’air extra-digestif)"
+        ],
+        "exampleAnswer": "Une diverticulite sigmoïdienne aiguë non compliquée : douleur fébrile de la FIG avec syndrome inflammatoire, épaississement du sigmoïde et infiltration de la graisse péri-colique au scanner, sans abcès ni perforation."
+      },
+      "hints": [
+        "Douleur fébrile de la fosse iliaque gauche.",
+        "Que montre — et ne montre pas — l’imagerie ?",
+        "Simple ou compliquée ?"
+      ],
+      "lessonLinks": [
+        "colon-diverticules"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-08-GASTRO-QROC-003",
+      "revision": 1,
+      "session": "2026-08",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "colon",
+      "subchapter": "sii",
+      "tags": [
+        "côlon irritable",
+        "signes d’alarme",
+        "cas clinique"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "une madame de 47 ans qui a une colopathie fonctionnelle depuis 20 ans. Elle a des constipations diarrhée avec des ballonnements. Elle a fait une coloscopie il y a cinq ans et fallait dire quels sont les signes cliniques qui pourraient être évocateur pour la faire revenir faire un examen.",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "aug2026",
+          "page": 1,
+          "section": "Août 2026 — Dewit",
+          "originalNumber": "3"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Changement récent du transit ou des symptômes",
+          "Rectorragies / sang dans les selles",
+          "Amaigrissement, altération de l’état général",
+          "Anémie ferriprive"
+        ],
+        "keywords": [
+          "signes d’alarme",
+          "rectorragies",
+          "amaigrissement",
+          "anémie",
+          "changement de transit"
+        ],
+        "optional": [
+          "Symptômes nocturnes (réveil par la douleur ou la diarrhée)",
+          "Fièvre",
+          "Masse abdominale",
+          "Antécédent familial de cancer colorectal ou de MICI",
+          "Âge ≥ 50 ans avec symptômes nouveaux"
+        ],
+        "majorErrors": [
+          "Ballonnements ou alternance diarrhée-constipation habituels (ce sont les symptômes du côlon irritable)"
+        ],
+        "exampleAnswer": "Signes d’alarme qui justifieraient une nouvelle exploration : modification récente des symptômes ou du transit, rectorragies, amaigrissement / altération de l’état général, anémie ferriprive, symptômes nocturnes, fièvre, masse abdominale, antécédent familial de cancer colorectal ou de MICI."
+      },
+      "hints": [
+        "Ce qui n’appartient PAS au tableau d’un trouble fonctionnel.",
+        "Pensez au sang, au poids, à la biologie.",
+        "Un symptôme qui réveille la nuit est-il fonctionnel ?"
+      ],
+      "lessonLinks": [
+        "colon-sii"
+      ]
     }
   ]
 }
