@@ -1,5 +1,5 @@
 {
-  "source": "Examen de janvier 2024 (Compilation p.9–17) — questions du chapitre Œsophage, Estomac et duodénum, Intestin grêle",
+  "source": "Examen de janvier 2024 (Compilation p.9–17) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie, Pédiatrie digestive",
   "questions": [
     {
       "id": "DIGEST-2024-01-GASTRO-COMB-001",
@@ -2170,6 +2170,448 @@
       "lessonLinks": [
         "procto-suppurations",
         "procto-fissure"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-HEPATO-QCM-001",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [
+        "tests hépatiques",
+        "GGT"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "clinique test hépatiques perturbés - dire la vraie",
+      "options": [
+        {
+          "key": "A",
+          "text": "la bilirubine augmente parfois lors d’une cholestase mais pas les transaminases et est parfois signe d’une maladie du foie (pas sure de ma formulation)"
+        },
+        {
+          "key": "B",
+          "text": "Suite à des tests hépatiques perturbés, causes sont souvent trouvées grâce à un diagramme precis de prise en charge"
+        },
+        {
+          "key": "C",
+          "text": "L’altération des test hépatiques est toujours le signe d’un foie malade"
+        },
+        {
+          "key": "D",
+          "text": "les Ggt sont retrouvés aux poles biliaires des hépatocytes et aussi dans le pancreas, le rein.",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "…"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 12,
+          "section": "Janvier 2024 — Dewit",
+          "originalNumber": "22"
+        }
+      ],
+      "hints": [
+        "Méfiez-vous de « toujours ».",
+        "Les GGT sont-elles spécifiques du foie ?",
+        "Une hémolyse ou une myolyse perturbent aussi les « tests hépatiques »."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Les **GGT** sont présentes au pôle biliaire des hépatocytes et des cholangiocytes, mais aussi dans le **pancréas** et le **rein** ; elles sont induites par l’alcool et les médicaments. Les « tests hépatiques » ne sont pas spécifiques : les ASAT montent dans les atteintes musculaires, la bilirubine libre dans l’hémolyse."
+      },
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-HEPATO-QROC-001",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Citez une hépatite virale qui n’est pas chronique :",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 13,
+          "section": "Janvier 2024 — QROC Leclercq",
+          "originalNumber": "1"
+        }
+      ],
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Hépatite A"
+        ],
+        "keywords": [
+          "hépatite A"
+        ],
+        "optional": [
+          "Hépatite E (sauf immunodéprimé)"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "L’hépatite A (l’hépatite E aussi chez l’immunocompétent)."
+      },
+      "hints": [
+        "Transmission oro-fécale.",
+        "Immunité définitive.",
+        "Vaccin disponible."
+      ],
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-HEPATO-QROC-002",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "caseId": "foie-gradient-2024",
+      "caseStep": 1,
+      "type": "qroc",
+      "stem": "a) calcul d’un gradient porto-cave : pression libre = 2 mmHg et pression bloquée = 4 mmHg :",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 13,
+          "section": "Janvier 2024 — QROC Leclercq",
+          "originalNumber": "2 a"
+        }
+      ],
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Gradient = 4 − 2 = 2 mmHg (normal, ≤ 5)"
+        ],
+        "keywords": [
+          "pression bloquée",
+          "pression libre",
+          "gradient"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "2 mmHg : pression sus-hépatique bloquée (4) moins pression libre (2), donc gradient normal."
+      },
+      "hints": [
+        "Gradient = bloquée − libre.",
+        "Valeur normale ≤ 5 mmHg.",
+        "Un gradient normal exclut-il une HTP ?"
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-HEPATO-QROC-003",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 3,
+      "caseId": "foie-gradient-2024",
+      "caseStep": 2,
+      "type": "qroc",
+      "stem": "b) quel est le diagnostic le plus probable ?",
+      "stemNote": "Suite : gradient porto-cave de 2 mmHg (normal), dans un contexte d’HTP.",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse rouge : « HTP pré-sinusoïdale : schistosomiase », confirmée par un autre étudiant (« c’était bien schistosomiase… mis en rouge dans son cours »). Un commentaire rose nuance : « pas vraiment en Belgique (parasitose endémique d’Afrique, Amérique du Sud, Moyen-Orient) ».",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 13,
+          "section": "Janvier 2024 — QROC Leclercq",
+          "originalNumber": "2 b"
+        }
+      ],
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "HTP pré-sinusoïdale (gradient normal malgré l’HTP)",
+          "Schistosomiase (bilharziose), première cause mondiale"
+        ],
+        "keywords": [
+          "pré-sinusoïdale",
+          "schistosomiase",
+          "thrombose porte"
+        ],
+        "optional": [
+          "Thrombose porte (pré-hépatique) donne aussi un gradient normal"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Une HTP pré-sinusoïdale, dont la cause la plus fréquente dans le monde est la schistosomiase ; en Belgique, penser aussi à la thrombose de la veine porte."
+      },
+      "hints": [
+        "La pression bloquée reflète la pression sinusoïdale.",
+        "Si elle est normale, où est le bloc ?",
+        "Une parasitose tropicale."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-HEPATO-QROC-004",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Citez l'élément biologique afin de diagnostiquer une hémochromatose :",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 13,
+          "section": "Janvier 2024 — QROC Leclercq",
+          "originalNumber": "3"
+        }
+      ],
+      "duplicateGroup": "foie-hemochromatose-cst",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Saturation de la transferrine > 45 %"
+        ],
+        "keywords": [
+          "saturation de la transferrine"
+        ],
+        "optional": [
+          "Génotypage HFE C282Y pour confirmer"
+        ],
+        "majorErrors": [
+          "Ferritine seule"
+        ],
+        "exampleAnswer": "La saturation de la transferrine supérieure à 45 % (puis génotypage C282Y)."
+      },
+      "hints": [
+        "Plus spécifique que la ferritine.",
+        "Un pourcentage.",
+        "Seuil 45 %."
+      ],
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-HEPATO-QCM-002",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "QCM sur maladie de Wilson : donnez la réponse fausse",
+      "stemNote": "Retranscription sous forme de puces ; lettres attribuées dans l’ordre.",
+      "options": [
+        {
+          "key": "A",
+          "text": "maladie autosomique récessive"
+        },
+        {
+          "key": "B",
+          "text": "céruloplasmine basse"
+        },
+        {
+          "key": "C",
+          "text": "cuprurie basse",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "défaut d’excrétion biliaire"
+        },
+        {
+          "key": "E",
+          "text": "cuprémie basse"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 13,
+          "section": "Janvier 2024 — QROC Leclercq",
+          "originalNumber": "4"
+        }
+      ],
+      "duplicateGroup": "foie-wilson",
+      "hints": [
+        "Que devient le cuivre libre en excès ?",
+        "Cuprémie totale et cuivre libre ne varient pas pareil.",
+        "Le dosage urinaire sert au diagnostic."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Wilson : **cuprurie élevée**. La **cuprémie totale** est souvent **basse** (car la céruloplasmine, qui porte la plupart du cuivre sanguin, est basse) alors que le cuivre libre est élevé : la proposition E est donc juste."
+      },
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-HEPATO-QROC-005",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Quel est le premier traitement de l’encéphalopathie hépatique",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse d’un étudiant, non marquée en rouge : « lactulose ? AB ».",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 13,
+          "section": "Janvier 2024 — QROC Leclercq",
+          "originalNumber": "5"
+        }
+      ],
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Lactulose (disaccharide non absorbable)"
+        ],
+        "keywords": [
+          "lactulose",
+          "facteur déclenchant",
+          "rifaximine"
+        ],
+        "optional": [
+          "Rifaximine en association (prévention secondaire)",
+          "Corriger le facteur déclenchant (infection, hémorragie, hypokaliémie, sédatifs)"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Le lactulose, avec recherche et traitement du facteur déclenchant ; la rifaximine s’ajoute en prévention des récidives."
+      },
+      "hints": [
+        "Un laxatif osmotique.",
+        "Il acidifie le côlon et piège l’ammoniac.",
+        "Un antibiotique non absorbé s’y ajoute."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-HEPATO-QCM-003",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Antécédent d’hépatite B Hbe(-), Suite à un traitement antirétroviral on ne détecte plus d’ADN viral. Son médecin traitant lui dose encore des Hbs + et des transaminases 1,5 a 2,5 x la normales. Que faut-il faire pour confirmer un diagnostic",
+      "stemNote": "Retranscription sous forme de puces ; lettres attribuées dans l’ordre.",
+      "options": [
+        {
+          "key": "A",
+          "text": "chercher des ac anti-Hbc"
+        },
+        {
+          "key": "B",
+          "text": "chercher des ac anti-Hbs"
+        },
+        {
+          "key": "C",
+          "text": "chercher des ac anti-Hbe"
+        },
+        {
+          "key": "D",
+          "text": "chercher des anticorps Delta",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "faire une biopsie"
+        }
+      ],
+      "answerStatus": "inferred",
+      "answerNote": "Pas de réponse dans cette occurrence ; réponse déduite de la même question de janvier 2023 (n° 24 : anticorps delta, en rouge).",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 13,
+          "section": "Janvier 2024 — QROC Leclercq",
+          "originalNumber": "6"
+        }
+      ],
+      "duplicateGroup": "foie-hbv-delta",
+      "hints": [
+        "ADN du VHB indétectable mais cytolyse.",
+        "Un virus satellite.",
+        "Il a besoin de l’AgHBs."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Surinfection **delta** à rechercher (anticorps anti-VHD, ARN VHD) devant une cytolyse persistante chez un porteur de l’AgHBs dont le VHB est contrôlé."
+      },
+      "lessonLinks": [
+        "foie-hepatites"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "source": "Examen de janvier 2025 (Compilation p.1–9 et Retranscription Janvier 2025) — questions du chapitre Œsophage, Estomac et duodénum, Intestin grêle",
+  "source": "Examen de janvier 2025 (Compilation p.1–9 et Retranscription Janvier 2025) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie",
   "questions": [
     {
       "id": "DIGEST-2025-01-GASTRO-QCMM-001",
@@ -1962,6 +1962,543 @@
       },
       "lessonLinks": [
         "procto-hemorroides"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-CHIR-QCM-009",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "CHIR",
+      "teacher": "Hubert",
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "adénome hépatocellulaire",
+        "transformation maligne"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Concernant l’adénome hépatique (la vraie) :",
+      "stemNote": "Retranscription sous forme de tirets ; lettres attribuées dans l’ordre.",
+      "options": [
+        {
+          "key": "A",
+          "text": "adénome toujours unique"
+        },
+        {
+          "key": "B",
+          "text": "on ne doit pas recommander l’arrêt des contraceptifs oraux"
+        },
+        {
+          "key": "C",
+          "text": "touche plus les hommes que les femmes"
+        },
+        {
+          "key": "D",
+          "text": "doit toujours faire l’objet d’une résection compète chez l’homme",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "peut se compliquer d’hémorragie mais pas de cancer"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 4,
+          "section": "Janvier 2025 — Hubert",
+          "originalNumber": "25"
+        },
+        {
+          "file": "jan2025",
+          "page": 6,
+          "section": "Hubert",
+          "originalNumber": "25"
+        }
+      ],
+      "duplicateGroup": "foie-adenome",
+      "hints": [
+        "Chez qui le risque de transformation est-il le plus élevé ?",
+        "Que faire de la contraception ?",
+        "Deux complications : hémorragie et…"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Adénome : surtout **femme** sous œstroprogestatifs (arrêter la pilule) ; complications : **hémorragie** et **transformation en CHC**. Chez l’**homme**, le risque de malignité est élevé : **résection** quelle que soit la taille. Chez la femme : résection si > 5 cm après arrêt de la contraception, ou si sous-type **β-caténine** muté."
+      },
+      "lessonLinks": [
+        "foie-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-CLIN-QCMM-001",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "CLIN",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [
+        "FIB-4",
+        "fibrose",
+        "stéatose"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "concernant le FIB 4 - 2 vraies (clinique test hépatique)",
+      "options": [
+        {
+          "key": "A",
+          "text": "élevé indique stéatose (pas sur de la formulation"
+        },
+        {
+          "key": "B",
+          "text": "ALT augmente => le score augmente"
+        },
+        {
+          "key": "C",
+          "text": "comprend plaquette ast alt et age",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "valable dans n’importe quelle conditions"
+        },
+        {
+          "key": "E",
+          "text": "plaquette baisse => score augmente",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "answerNote": "Les propositions C et E sont surlignées en orange dans la retranscription (pas de marque rouge).",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 6,
+          "section": "Janvier 2025 — Cliniques",
+          "originalNumber": "36"
+        },
+        {
+          "file": "jan2025",
+          "page": 9,
+          "section": "Cliniques",
+          "originalNumber": "36"
+        }
+      ],
+      "duplicateGroup": "foie-fib4",
+      "hints": [
+        "Écrivez la formule.",
+        "Où se trouvent les ALT dans la formule ?",
+        "Le FIB-4 estime la fibrose, pas la stéatose."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**FIB-4 = (âge × ASAT) / (plaquettes × √ALAT)**. Il **augmente** avec l’âge et les ASAT, et quand les **plaquettes baissent** ; il **diminue** quand les ALAT augmentent. Il estime la **fibrose** (< 1,3 : fibrose avancée peu probable ; > 2,67 : probable) ; il est moins fiable avant 35 ans et après 65 ans, et en cas d’hépatite aiguë."
+      },
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-CLIN-QCMM-002",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "CLIN",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "Child-Pugh",
+        "ascite",
+        "spironolactone",
+        "alcool"
+      ],
+      "clinical": true,
+      "difficulty": 3,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Un patient cirrhotique présente une bilirubine à 1,84, une INR à 1,97, une hypoplaquettose (54 000), une albuminémie à 29, il a été traité par Bifitéral il y a 3 mois pour une encéphalopathie hépatique, il ne présente aujourd’hui pas de flapping tremor à l’examen clinique. Le patient a pris 3 kg ces derniers temps et présente une ascite. Il continue de boire de l’alcool malgré les recommandations. Parmi les proportions, quelles sont les 2 réponses CORRECTES ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Le patient présente un score de Child-Pugh B9"
+        },
+        {
+          "key": "B",
+          "text": "Vous lui dites de moins boire d’eau, et vous lui donnez un diurétique pour l’ascite"
+        },
+        {
+          "key": "C",
+          "text": "Vous lui préconisez un régime faible en sel (moins de 6g/24h) et lui donnez aldoctane en petite quantité pour l’ascite",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Vous lui conseillez de diminuer sa consommation d’alcool, la situation va peut-être s’améliorer",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Donner du bicarbonate pour diminuer l’ascite ??"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Réponse d’un étudiant, non marquée en rouge : « j’aurais mis C et D (je pense) +1 ». Or le calcul donne bien un Child-Pugh B9 (bilirubine 1,84 mg/dL = 1 ; INR 1,97 = 2 ; albumine 29 g/L = 2 ; ascite = 2 ; encéphalopathie traitée = 2), ce qui rend A juste ; et l’on recommande d’arrêter l’alcool, pas de le diminuer (D).",
+      "quality": [],
+      "sourceComments": [
+        "Un autre étudiant retranscrit la même question (n° 45) avec des propositions proches : « il est Child-Pugh B9 », « arrêter de boire de l’eau », « diminuer le sel », « arrêter l’alcool ce qui pourrait améliorer sa situation clinique »."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 7,
+          "section": "Janvier 2025 — Cliniques",
+          "originalNumber": "37"
+        },
+        {
+          "file": "jan2025",
+          "page": 9,
+          "section": "Cliniques",
+          "originalNumber": "37"
+        },
+        {
+          "file": "compilation",
+          "page": 8,
+          "section": "Janvier 2025 — Cliniques",
+          "originalNumber": "45"
+        }
+      ],
+      "duplicateGroup": "foie-ascite-alcool",
+      "hints": [
+        "Calculez le score de Child-Pugh point par point.",
+        "Faut-il restreindre l’eau sans hyponatrémie ?",
+        "Diminuer ou arrêter l’alcool ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Child-Pugh** : bilirubine (< 2 mg/dL = 1), albumine (28–35 g/L = 2), INR (1,7–2,3 = 2), ascite (modérée = 2), encéphalopathie (contrôlée = 2) → **9 = B9**. Ascite : **régime hyposodé** (< 5–6 g de sel/j), **spironolactone** ± furosémide ; restriction hydrique seulement si hyponatrémie < 125 mmol/L ; **sevrage complet** de l’alcool."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-CLIN-QCMM-003",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "CLIN",
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "carcinome hépatocellulaire",
+        "transplantation",
+        "radiofréquence"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "patient de 64 ans avec lésion suspecte dans le foie (sur cirrhose toxique) de 3cm que faire ? Il y avait hypoplaquettose... (2 propositions vraies)",
+      "stemNote": "Retranscription sous forme de tirets ; lettres attribuées dans l’ordre.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Proposer une transplantation"
+        },
+        {
+          "key": "B",
+          "text": "Envoyer chez oncologue pour suivi systémique"
+        },
+        {
+          "key": "C",
+          "text": "Traitement par radiofréquence"
+        },
+        {
+          "key": "D",
+          "text": "Suivi par échographie tous les 6 mois (car la lésion est encore trop petite) et faire quelque chose si changement"
+        },
+        {
+          "key": "E",
+          "text": "Résection car il n’a pas d’hypertension portale"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 8,
+          "section": "Janvier 2025 — Cliniques",
+          "originalNumber": "46"
+        },
+        {
+          "file": "jan2025",
+          "page": 11,
+          "section": "Cliniques",
+          "originalNumber": "46"
+        }
+      ],
+      "duplicateGroup": "foie-chc-traitement",
+      "hints": [
+        "L’hypoplaquettose signe quoi ?",
+        "Comparez avec la question Bertrand de 2022.",
+        "Une lésion de 3 cm suspecte se surveille-t-elle ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Situation très proche de la question Bertrand de janvier 2022 (réponses retenues : transplantation et radiofréquence d’attente). L’**hypoplaquettose** traduit une **HTP**, ce qui rend la résection risquée."
+      },
+      "lessonLinks": [
+        "foie-tumeurs",
+        "foie-chirurgie"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-HEPATO-QCM-001",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [
+        "cholestase génétique",
+        "transporteurs canaliculaires",
+        "PFIC",
+        "prurit"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "A propos des maladies cholestatiques liées aux défauts des transporteurs canaliculaires : (1 point)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Une augmentation des gamma-GT"
+        },
+        {
+          "key": "B",
+          "text": "Toujours lié à une anomalie génétique"
+        },
+        {
+          "key": "C",
+          "text": "Peut donner prurit",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Est aggravé par une infection (ou aggravé une infection"
+        },
+        {
+          "key": "E",
+          "text": "Donne toujours ictère"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 8,
+          "section": "Janvier 2025 — Leclercq",
+          "originalNumber": "51"
+        },
+        {
+          "file": "jan2025",
+          "page": 12,
+          "section": "Leclercq",
+          "originalNumber": "51"
+        }
+      ],
+      "hints": [
+        "Méfiez-vous de « toujours ».",
+        "Certaines cholestases génétiques ont des GGT normales.",
+        "Symptôme commun à toutes les cholestases."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Les déficits des transporteurs canaliculaires (BSEP, FIC1, MDR3 : PFIC, BRIC, cholestase gravidique, cholestase médicamenteuse) donnent un **prurit** souvent intense ; les GGT sont **normales** dans les formes FIC1 et BSEP ; les causes sont génétiques ou **acquises** (médicaments, grossesse)."
+      },
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-HEPATO-QROC-001",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Mode de transmission HBV et population la plus à risque en Belgique (2 points)",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 9,
+          "section": "Janvier 2025 — Leclercq",
+          "originalNumber": "53"
+        },
+        {
+          "file": "jan2025",
+          "page": 12,
+          "section": "Leclercq",
+          "originalNumber": "53"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Transmission sanguine, sexuelle et verticale (mère-enfant)",
+          "Populations à risque : migrants de zones d’endémie (Afrique subsaharienne, Asie), personnes à partenaires multiples / HSH, usagers de drogues IV, entourage d’un porteur"
+        ],
+        "keywords": [
+          "sexuelle",
+          "verticale",
+          "sanguine",
+          "migrants"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Le VHB se transmet par le sang, les rapports sexuels et de la mère à l’enfant ; en Belgique, les plus touchés sont les migrants de zones d’endémie (transmission verticale dans l’enfance), puis les personnes à risque sexuel et les usagers de drogues."
+      },
+      "hints": [
+        "Trois modes de transmission.",
+        "D’où viennent la plupart des porteurs chroniques en Belgique ?",
+        "Transmission dans l’enfance → chronicité."
+      ],
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-HEPATO-QROC-002",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "autoimmunes",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "(Martin) Les critères principaux pour diagnostic de la CBP ? (2 points)",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 9,
+          "section": "Janvier 2025 — Leclercq",
+          "originalNumber": "54"
+        },
+        {
+          "file": "jan2025",
+          "page": 12,
+          "section": "Leclercq",
+          "originalNumber": "54"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Cholestase biologique : PAL élevées (> 1,5 × N)",
+          "Anticorps anti-mitochondries type M2 (> 1/40) — ou anti-gp210 / anti-sp100",
+          "Histologie (cholangite destructrice non suppurée) si anticorps négatifs"
+        ],
+        "keywords": [
+          "phosphatases alcalines",
+          "anti-mitochondries M2",
+          "biopsie"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Deux critères sur trois : PAL élevées, anticorps anti-mitochondries M2, histologie de cholangite destructrice non suppurée (biopsie surtout si anticorps négatifs)."
+      },
+      "hints": [
+        "Une enzyme de cholestase.",
+        "Un auto-anticorps très spécifique.",
+        "Une histologie."
+      ],
+      "lessonLinks": [
+        "foie-autoimmunes"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-HEPATO-QROC-003",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "(Juliette) Quels sont les différents signes cliniques/ biologiques de la péritonite bactérienne spontané ? (2 points)",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 9,
+          "section": "Janvier 2025 — Leclercq",
+          "originalNumber": "55"
+        },
+        {
+          "file": "jan2025",
+          "page": 12,
+          "section": "Leclercq",
+          "originalNumber": "55"
+        }
+      ],
+      "duplicateGroup": "foie-pbs",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Souvent pauci-symptomatique : fièvre, douleurs abdominales, aggravation de l’état général, encéphalopathie, insuffisance rénale",
+          "Ascite : PNN > 250/mm³ (diagnostic), culture souvent monomicrobienne (BGN)"
+        ],
+        "keywords": [
+          "PNN > 250",
+          "ponction d’ascite",
+          "fièvre",
+          "encéphalopathie"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Fièvre, douleurs abdominales, encéphalopathie ou insuffisance rénale inexpliquées, voire aucun signe ; le diagnostic repose sur la ponction d’ascite avec plus de 250 PNN/mm³."
+      },
+      "hints": [
+        "Souvent peu symptomatique.",
+        "Quel examen la confirme ?",
+        "Un seuil de polynucléaires."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
       ]
     }
   ]

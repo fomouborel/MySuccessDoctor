@@ -476,11 +476,93 @@
   {
     "id": "foie",
     "title": "Foie",
-    "short": "Hépatites, cirrhose, HTP, surcharges, CHC, transplantation",
+    "short": "Bilan hépatique, hépatites virales et aiguës, stéatose, hémochromatose et Wilson, maladies auto-immunes, cirrhose et HTP, tumeurs, chirurgie et transplantation",
     "icon": "🩺",
-    "status": "pending",
-    "subchapters": [],
-    "lessons": []
+    "status": "available",
+    "subchapters": [
+      {
+        "id": "bilan",
+        "title": "Tests hépatiques, bilirubine, cholestase et INR"
+      },
+      {
+        "id": "hepatites",
+        "title": "Hépatites virales"
+      },
+      {
+        "id": "aigues",
+        "title": "Hépatite aiguë : médicaments, paracétamol, grossesse"
+      },
+      {
+        "id": "metaboliques",
+        "title": "Stéatose (MASLD), hémochromatose, Wilson"
+      },
+      {
+        "id": "autoimmunes",
+        "title": "Hépatite auto-immune et cholangite biliaire primitive"
+      },
+      {
+        "id": "cirrhose",
+        "title": "Cirrhose, hypertension portale et complications"
+      },
+      {
+        "id": "tumeurs",
+        "title": "Tumeurs et lésions focales du foie"
+      },
+      {
+        "id": "chirurgie",
+        "title": "Chirurgie hépatique, transplantation et rate"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "foie-bilan",
+        "title": "Interpréter un bilan hépatique",
+        "file": "foie/01-bilan.md",
+        "minutes": 9
+      },
+      {
+        "id": "foie-hepatites",
+        "title": "Hépatites virales A, B, C, D, E",
+        "file": "foie/02-hepatites.md",
+        "minutes": 10
+      },
+      {
+        "id": "foie-aigues",
+        "title": "Hépatite aiguë, médicaments et grossesse",
+        "file": "foie/03-aigues.md",
+        "minutes": 7
+      },
+      {
+        "id": "foie-metaboliques",
+        "title": "Stéatose, hémochromatose et Wilson",
+        "file": "foie/04-metaboliques.md",
+        "minutes": 9
+      },
+      {
+        "id": "foie-autoimmunes",
+        "title": "Hépatite auto-immune et CBP",
+        "file": "foie/05-autoimmunes.md",
+        "minutes": 6
+      },
+      {
+        "id": "foie-cirrhose",
+        "title": "Cirrhose et hypertension portale",
+        "file": "foie/06-cirrhose.md",
+        "minutes": 12
+      },
+      {
+        "id": "foie-tumeurs",
+        "title": "Tumeurs et lésions focales du foie",
+        "file": "foie/07-tumeurs.md",
+        "minutes": 8
+      },
+      {
+        "id": "foie-chirurgie",
+        "title": "Chirurgie hépatique, transplantation et rate",
+        "file": "foie/08-chirurgie.md",
+        "minutes": 6
+      }
+    ]
   },
   {
     "id": "urgences",

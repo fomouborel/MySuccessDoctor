@@ -262,3 +262,14 @@ test('Anus et proctologie : chapitre renommé et question sur la fissure anale',
   await go(page, '/');
   await expect(page.getByText('Anus et proctologie').first()).toBeVisible();
 });
+
+test('Foie : saturation de la transferrine et question contestée', async ({ page }) => {
+  await go(page, '/question/DIGEST-ND-HEPATO-QCM-006');
+  await page.getByRole('button', { name: /^D\. Biologique pour connaître le taux de saturation/ }).click();
+  await page.getByRole('button', { name: 'Valider ma réponse' }).click();
+  await expect(page.getByText('✅ Bonne réponse')).toBeVisible();
+  await go(page, '/question/DIGEST-ND-HEPATO-QCM-015');
+  await page.getByRole('button', { name: /^C\. Hépatite toxique ou médicamenteuse/ }).click();
+  await page.getByRole('button', { name: 'Valider ma réponse' }).click();
+  await expect(page.getByText(/Pas de correction de référence/)).toBeVisible();
+});

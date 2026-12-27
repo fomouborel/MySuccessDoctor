@@ -1,5 +1,5 @@
 {
-  "source": "Compilation DIGEST — section BERTRAND (chirurgie hépato-bilio-pancréatique, ancien titulaire « pas notre année »), non datée",
+  "source": "Compilation DIGEST — section BERTRAND (chirurgie hépato-bilio-pancréatique, ancien titulaire « pas notre année »), non datée — questions des chapitres : Voies biliaires, Pancréas, Foie",
   "questions": [
     {
       "id": "DIGEST-ND-CHIR-QCM-037",
@@ -877,6 +877,755 @@
       },
       "lessonLinks": [
         "panc-aigue"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-049",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "carcinome hépatocellulaire",
+        "scanner",
+        "dépistage",
+        "radiofréquence"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Concernant le carcinome hépatocellulaire (une fausse) :",
+      "options": [
+        {
+          "key": "A",
+          "text": "un dépistage est impératif pour tout type de cirrhose"
+        },
+        {
+          "key": "B",
+          "text": "au CT-scan, l’hépatocarcinome apparaît hyperdense par rapport au reste du parenchyme en phase portale",
+          "expected": true,
+          "note": "corrections manuscrites : « artérielle » ; « faux, hyPOintense ! +1 »",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "il peut apparaitre sur un foie sain",
+          "note": "très rare mais possible",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "un dépistage comporte une écho tous les 6 mois",
+          "note": "vrai",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "le traitement par radiofréquence est inefficace, c’est la moins bonne solution !",
+          "note": "« PQ ? 30-50% de S à 5 ans, pr moi on peut pas dire inefficace ! »",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "La proposition B est en rouge (« faux, hypo-intense ! +1 ») : en phase portale, le CHC est hypodense (lavage) ; il est hyperdense en phase artérielle. La proposition E est surlignée en vert, avec un commentaire : « 30–50 % de survie à 5 ans, on ne peut pas dire inefficace ». La E paraît donc fausse elle aussi.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 75,
+          "section": "BERTRAND — chirurgie HBP",
+          "originalNumber": "4"
+        }
+      ],
+      "duplicateGroup": "foie-chc-imagerie",
+      "hints": [
+        "Que signifie « wash-out » ?",
+        "Dans quelle phase le CHC prend-il le contraste ?",
+        "Relisez la E : la radiofréquence est-elle un traitement curatif ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "CHC au scanner ou en IRM : **hypervascularisation en phase artérielle** puis **lavage (wash-out)** en phase **portale/tardive** (hypodense). Sur cirrhose, ces critères suffisent au diagnostic (LI-RADS 5) sans biopsie. Dépistage : **échographie tous les 6 mois** (± AFP). La **radiofréquence** est un traitement **curatif** des petits CHC (≤ 3 cm)."
+      },
+      "lessonLinks": [
+        "foie-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-050",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "foie",
+      "subchapter": "chirurgie",
+      "tags": [
+        "splénectomie",
+        "vaccination",
+        "rate"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Splénectomie: 1 réponse fausse",
+      "options": [
+        {
+          "key": "A",
+          "text": "Il faut vacciner (pneumocoque, méningocoque et influenza) avant la splénectomie si elle est élective"
+        },
+        {
+          "key": "B",
+          "text": "Il faut suivre les mêmes vaccins 2 semaines après (si en urgence)",
+          "note": "annotation : « c’est 3 semaines »",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Elle est indiquée en cas de purpura auto-immun résistant aux corticoïdes"
+        },
+        {
+          "key": "D",
+          "text": "Elle ne doit jamais être faite dans un but diagnostique",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Il faut surveiller le taux de plaquettes après l’opération"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 75,
+          "section": "BERTRAND — chirurgie HBP",
+          "originalNumber": "5"
+        }
+      ],
+      "duplicateGroup": "foie-splenectomie",
+      "hints": [
+        "Méfiez-vous de « jamais ».",
+        "Une lésion splénique isolée inexpliquée peut-elle nécessiter une analyse histologique ?",
+        "Thrombocytose réactive après splénectomie."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Splénectomie : **vaccins** (pneumocoque, méningocoque, Haemophilus, grippe) au moins 2 semaines **avant** une chirurgie programmée, ou environ 2 semaines **après** en urgence ; antibioprophylaxie selon les recommandations. Indications : traumatisme, PTI réfractaire, hémolyses, lymphome ou masse splénique (parfois à visée **diagnostique**). Surveiller la **thrombocytose** post-opératoire."
+      },
+      "lessonLinks": [
+        "foie-chirurgie"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCMM-015",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "foie",
+      "subchapter": "chirurgie",
+      "tags": [
+        "rate",
+        "splénectomie",
+        "anévrysme splénique"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "2 réponses vraies concernant la chirurgie splénique",
+      "stemNote": "Seules trois propositions ont été retranscrites.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Une fracture de rate peut être réparée avec un filet résorbable qu’on vient mettre autour par laparotomie"
+        },
+        {
+          "key": "B",
+          "text": "Il faut vacciner contre le pneumocoque avant une splénectomie élective prévue d’avance",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Un anévrysme de l’artère splénique de > 2 cm n’est pas une indication de splénectomie",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 76,
+          "section": "BERTRAND — chirurgie HBP",
+          "originalNumber": "8"
+        }
+      ],
+      "duplicateGroup": "foie-splenectomie",
+      "hints": [
+        "Vaccination : avant ou après une chirurgie programmée ?",
+        "Un anévrysme artériel se traite comment ?",
+        "La A existe dans certains centres, mais elle n’est pas retenue ici."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "L’**anévrysme de l’artère splénique** > 2 cm (ou chez la femme enceinte) se traite surtout par **embolisation** radiologique, sans splénectomie obligatoire. La préservation splénique (splénorraphie, filet) est possible pour certains traumatismes, mais la réponse retenue ici est B et C."
+      },
+      "lessonLinks": [
+        "foie-chirurgie"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-051",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "lésion focale",
+        "kyste biliaire",
+        "incidentalome"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Patient de 65 ans, echo abdo prescrite pour perturbation de la biologie (cytolyse modérée + gamma gt augmentée). On détecte une lésion focale du foie.",
+      "options": [
+        {
+          "key": "A",
+          "text": "C'est certainement la cause de l'anomalie biologique"
+        },
+        {
+          "key": "B",
+          "text": "On banalise d'emblée car ce genre de lésions est fréquente"
+        },
+        {
+          "key": "C",
+          "text": "C’est une lesion de 2 cm de diamètre, anéchogène et contenu liquidien, paroi sans épaississement. On rassure le patient.",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "C’est une lésion de 5 cm et partiellement kystique, c'est donc un kyste biliaire, on rassure le patient."
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 76,
+          "section": "BERTRAND — chirurgie HBP",
+          "originalNumber": "9"
+        }
+      ],
+      "hints": [
+        "Quels critères échographiques définissent un kyste simple ?",
+        "Une lésion « partiellement » kystique est-elle simple ?",
+        "Une lésion focale explique-t-elle une cytolyse ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le **kyste biliaire simple** : anéchogène, à paroi fine, sans cloison ni végétation, avec renforcement postérieur ; bénin, pas de suivi. Une lésion **partiellement kystique** (cloisons, composante solide) impose une caractérisation (cystadénome ou cystadénocarcinome biliaire, abcès, kyste hydatique). Une lésion focale bénigne n’explique pas une cytolyse."
+      },
+      "lessonLinks": [
+        "foie-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-052",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "foie",
+      "subchapter": "chirurgie",
+      "tags": [
+        "hépatectomie",
+        "embolisation portale",
+        "foie restant"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Concernant la chirurgie hépatique (1 réponse correcte)",
+      "options": [
+        {
+          "key": "A",
+          "text": "On peut reséquer jusqu’à 90% d’un foie sain."
+        },
+        {
+          "key": "B",
+          "text": "L’ictère obstructif n’affecte pas la proportion de foie résécable."
+        },
+        {
+          "key": "C",
+          "text": "La cirrhose est une contre-indication à la résection."
+        },
+        {
+          "key": "D",
+          "text": "Avant de faire une grande résection hépatique, on peut emboliser la veine porte pour augmenter la taille de la partie restante.",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "L’hépatectomie droite enlève plus de foie que la lobectomie droite."
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 77,
+          "section": "BERTRAND — chirurgie HBP",
+          "originalNumber": "13"
+        }
+      ],
+      "duplicateGroup": "foie-hepatectomie",
+      "hints": [
+        "Quel volume de foie restant faut-il garder sur un foie sain ?",
+        "Comment faire grossir le futur foie restant ?",
+        "Lobectomie droite (anatomique) = segments 4 à 8."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "On peut réséquer jusqu’à **70–75 %** d’un foie **sain** (foie restant ≥ 25–30 %) ; davantage de foie restant est nécessaire si le foie est malade (cirrhose, cholestase, chimiothérapie). L’**embolisation portale** du côté réséqué fait hypertrophier le futur foie restant. La cirrhose compensée sans HTP n’est pas une contre-indication. La **lobectomie droite** (segments 4–8) emporte plus que l’hépatectomie droite (5–8)."
+      },
+      "lessonLinks": [
+        "foie-chirurgie"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCMM-005",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "péritonite bactérienne spontanée",
+        "albumine",
+        "ascite"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "(Leclercq) Mec cirrhotique avec ascite infecté, hypotension, que fait-on? 2 réponses justes:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Antibio oral, retour à domicile et on le revoit dans une semaine"
+        },
+        {
+          "key": "B",
+          "text": "hospitalisation pour la prise en charge ultérieure",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Antibio orale et diurétiques"
+        },
+        {
+          "key": "D",
+          "text": "Antibio et infusion d’albumine",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "on demande au radiologue interventionnel de drainer l’ascite et puis perfusion de plasma"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Question classée dans la section Bertrand, mais attribuée à Leclercq dans la retranscription."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 77,
+          "section": "BERTRAND — chirurgie HBP",
+          "originalNumber": "14"
+        }
+      ],
+      "duplicateGroup": "foie-pbs",
+      "hints": [
+        "Infection + hypotension chez un cirrhotique : ambulatoire ?",
+        "Que faire des diurétiques ?",
+        "Quel produit prévient le syndrome hépatorénal ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Péritonite bactérienne spontanée** (PNN > 250/mm³ dans l’ascite) : **hospitalisation**, **céphalosporine de 3e génération IV**, **albumine** (1,5 g/kg à J1 et 1 g/kg à J3) pour prévenir le **syndrome hépatorénal**, arrêt des diurétiques et des bêtabloquants si hypotension ; prophylaxie secondaire (quinolone) ensuite."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-053",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "carcinome hépatocellulaire",
+        "chimio-embolisation",
+        "AFP"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Bilan et traitement de l’HCC, une réponse fausse :",
+      "options": [
+        {
+          "key": "A",
+          "text": "l’alpha-foetoprotéine n’est pas d’office pathologique"
+        },
+        {
+          "key": "B",
+          "text": "scinti osseuse et ct-scan"
+        },
+        {
+          "key": "C",
+          "text": "chimio-embolisation par voie artérielle n’est pas efficace",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Hépatectomie est plus efficace que la radio fréquence étant donné le risque de métastase fille par voie portale"
+        },
+        {
+          "key": "E",
+          "text": "la transplantation est le traitement de choix de la cirrhose"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 77,
+          "section": "BERTRAND — chirurgie HBP",
+          "originalNumber": "15"
+        }
+      ],
+      "duplicateGroup": "foie-chc-traitement",
+      "hints": [
+        "L’AFP est-elle toujours élevée dans un CHC ?",
+        "Par quelle artère un CHC est-il vascularisé ?",
+        "Traitement des CHC intermédiaires (BCLC B)."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La **chimio-embolisation intra-artérielle** (TACE) est le traitement de référence des CHC **multinodulaires** sans invasion vasculaire (BCLC B) : elle améliore la survie. L’AFP est normale dans près de la moitié des petits CHC. L’hépatectomie anatomique emporte le territoire portal (nodules satellites)."
+      },
+      "lessonLinks": [
+        "foie-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-054",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "foie",
+      "subchapter": "chirurgie",
+      "tags": [
+        "métastases hépatiques",
+        "hépatectomie droite",
+        "hypertrophie"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Concernant le traitement d’une métastase dans le foie droit; trouvez la réponse vraie",
+      "options": [
+        {
+          "key": "A",
+          "text": "le foie droit comprend le segment 2,3 et 4"
+        },
+        {
+          "key": "B",
+          "text": "on ne peut traiter que les métastases du cancer du côlon et de tumeurs neuro-endocrines"
+        },
+        {
+          "key": "C",
+          "text": "Pour garder une fonction hépatique suffisante, on peut clamper l’artère hépaitque droite dans le but de favoriser une hypertrophie du foie gauche quelque temps avant de résequer le foie droit",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Lors de l’intervention, il ne faut pas clamper le pédicule hépatique dans le but d’éviter une hémorragie lors de l’exérèse du foie droit"
+        },
+        {
+          "key": "E",
+          "text": "on ne peut pas coupler radiofréquence et hépatectomie segmentaire."
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 78,
+          "section": "BERTRAND — chirurgie HBP",
+          "originalNumber": "16"
+        }
+      ],
+      "duplicateGroup": "foie-hepatectomie",
+      "hints": [
+        "Foie droit : segments 5 à 8.",
+        "Comment faire grossir le foie gauche avant l’hépatectomie droite ?",
+        "La manœuvre de Pringle clampe le pédicule pour limiter le saignement."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Foie droit = **segments 5–8** ; foie gauche = 2–4. Pour une grande hépatectomie droite, on fait hypertrophier le foie gauche, en pratique par **embolisation de la veine porte droite** (la formulation « clamper l’artère » de la proposition retenue est imprécise). Le **clampage pédiculaire** (Pringle) réduit le saignement ; la radiofréquence peut compléter une résection. Les métastases d’autres cancers peuvent parfois être réséquées."
+      },
+      "lessonLinks": [
+        "foie-chirurgie"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-055",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "carcinome hépatocellulaire",
+        "transplantation",
+        "alcool"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Patient connu pour sa cirrhose alcoolique arrive en consultation avec un nodule de 4,5cm présentant les caractéristiques d’un hépatocarcinome. 1 réponse fausse.",
+      "stemNote": "Même question que la n° 6 de Leclercq ; la proposition B est illisible dans cette retranscription (« in »).",
+      "options": [
+        {
+          "key": "A",
+          "text": "La transplantation du foie est une option curative possible pour le patient."
+        },
+        {
+          "key": "B",
+          "text": "?"
+        },
+        {
+          "key": "C",
+          "text": "L’arrêt de l’alcool va faire régresser le nodule",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Il faut arrêter l’alcool minimum 6 mois avant la transplantation."
+        },
+        {
+          "key": "E",
+          "text": "La transplantation via donneur vivant est possible"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "transcription-error-suspected"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 79,
+          "section": "BERTRAND — chirurgie HBP",
+          "originalNumber": "12 (bis)"
+        }
+      ],
+      "duplicateGroup": "foie-chc-alcool",
+      "hints": [
+        "Un cancer régresse-t-il à l’arrêt du facteur de risque ?",
+        "Critères de Milan.",
+        "Abstinence avant greffe."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Voir la question Leclercq identique : la greffe est curative, l’abstinence est requise, mais l’arrêt de l’alcool ne fait **pas régresser** un CHC."
+      },
+      "lessonLinks": [
+        "foie-tumeurs",
+        "foie-chirurgie"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCMM-016",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "foie",
+      "subchapter": "chirurgie",
+      "tags": [
+        "ascite",
+        "TIPS",
+        "paracentèse",
+        "transplantation"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Homme fumeur de 55 ans avec cirrhose alcoolique MELD de 17, CHILD B9, sans encéphalopathie hépatique mais avec ascite. 2 réponses attendues.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Faire une transplantation car bon taux de survie de 80% à 2 ans"
+        },
+        {
+          "key": "B",
+          "text": "Si l’ascite devient réfractaire, l’inscrire sur la liste de transplantation et faire des paracentèses chaque semaine."
+        },
+        {
+          "key": "C",
+          "text": "faire paracentèse avec ponction et envoyer au labo pour la bactériologie et cytologie +perfusion d’albumine",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "si ascite réfractaire faire une paracentèse sous anaséthésie général + perfusion ‘albumine"
+        },
+        {
+          "key": "E",
+          "text": "si ascite devient réfractaire:Faire un TIPSS dans l’attente d’une transplantation",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 79,
+          "section": "BERTRAND — chirurgie HBP",
+          "originalNumber": "22"
+        }
+      ],
+      "duplicateGroup": "foie-ascite-refractaire",
+      "hints": [
+        "Toute ascite fait l’objet d’une ponction exploratrice.",
+        "Albumine si grand volume ponctionné.",
+        "Ascite réfractaire chez un patient sans encéphalopathie."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Ascite : **ponction exploratrice** (protides, PNN, culture, cytologie) ; paracentèse évacuatrice > 5 L → **albumine** (8 g/L retiré). Ascite **réfractaire** : paracentèses itératives, **TIPS** (si pas d’encéphalopathie ni de défaillance cardiaque) et bilan de **transplantation**. La paracentèse se fait sous anesthésie locale."
+      },
+      "lessonLinks": [
+        "foie-cirrhose",
+        "foie-chirurgie"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-056",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "carcinome hépatocellulaire",
+        "critères de Milan",
+        "transplantation"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Patient de 67 ans, cirrhotique (sur hépatite B ou C?) présentent 2 nodules suspects de carcinome hépatocellulaire de 2,5 et 2,9 cm de diamètre chacun. Quelle stratégie thérapeutique à adopter ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "débuter rapidement chimio, il s’agit d’une contre-indication à la transplantation."
+        },
+        {
+          "key": "B",
+          "text": "faire bilan pré-transplantation et inscrire sur liste d’attente de greffe",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "proposer prise en charge en soins palliatifs, les tumeurs sont trop grandes."
+        },
+        {
+          "key": "D",
+          "text": "faire une transplantation hépatique, la guérison est de 100%, le cancer hépatique ne métastase jamais."
+        },
+        {
+          "key": "E",
+          "text": "Inscrire en urgence sur liste de transplantation, il sera traité endéans 2 semaines"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 80,
+          "section": "BERTRAND — chirurgie HBP",
+          "originalNumber": "23"
+        }
+      ],
+      "duplicateGroup": "foie-chc-traitement",
+      "hints": [
+        "Rappelez les critères de Milan.",
+        "Deux nodules de moins de 3 cm.",
+        "L’attente sur liste peut être longue (traitement d’attente)."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Critères de Milan** : 1 nodule ≤ 5 cm ou **2–3 nodules ≤ 3 cm**, sans invasion vasculaire ni métastase → **bilan pré-greffe et inscription** ; un traitement d’attente (radiofréquence, chimio-embolisation) limite la progression. Survie à 5 ans ≈ 70 %, récidive possible."
+      },
+      "lessonLinks": [
+        "foie-tumeurs",
+        "foie-chirurgie"
       ]
     }
   ]

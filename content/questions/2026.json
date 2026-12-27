@@ -1,5 +1,5 @@
 {
-  "source": "Examens de janvier 2026 et d’août 2026 (retranscriptions séparées) — questions du chapitre Œsophage, Estomac et duodénum, Intestin grêle",
+  "source": "Examens de janvier 2026 et d’août 2026 (retranscriptions séparées) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie",
   "questions": [
     {
       "id": "DIGEST-2026-01-GASTRO-COMB-001",
@@ -2172,6 +2172,815 @@
       "lessonLinks": [
         "procto-fissure",
         "procto-hemorroides"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-HEPATO-QROC-001",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Homme connu pour une cirrhose décompensée, qui vient aux urgences pour hématémèse ++, rupture des varices œsophagiennes (c’était 20 lignes je suis désolée je me souviens plus..)",
+      "stemNote": "C’était un QCM ; ni les propositions ni la question exacte n’ont été retenues.",
+      "answerStatus": "unavailable",
+      "quality": [
+        "stem-only"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 3,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "12"
+        }
+      ],
+      "duplicateGroup": "foie-rupture-vo",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Réanimation : remplissage prudent, transfusion pour Hb cible 7–8 g/dL",
+          "Vasoconstricteur (terlipressine, somatostatine/octréotide) dès la suspicion",
+          "Antibioprophylaxie (ceftriaxone)",
+          "Endoscopie dans les 12 h avec ligature élastique",
+          "TIPS précoce si Child C (10–13) ou Child B avec saignement actif ; prévention du lactulose"
+        ],
+        "keywords": [
+          "terlipressine",
+          "antibioprophylaxie",
+          "ligature",
+          "TIPS précoce"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Rupture de varices : réanimation avec transfusion restrictive (Hb 7–8 g/dL), vasoconstricteur et antibioprophylaxie immédiats, endoscopie avec ligature dans les 12 h, TIPS précoce chez les patients à haut risque."
+      },
+      "hints": [
+        "Trois médicaments dès l’arrivée.",
+        "Délai de l’endoscopie.",
+        "Quand poser un TIPS précoce ?"
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-HEPATO-QCM-001",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [
+        "MASLD",
+        "stéatose",
+        "FIB-4",
+        "diabète"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Homme de 55 ans +-, on lui a diagnostiqué une stéatose hépatique, DT2 et surpoids, choisir la vraie",
+      "options": [
+        {
+          "key": "A",
+          "text": "On remet en cause le diagnostic de stéatose car il ne boit pas d’alcool."
+        },
+        {
+          "key": "B",
+          "text": "On lui propose une prise de sang pour calculer son FIB4 et on l’oriente en service d’hepato en fonction des résultats.",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "On lui dit que sa stéatose est malheureusement irréversible."
+        },
+        {
+          "key": "D",
+          "text": "Sa stéatose n’a pas de lien avec son DT2."
+        },
+        {
+          "key": "E",
+          "text": "Si les examens ultérieurs détectent une fibrose, on n’est pas inquiet car cela ne modifie pas le pronostic."
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 3,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "13"
+        }
+      ],
+      "duplicateGroup": "foie-masld",
+      "hints": [
+        "La stéatose métabolique existe sans alcool.",
+        "Quel est le facteur pronostique principal ?",
+        "Comment trier les patients en première ligne ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**MASLD** (stéatose associée à une dysfonction métabolique) : diabète de type 2, obésité, dyslipidémie. Pronostic lié à la **fibrose** : dépistage par **FIB-4**, puis élastométrie si ≥ 1,3, et avis hépatologique. La stéatose est **réversible** avec la perte de poids (7–10 %)."
+      },
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-HEPATO-QCM-002",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [
+        "hépatite B",
+        "dépistage",
+        "sérologie"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Vous êtes médecin généraliste et vous voulez dépister vos patients pour l’hépatite B. Vous cochez quoi dans la prise de sang ?",
+      "stemNote": "« Il y avait des combinaisons avec Ag et Ac HBs, HBc, HBe et aussi ADN HB. » Seules deux propositions ont été retranscrites.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ag HBs, Ac Anti Hbs, Ac anti-Hbc",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Ag HBs, Ac HBs, charge virale"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 3,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "15"
+        }
+      ],
+      "hints": [
+        "Trois marqueurs.",
+        "Un marqueur d’infection, un d’immunité, un de contact.",
+        "La charge virale n’est pas un test de dépistage."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Dépistage du VHB : **AgHBs** (infection), **anti-HBs** (immunité : vaccin ou guérison), **anti-HBc** (contact antérieur). Profil vacciné : anti-HBs seul. Guéri : anti-HBc + anti-HBs. Infecté : AgHBs + (puis bilan avec ADN, AgHBe, anti-VHD)."
+      },
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-CLIN-QCMM-001",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "CLIN",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [
+        "chirurgie bariatrique",
+        "dénutrition",
+        "alcool",
+        "stéatose"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Patiente 38 ans, par son généraliste pour anomalies des enzymes hépatiques. Chirurgie bariatrique dans le passé. Elle semble dénutrie et présente de l’ascite (2 réponses)",
+      "options": [
+        {
+          "key": "A",
+          "text": "dans ce contexte, la consommation d’alcool peut favoriser la dénutrition, responsable d’une élévation des transaminases et de la cholestase",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "le bypass prévient toute forme de stéatose hépatique, à exclure"
+        },
+        {
+          "key": "C",
+          "text": "la présence d’une ascite témoigne d’une maladie hépatique au stade de cirrhose avec certitude"
+        },
+        {
+          "key": "D",
+          "text": "en cas de cholestase, suspecter une stéatose hépatite massive et une lithiase obstructive",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 6,
+          "section": "Janvier 2026 — Cliniques",
+          "originalNumber": "28"
+        }
+      ],
+      "hints": [
+        "Après un bypass, l’alcool est absorbé plus vite.",
+        "Une dénutrition sévère donne-t-elle une stéatose ?",
+        "Une ascite a-t-elle une seule cause ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Après **bypass gastrique** : absorption de l’alcool plus rapide et plus forte (risque de mésusage), **dénutrition** protéique pouvant donner une **stéatohépatite sévère**, **lithiase biliaire** favorisée par la perte de poids rapide. L’ascite peut aussi venir de l’hypoalbuminémie, d’une carcinose, d’une cause cardiaque : elle ne prouve pas une cirrhose."
+      },
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-CLIN-QCMM-002",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "CLIN",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "rupture de varices",
+        "TIPS",
+        "hémorragie digestive",
+        "réanimation"
+      ],
+      "clinical": true,
+      "difficulty": 3,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Un homme de 55 ans avec hépatite C chronique arrive aux urgences pour méléna depuis 3 jours et depuis ajd hématémèse. C’est la deuxième fois qu’il a un épisode de rupture de varices oesophagiennes. Hypotension, FC à 100, hypoplaquettose, albumine basse, (bcp de paramètres qui n’allait pas). 2 propositions correctes :",
+      "options": [
+        {
+          "key": "A",
+          "text": "L’envoyer aux soins intensifs pour qu’ils le stabilisent."
+        },
+        {
+          "key": "B",
+          "text": "Le volémiser (stabiliser ?), lui transfuser des plaquettes, une fois que tout va bien il remonte au service de gastro et on lui book un spot pour une endoscopie.",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Presque idem B) mais en + le préparer à un TIPPS puisque c’est une récidive",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Le remettre bien (hémoglobine à 8, TA ok...) puis le renvoyer à la maison avec des beta bloquants."
+        },
+        {
+          "key": "E",
+          "text": "Il y avait une proposition qui mentionnait la pose d’élastiques sur les varices mais qui était fausse il me semble."
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Les propositions B et C sont en rouge. Mais selon les recommandations (Baveno), un patient instable avec rupture de varices est stabilisé (soins intensifs ou unité de soins aigus) et l’endoscopie doit être faite dans les 12 h, pas « une fois remonté en gastro ». La transfusion de plaquettes n’est pas systématique. La A pourrait donc être juste.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 6,
+          "section": "Janvier 2026 — Cliniques",
+          "originalNumber": "29"
+        }
+      ],
+      "duplicateGroup": "foie-rupture-vo",
+      "hints": [
+        "Patient instable : où le prendre en charge ?",
+        "Délai recommandé pour l’endoscopie.",
+        "Récidive hémorragique malgré la prophylaxie : quelle option ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Rupture de varices : réanimation (transfusion **restrictive**, Hb cible 7–8 g/dL), **vasoconstricteur** (terlipressine ou somatostatine), **antibioprophylaxie**, **endoscopie dans les 12 h** avec **ligature élastique**. **TIPS** précoce si haut risque (Child C ou B avec saignement actif) ou en cas d’échec ou de **récidive** malgré ligatures et bêtabloquants."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-CLIN-QCMM-003",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "CLIN",
+      "chapter": "foie",
+      "subchapter": "chirurgie",
+      "tags": [
+        "Child-Pugh",
+        "transplantation",
+        "ascite réfractaire",
+        "TIPS"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Un homme de 61 ans se présente à la consultation avec une cirrhose sur hemochromatose déjà connue. Il a une ascite réfractaire et il a déjà eu une encéphalopathie hépatique. Il a une bilirubine 5mg/dL, INR 1,2. Choisir 2 propositions correctes :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Il a un Child C10",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "On va lui proposer un bilan de transplantation, vu que c’est la seule manière qu’il peut guérir de sa maladie.",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "On va lui proposer un TIPSS qui va aider à soulager son ascite réfractaire"
+        },
+        {
+          "key": "D",
+          "text": "Il y a une contre indication à la greffe à cause de son épisode de encéphalopathie."
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 7,
+          "section": "Janvier 2026 — Cliniques",
+          "originalNumber": "30"
+        }
+      ],
+      "duplicateGroup": "foie-ascite-refractaire",
+      "hints": [
+        "Calculez le Child-Pugh (albumine non donnée).",
+        "Le TIPS est-il possible après une encéphalopathie ?",
+        "Une encéphalopathie contre-indique-t-elle la greffe ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Bilirubine 5 mg/dL (3 points), INR 1,2 (1), ascite réfractaire (3), antécédent d’encéphalopathie (2), plus l’albumine : **C10** plausible. Ascite réfractaire + encéphalopathie : le **TIPS** est déconseillé (il aggrave l’encéphalopathie) ; **transplantation** à discuter. L’encéphalopathie est une **indication**, pas une contre-indication."
+      },
+      "lessonLinks": [
+        "foie-chirurgie",
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-HEPATO-QROC-002",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "aigues",
+      "tags": [
+        "paracétamol",
+        "N-acétylcystéine",
+        "insuffisance hépatique aiguë"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "caseId": "foie-paracetamol-2026",
+      "caseStep": 1,
+      "type": "qroc",
+      "stem": "Femme 32ans, vient aux urgences car nausées et AEG depuis 48h. Pour des douleurs dentaires, elle avait consommé bcp de paracétamol. (Biologie donnée)Quel traitement proposez-vous en urgence?",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [
+        "Rappel en fin de retranscription : « Intoxication au paracétamol. Traitement, complication, et que faire en cas de complication »."
+      ],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 9,
+          "section": "Janvier 2026 — QROC hépatologie",
+          "originalNumber": "7"
+        }
+      ],
+      "duplicateGroup": "foie-paracetamol",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "N-acétylcystéine IV en urgence, sans attendre la paracétamolémie si l’ingestion est importante ou la cytolyse déjà présente"
+        ],
+        "keywords": [
+          "N-acétylcystéine",
+          "paracétamolémie",
+          "nomogramme"
+        ],
+        "optional": [
+          "Charbon activé seulement si ingestion < 1–2 h"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "De la N-acétylcystéine IV immédiatement (elle reste utile même tardivement), avec paracétamolémie, bilan hépatique, INR, fonction rénale, lactates et glycémie."
+      },
+      "hints": [
+        "Un antidote.",
+        "Il restaure le glutathion.",
+        "Faut-il attendre le dosage ?"
+      ],
+      "lessonLinks": [
+        "foie-aigues"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-HEPATO-QROC-003",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "aigues",
+      "tags": [
+        "paracétamol",
+        "N-acétylcystéine",
+        "insuffisance hépatique aiguë"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "caseId": "foie-paracetamol-2026",
+      "caseStep": 2,
+      "type": "qroc",
+      "stem": "Que fautes vous en première intention ?\nQuelle complication redoutez-vous le plus?",
+      "answerStatus": "unavailable",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 9,
+          "section": "Janvier 2026 — QROC hépatologie",
+          "originalNumber": "8"
+        }
+      ],
+      "duplicateGroup": "foie-paracetamol",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Bilan : paracétamolémie, transaminases, INR/facteur V, créatinine, lactates, glycémie, pH",
+          "Complication redoutée : insuffisance hépatique aiguë grave (hépatite fulminante, encéphalopathie)"
+        ],
+        "keywords": [
+          "facteur V",
+          "insuffisance hépatique aiguë",
+          "encéphalopathie"
+        ],
+        "optional": [
+          "Insuffisance rénale aiguë, acidose lactique, hypoglycémie"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Un bilan avec paracétamolémie, transaminases, INR et facteur V, fonction rénale, lactates et glycémie ; la complication redoutée est l’insuffisance hépatique aiguë grave avec encéphalopathie (hépatite fulminante)."
+      },
+      "hints": [
+        "Quel bilan évalue la gravité ?",
+        "Nécrose hépatocytaire massive.",
+        "Signe neurologique de gravité."
+      ],
+      "lessonLinks": [
+        "foie-aigues"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-HEPATO-QROC-004",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "aigues",
+      "tags": [
+        "paracétamol",
+        "N-acétylcystéine",
+        "insuffisance hépatique aiguë"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "caseId": "foie-paracetamol-2026",
+      "caseStep": 3,
+      "type": "qroc",
+      "stem": "Si l’évolution n’est pas favorable qu’est ce qu’on fait ?",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 9,
+          "section": "Janvier 2026 — QROC hépatologie",
+          "originalNumber": "9"
+        }
+      ],
+      "duplicateGroup": "foie-paracetamol",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Transfert en centre de transplantation hépatique",
+          "Transplantation hépatique en super-urgence si critères de gravité (King’s College : pH < 7,30, ou INR > 6,5 + créatinine > 3,4 mg/dL + encéphalopathie grade III–IV)"
+        ],
+        "keywords": [
+          "transplantation en super-urgence",
+          "critères du King’s College",
+          "centre spécialisé"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Transférer en unité de soins intensifs d’un centre de transplantation et inscrire en super-urgence pour greffe si les critères du King’s College sont remplis."
+      },
+      "hints": [
+        "Où transférer la patiente ?",
+        "Quel traitement de dernier recours ?",
+        "Des critères pronostiques portent le nom d’un hôpital londonien."
+      ],
+      "lessonLinks": [
+        "foie-aigues"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-CHIR-QROC-003",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "CHIR",
+      "teacher": "Hubert",
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Une patiente avec adénome hépatique >4 cm et beta caténine muté que faire ?",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [
+        "Rappel en fin de retranscription : « Chir : Traitement adénome chez femme, beta caténine muté. »"
+      ],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 10,
+          "section": "Janvier 2026 — QROC Hubert",
+          "originalNumber": "11"
+        }
+      ],
+      "duplicateGroup": "foie-adenome",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Résection chirurgicale (hépatectomie) quelle que soit la taille, en raison du risque de transformation en CHC",
+          "Arrêt de la contraception œstroprogestative"
+        ],
+        "keywords": [
+          "résection",
+          "β-caténine",
+          "transformation maligne"
+        ],
+        "optional": [
+          "Embolisation en cas d’hémorragie"
+        ],
+        "majorErrors": [
+          "Simple surveillance"
+        ],
+        "exampleAnswer": "Une résection chirurgicale de l’adénome, car le sous-type β-caténine muté a un risque élevé de transformation en carcinome hépatocellulaire ; arrêter la contraception œstroprogestative."
+      },
+      "hints": [
+        "Quel sous-type d’adénome dégénère le plus ?",
+        "Taille > 4 cm.",
+        "Traitement curatif."
+      ],
+      "lessonLinks": [
+        "foie-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-08-HEPATO-QROC-001",
+      "revision": 1,
+      "session": "2026-08",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "caseId": "foie-ascite-2026-08",
+      "caseStep": 1,
+      "type": "qroc",
+      "stem": "un patient à qui on devait faire des ponctions d’ascite tout le temps malgré un traitement et la première question c’était donc comment décrivez-vous cette ascite ?",
+      "answerStatus": "unavailable",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "aug2026",
+          "page": 2,
+          "section": "Août 2026 — Hépatologie",
+          "originalNumber": "1"
+        }
+      ],
+      "duplicateGroup": "foie-ascite-refractaire",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Ascite réfractaire (récidive rapide malgré régime sans sel et diurétiques à dose maximale, ou diurétiques mal tolérés)"
+        ],
+        "keywords": [
+          "ascite réfractaire",
+          "diurétiques",
+          "paracentèses"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Une ascite réfractaire : elle récidive rapidement malgré le régime hyposodé et les diurétiques à dose maximale (spironolactone 400 mg + furosémide 160 mg), ou ceux-ci sont mal tolérés."
+      },
+      "hints": [
+        "Le traitement médical ne suffit plus.",
+        "Un adjectif.",
+        "Deux formes : résistante ou intolérante aux diurétiques."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-08-HEPATO-QROC-002",
+      "revision": 1,
+      "session": "2026-08",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "caseId": "foie-ascite-2026-08",
+      "caseStep": 2,
+      "type": "qroc",
+      "stem": "Et puis après, elle disait que cette patiente était traitée Avec des ponctions et des diurétiques mais quel traitement faudrait-il faire d’autre ?",
+      "answerStatus": "unavailable",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "aug2026",
+          "page": 2,
+          "section": "Août 2026 — Hépatologie",
+          "originalNumber": "2"
+        }
+      ],
+      "duplicateGroup": "foie-ascite-refractaire",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "TIPS (en l’absence d’encéphalopathie, de défaillance cardiaque, de bilirubine très élevée)",
+          "Bilan de transplantation hépatique"
+        ],
+        "keywords": [
+          "TIPS",
+          "transplantation",
+          "albumine"
+        ],
+        "optional": [
+          "Albumine IV lors des paracentèses > 5 L"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Un TIPS si pas de contre-indication (encéphalopathie, insuffisance cardiaque) et un bilan de transplantation ; albumine lors des grandes paracentèses."
+      },
+      "hints": [
+        "Une dérivation porto-systémique intra-hépatique.",
+        "Le seul traitement curatif.",
+        "Contre-indications du TIPS."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose",
+        "foie-chirurgie"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-08-HEPATO-QROC-003",
+      "revision": 1,
+      "session": "2026-08",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Une dame qui avait une stéatose et on lui avait fait un FIB4 qui était à 1, 83 et elle demandait quel était le deuxième examen à faire après ça.",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "aug2026",
+          "page": 2,
+          "section": "Août 2026 — Hépatologie",
+          "originalNumber": "3"
+        }
+      ],
+      "duplicateGroup": "foie-fib4",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Élastométrie impulsionnelle (Fibroscan) : FIB-4 entre 1,3 et 2,67 = zone intermédiaire"
+        ],
+        "keywords": [
+          "élastométrie",
+          "Fibroscan",
+          "zone grise"
+        ],
+        "optional": [
+          "Alternative : test sanguin spécialisé (ELF)"
+        ],
+        "majorErrors": [
+          "Biopsie d’emblée"
+        ],
+        "exampleAnswer": "Une élastométrie (Fibroscan), car un FIB-4 de 1,83 est dans la zone intermédiaire (1,3–2,67) : on ne peut ni exclure ni affirmer une fibrose avancée."
+      },
+      "hints": [
+        "Le FIB-4 a deux seuils.",
+        "Zone grise.",
+        "Un examen qui mesure la dureté du foie."
+      ],
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-08-HEPATO-QROC-004",
+      "revision": 1,
+      "session": "2026-08",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "autoimmunes",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Je me rappelle plus à part la dernière question, on disait à la fin que les IgG étaient augmentés et il fallait du coup donner le diagnostic",
+      "answerStatus": "unavailable",
+      "quality": [
+        "stem-only"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "aug2026",
+          "page": 2,
+          "section": "Août 2026 — Hépatologie",
+          "originalNumber": "4"
+        }
+      ],
+      "duplicateGroup": "foie-hai",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Hépatite auto-immune"
+        ],
+        "keywords": [
+          "hépatite auto-immune",
+          "IgG",
+          "auto-anticorps"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Une hépatite auto-immune (IgG élevées, auto-anticorps, hépatite d’interface à plasmocytes)."
+      },
+      "hints": [
+        "Hypergammaglobulinémie IgG.",
+        "Une maladie auto-immune du foie.",
+        "Traitement par corticoïdes."
+      ],
+      "lessonLinks": [
+        "foie-autoimmunes"
       ]
     }
   ]

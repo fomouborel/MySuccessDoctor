@@ -1,5 +1,5 @@
 {
-  "source": "Compilation DIGEST — sections DANSE/ANNET (radiologie, non datée) et ANAPATH (2015–2020) — questions du chapitre Œsophage",
+  "source": "Compilation DIGEST — sections DANSE/ANNET (radiologie, non datée) et ANAPATH (2015–2020) — questions des chapitres : Œsophage, Intestin grêle, MICI, Côlon et rectum, Voies biliaires, Pancréas, Foie, Pédiatrie digestive",
   "questions": [
     {
       "id": "DIGEST-ND-RADIO-QCM-001",
@@ -1737,6 +1737,718 @@
       },
       "lessonLinks": [
         "panc-chronique"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-013",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [
+        "stéatose",
+        "IRM",
+        "quantification"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Laquelle des techniques d’imagerie est la plus précise pour quantifier une stéatose hépatique?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Echo-Doppler"
+        },
+        {
+          "key": "B",
+          "text": "Fibroscanner"
+        },
+        {
+          "key": "C",
+          "text": "Scanner avec injection de produit de contraste"
+        },
+        {
+          "key": "D",
+          "text": "IRM avec fenêtre dédiée",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Scanner sans injection de produit de contraste"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 97,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "3"
+        }
+      ],
+      "hints": [
+        "Quantifier, pas seulement détecter.",
+        "Une séquence qui sépare l’eau et la graisse.",
+        "Le Fibroscan mesure surtout la dureté."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Quantification de la stéatose : **IRM** (fraction de graisse en densité de protons, **PDFF**), examen de référence non invasif. L’échographie détecte une stéatose > 20–30 % sans la quantifier ; le Fibroscan (CAP) l’estime grossièrement ; le scanner sans injection la montre (foie hypodense par rapport à la rate)."
+      },
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-014",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "complexes de von Meyenburg",
+        "hamartomes biliaires",
+        "IRM"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Images des complexes de von Meyenburg. C’est quoi et quelle attitude faut-il avoir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A suivre par IRM car peut dégénérer (qqch comme ca)"
+        },
+        {
+          "key": "B",
+          "text": "Ce sont des adénomes biliaires. Leur présence est fréquente, il n’y a pas besoin de faire un suivi",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "A suivre parce que ce sont des métastases d'un cancer"
+        },
+        {
+          "key": "D",
+          "text": "Ce sont des hémangiomes et.."
+        },
+        {
+          "key": "E",
+          "text": "Une CT permettrait de mieux caractériser les lésions"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "image-missing"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 98,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "6"
+        }
+      ],
+      "hints": [
+        "Lésions multiples, millimétriques, en « ciel étoilé » en IRM T2.",
+        "Bénignes ou malignes ?",
+        "Faut-il les surveiller ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Les **complexes de von Meyenburg** sont des **hamartomes biliaires** (malformations bénignes de la plaque ductale) : multiples petites lésions kystiques < 1,5 cm, très hyperintenses en T2. Découverte fortuite **sans suivi**. La retranscription les appelle « adénomes biliaires »."
+      },
+      "lessonLinks": [
+        "foie-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-015",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "hyperplasie nodulaire focale",
+        "IRM",
+        "cicatrice centrale"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Une proposition est vraie à propos de l’HNF:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Il est caractérisé par une cicatrice centrale, bien vue en IRM",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "On le retrouve le plus souvent chez les femmes en âge de procréer"
+        },
+        {
+          "key": "C",
+          "text": "Il donne des hémorragies"
+        },
+        {
+          "key": "D",
+          "text": "Il peut dégénérer en adénocarcinome"
+        },
+        {
+          "key": "E",
+          "text": "Il s’agit d’une tumeur maligne"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "A est en rouge, mais B est aussi exacte : l’HNF touche surtout la femme entre 20 et 50 ans. La question n’admettant qu’une réponse, la A (signe le plus caractéristique) est probablement celle attendue.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 100,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "18"
+        }
+      ],
+      "duplicateGroup": "foie-hnf-adenome",
+      "hints": [
+        "Quel signe d’imagerie est typique ?",
+        "L’HNF se complique-t-elle ?",
+        "Comparez avec l’adénome."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**HNF** : lésion bénigne, pseudo-tumorale (réaction hyperplasique à une anomalie artérielle), surtout **femme jeune**, sans complication ni dégénérescence ; **cicatrice centrale** étoilée, rehaussement artériel intense et homogène ; pas de traitement. L’**adénome**, lui, saigne et peut dégénérer."
+      },
+      "lessonLinks": [
+        "foie-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-016",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "adénome hépatocellulaire",
+        "IRM"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "A propos de l’adénome hépatique, laquelle est fausse?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Il est caractérisé à l’IRM par une cicatrice centrale",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Il se complique d’hémorragie"
+        },
+        {
+          "key": "C",
+          "text": "On le retrouve le plus souvent chez les femmes en âge de procréer"
+        },
+        {
+          "key": "D",
+          "text": "Il peut dégénérer en adénocarcinome",
+          "note": "terme inexact : il dégénère en carcinome hépatocellulaire",
+          "noteOrigin": "complement"
+        },
+        {
+          "key": "E",
+          "text": "Il s’agit d’une tumeur bénigne"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 100,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "19"
+        }
+      ],
+      "duplicateGroup": "foie-hnf-adenome",
+      "hints": [
+        "La cicatrice centrale appartient à une autre lésion.",
+        "Deux complications de l’adénome.",
+        "Terrain hormonal."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La **cicatrice centrale** est le signe de l’**HNF**. L’adénome : femme sous contraception orale, **hémorragie**, transformation en **carcinome hépatocellulaire** ; en IRM, contenu graisseux (sous-type HNF1α) ou aspect télangiectasique (inflammatoire)."
+      },
+      "lessonLinks": [
+        "foie-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-AP2015-ANAPATH-QCM-003",
+      "revision": 1,
+      "session": "AP2015",
+      "discipline": "ANAPATH",
+      "chapter": "foie",
+      "subchapter": "aigues",
+      "tags": [
+        "insuffisance hépatique aiguë",
+        "histologie",
+        "hépatite médicamenteuse"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Tableau clinique d'insuffisance hépatique subite. La pièce anatomopathologique de la biopsie hépatique nous montre:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cholangite sclérosante primitive"
+        },
+        {
+          "key": "B",
+          "text": "Hémochromatose",
+          "note": "« moi j’ai mis ça, on voyait tout du pigment brun un peu partout… mais on voyait que dalle sur l’écran ! »",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Hépatite toxique ou médicamenteuse",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Hépatite C"
+        },
+        {
+          "key": "E",
+          "text": "Stéatohépatite ethanolique"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "image-missing"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 104,
+          "section": "ANAPATH — 2015",
+          "originalNumber": "4"
+        }
+      ],
+      "hints": [
+        "« Subite » : aigu ou chronique ?",
+        "Quelles maladies de la liste sont chroniques ?",
+        "Nécrose hépatocytaire massive."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Une **insuffisance hépatique subite** évoque une **nécrose hépatocytaire aiguë**, le plus souvent **toxique ou médicamenteuse** (paracétamol en tête) ou virale. L’hémochromatose, la CSP, le VHC et la stéatohépatite donnent des atteintes chroniques. Le pigment brun peut correspondre à de la cholestase ou à des macrophages chargés de débris (céroïdes)."
+      },
+      "lessonLinks": [
+        "foie-aigues"
+      ]
+    },
+    {
+      "id": "DIGEST-AP2016-ANAPATH-QCM-003",
+      "revision": 1,
+      "session": "AP2016",
+      "discipline": "ANAPATH",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [
+        "histologie",
+        "diagnostic différentiel"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quel DD pour cette image. Femme avec TA et GGT élevées",
+      "options": [
+        {
+          "key": "A",
+          "text": "Déficit en alpha antitrypsine et hémochromatose héréditaire"
+        },
+        {
+          "key": "B",
+          "text": "Fibrose"
+        },
+        {
+          "key": "C",
+          "text": "Hépatite auto-immune vs hépatite médicamenteuse"
+        },
+        {
+          "key": "D",
+          "text": "Stéatose alcoolique vs stéatose non alcoolique"
+        },
+        {
+          "key": "E",
+          "text": "Hépatite C vs Hépatite B"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "image-missing"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 106,
+          "section": "ANAPATH — 2016",
+          "originalNumber": "5"
+        }
+      ],
+      "duplicateGroup": "foie-anapath-dd",
+      "hints": [
+        "Sans l’image, raisonnez sur les paires.",
+        "Quelles paires sont indistinguables à l’histologie seule ?",
+        "Voir la même question en 2017."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Plusieurs paires sont **histologiquement indiscernables** : stéatose(hépatite) alcoolique et métabolique (l’anamnèse tranche), hépatite auto-immune et médicamenteuse (plasmocytes dans les deux). En 2017, la même question a la réponse « stéatose alcoolique vs non alcoolique »."
+      },
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-AP2016-ANAPATH-QROC-001",
+      "revision": 1,
+      "session": "AP2016",
+      "discipline": "ANAPATH",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Mini QROC : l’HTP sévère donne lieu à des collatérales. Décrivez-les.",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 106,
+          "section": "ANAPATH — 2016",
+          "originalNumber": "6"
+        }
+      ],
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Varices œsophagiennes et gastriques (veines coronaire stomachique et gastriques courtes)",
+          "Veines péri-ombilicales reperméabilisées (tête de méduse)",
+          "Anastomoses hémorroïdales (veines rectales)",
+          "Anastomoses spléno-rénales et rétro-péritonéales"
+        ],
+        "keywords": [
+          "varices œsophagiennes",
+          "tête de méduse",
+          "spléno-rénale",
+          "hémorroïdales",
+          "rétro-péritonéales"
+        ],
+        "optional": [
+          "Canal d’Arantius, péri- et intra-hépatiques"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Varices œsophagiennes et gastriques, veine ombilicale reperméabilisée (tête de méduse), anastomoses rectales, spléno-rénales et rétro-péritonéales (veines de Retzius)."
+      },
+      "hints": [
+        "Œsophage et estomac.",
+        "Ombilic.",
+        "Rectum, rein, rétro-péritoine."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-AP2017-ANAPATH-QCM-004",
+      "revision": 1,
+      "session": "AP2017",
+      "discipline": "ANAPATH",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [
+        "stéatohépatite",
+        "histologie",
+        "diagnostic différentiel"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "DD de cette image",
+      "stemNote": "Les lettres sont mal retranscrites (« a, a, b, c, d ») : elles ont été remises dans l’ordre A à E.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Déficit en alpha antitrypsine et hémochromatose héréditaire"
+        },
+        {
+          "key": "B",
+          "text": "Fibrose"
+        },
+        {
+          "key": "C",
+          "text": "Hépatite auto-immune vs hépatite médicamenteuse"
+        },
+        {
+          "key": "D",
+          "text": "Vu alcoolique vs stéatose non alcoolique",
+          "expected": true,
+          "note": "à lire probablement « stéatose alcoolique vs stéatose non alcoolique »",
+          "noteOrigin": "complement"
+        },
+        {
+          "key": "E",
+          "text": "Hépatite C vs Hépatite B"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "image-missing"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 107,
+          "section": "ANAPATH — 2017",
+          "originalNumber": "4"
+        }
+      ],
+      "duplicateGroup": "foie-anapath-dd",
+      "hints": [
+        "Ballonisation, stéatose, Mallory-Denk…",
+        "L’histologie distingue-t-elle l’alcool du syndrome métabolique ?",
+        "L’anamnèse tranche."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La stéatohépatite **alcoolique** et la stéatohépatite **métabolique** (MASH) ont la même histologie : stéatose, ballonisation, corps de Mallory-Denk, inflammation lobulaire. Seule l’**anamnèse** (consommation d’alcool) les distingue."
+      },
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-AP2017-ANAPATH-QCM-005",
+      "revision": 1,
+      "session": "AP2017",
+      "discipline": "ANAPATH",
+      "chapter": "foie",
+      "subchapter": "autoimmunes",
+      "tags": [
+        "cholangite biliaire primitive",
+        "anticorps anti-mitochondries"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "AC anti Mitochondrie ( M2 ) avec l’image histologique montrée",
+      "options": [
+        {
+          "key": "A",
+          "text": "cirrhose biliaire primitive",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "cholangite sclérosnte primitive"
+        },
+        {
+          "key": "C",
+          "text": "Hépatite B"
+        },
+        {
+          "key": "D",
+          "text": "Hémochromatose"
+        },
+        {
+          "key": "E",
+          "text": "Stéatohépatite"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Deux propositions sont en rouge (A et B). Les anticorps anti-mitochondries M2 sont spécifiques de la cholangite biliaire primitive (ancien nom : cirrhose biliaire primitive), pas de la CSP.",
+      "quality": [
+        "image-missing"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 108,
+          "section": "ANAPATH — 2017",
+          "originalNumber": "5"
+        }
+      ],
+      "duplicateGroup": "foie-anapath-cbp",
+      "hints": [
+        "Quel auto-anticorps est spécifique de quelle maladie ?",
+        "CBP et CSP : lequel des deux a des anticorps spécifiques ?",
+        "Femme d’âge moyen, prurit."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Anticorps **anti-mitochondries M2** (> 95 % des cas) : **cholangite biliaire primitive** (ancienne « cirrhose biliaire primitive »). Histologie : cholangite **destructrice non suppurée** des petits canaux biliaires, granulomes. La CSP n’a pas d’anticorps spécifique (p-ANCA parfois) ; elle se diagnostique en cholangio-IRM."
+      },
+      "lessonLinks": [
+        "foie-autoimmunes"
+      ]
+    },
+    {
+      "id": "DIGEST-AP2018-ANAPATH-QCM-001",
+      "revision": 1,
+      "session": "AP2018",
+      "discipline": "ANAPATH",
+      "chapter": "foie",
+      "subchapter": "autoimmunes",
+      "tags": [
+        "cholangite biliaire primitive",
+        "anticorps anti-mitochondries"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Anticorps anti M2 à la bio",
+      "options": [
+        {
+          "key": "A",
+          "text": "CBP-CSP",
+          "expected": true,
+          "note": "la réponse exacte est la CBP ; la CSP n’a pas d’anti-M2",
+          "noteOrigin": "complement"
+        },
+        {
+          "key": "B",
+          "text": "Hépatite auto-immune"
+        },
+        {
+          "key": "C",
+          "text": "Hépatite C"
+        },
+        {
+          "key": "D",
+          "text": "Stéatose/stéatohépatite"
+        },
+        {
+          "key": "E",
+          "text": "… ?"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 109,
+          "section": "ANAPATH — 2018",
+          "originalNumber": "3"
+        }
+      ],
+      "duplicateGroup": "foie-anapath-cbp",
+      "hints": [
+        "Un anticorps très spécifique.",
+        "Maladie cholestatique de la femme.",
+        "Petits canaux biliaires."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Anti-M2 = **CBP**. La proposition retranscrite regroupe « CBP-CSP » : la seule autre réponse cholestatique de la liste."
+      },
+      "lessonLinks": [
+        "foie-autoimmunes"
+      ]
+    },
+    {
+      "id": "DIGEST-AP2018-ANAPATH-QCMM-002",
+      "revision": 1,
+      "session": "AP2018",
+      "discipline": "ANAPATH",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [
+        "stéatohépatite",
+        "histologie"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "2 réponses possibles :",
+      "stemNote": "Question sur une image histologique hépatique (non disponible).",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hépatite E"
+        },
+        {
+          "key": "B",
+          "text": "Cirrhose biliaire primitive/cholangite biliaire primitive"
+        },
+        {
+          "key": "C",
+          "text": "Stéatohépatite alcoolique",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Hémochromatose"
+        },
+        {
+          "key": "E",
+          "text": "Stéatohépatite non alcoolique",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "image-missing"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 109,
+          "section": "ANAPATH — 2018",
+          "originalNumber": "4"
+        }
+      ],
+      "duplicateGroup": "foie-anapath-alcool",
+      "hints": [
+        "Deux réponses qui vont ensemble.",
+        "Même aspect histologique, causes différentes.",
+        "Voir la question 2017 sur le diagnostic différentiel."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Une image de **stéatohépatite** (stéatose, ballonisation, Mallory-Denk, inflammation lobulaire) est compatible avec une origine **alcoolique** ou **métabolique** : d’où deux réponses."
+      },
+      "lessonLinks": [
+        "foie-metaboliques"
       ]
     }
   ]

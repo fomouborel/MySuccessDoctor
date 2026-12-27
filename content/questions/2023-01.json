@@ -1,5 +1,5 @@
 {
-  "source": "Examen de janvier 2023 (Compilation p.18–31) — questions du chapitre Œsophage, Estomac et duodénum, Intestin grêle",
+  "source": "Examen de janvier 2023 (Compilation p.18–31) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie",
   "questions": [
     {
       "id": "DIGEST-2023-01-GASTRO-QCMM-001",
@@ -2673,6 +2673,863 @@
       ],
       "lessonLinks": [
         "procto-suppurations"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-HEPATO-QCM-001",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [
+        "hémochromatose",
+        "arthropathie",
+        "diabète"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Un homme de 63 ans avec un aspect normal (un eut bronzée) et un BMI normal se présente chez son médecin généraliste car elle a des douleurs dans les mains au point de ne plus savoir écrire. Sa bio est anormale avec un un glucose élevé tout comme des AST, ALT et une ferritine élevées. Que faire pour préciser le diagnostic :",
+      "options": [
+        {
+          "key": "A",
+          "text": "demander le volume globulaire moyen"
+        },
+        {
+          "key": "B",
+          "text": "faire un test génétique pour la mutation C282Y du gène HFE"
+        },
+        {
+          "key": "C",
+          "text": "doser l’hepcidine"
+        },
+        {
+          "key": "D",
+          "text": "titrer l’anti-mitochondrie M2"
+        },
+        {
+          "key": "E",
+          "text": "doser la saturation en transferrine",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 22,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "23"
+        }
+      ],
+      "duplicateGroup": "foie-hemochromatose-cst",
+      "hints": [
+        "Mélanodermie, arthropathie des mains, diabète.",
+        "Le test génétique vient en second.",
+        "Quel paramètre confirme une surcharge vraie ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Tableau d’**hémochromatose** : mélanodermie, arthropathie (2e et 3e MCP), diabète, cytolyse, hyperferritinémie. Étape suivante : **saturation de la transferrine** (> 45 %), puis génotypage **C282Y**."
+      },
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-HEPATO-QCM-002",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [
+        "hépatite B",
+        "hépatite D",
+        "cytolyse"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Patiente de 56 ans qui a eu une hépatite B Hbe(-) suite à une transfusion lors de son accouchement il y a 25 ans. Suite à un traitement antirétroviral on ne détexte plus d’ADN viral. Son médecin traitant lui dose encore des Hbs + et des transaminases 1,5 a 2,5 x la normales.\nQue faut-il faire pour confirmer un diagnostic",
+      "options": [
+        {
+          "key": "A",
+          "text": "chercher des ac anti-Hbc"
+        },
+        {
+          "key": "B",
+          "text": "chercher des ac anti-Hbs"
+        },
+        {
+          "key": "C",
+          "text": "chercher des ac anti-Hbe"
+        },
+        {
+          "key": "D",
+          "text": "chercher des anticorps Delta",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "faire une biopsie"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 22,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "24"
+        }
+      ],
+      "duplicateGroup": "foie-hbv-delta",
+      "hints": [
+        "L’ADN du VHB est indétectable, pourtant la cytolyse persiste.",
+        "Un virus défectif a besoin de l’AgHBs.",
+        "Transfusion ancienne."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cytolyse persistante chez un porteur de l’**AgHBs** dont l’ADN du VHB est contrôlé : rechercher une **surinfection delta (VHD)**, virus défectif qui utilise l’AgHBs (anticorps anti-VHD puis ARN du VHD). Penser aussi aux autres causes (alcool, stéatose, médicaments)."
+      },
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-HEPATO-QCM-003",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "varices œsophagiennes",
+        "gradient porto-systémique"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Patient avec une cirrhose du foie a cause d’alcoolisme\nLequel est un facteur de risque pour les varices oesophagienne?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gradient porto-systémique",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "NH3"
+        },
+        {
+          "key": "C",
+          "text": "Hypersplénisme"
+        },
+        {
+          "key": "D",
+          "text": "La consommation d’alcool",
+          "note": "+1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "???"
+        }
+      ],
+      "answerStatus": "proposed",
+      "answerNote": "Réponse rouge A ; la proposition D porte un vote (+1).",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 23,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "25"
+        }
+      ],
+      "duplicateGroup": "foie-vo-risque",
+      "hints": [
+        "Les varices naissent d’une pression.",
+        "Seuil de 10 mmHg.",
+        "L’hypersplénisme est une conséquence, pas une cause."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Les varices apparaissent quand le **gradient porto-sus-hépatique** dépasse **10 mmHg** (HTP cliniquement significative) et saignent au-delà de **12 mmHg**. La poursuite de l’alcool aggrave l’HTP, mais la réponse attendue est le gradient."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-HEPATO-QCM-004",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [
+        "Wilson",
+        "cuivre"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quelle est l’affirmation FAUSSE concernant la maladie de Wilson?",
+      "options": [
+        {
+          "key": "A",
+          "text": "maladie récessive"
+        },
+        {
+          "key": "B",
+          "text": "céruloplasmine basse"
+        },
+        {
+          "key": "C",
+          "text": "défaut d’excrétion biliaire"
+        },
+        {
+          "key": "D",
+          "text": "excrétion urinaire du cuivre basse",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "a des atteintes extra-digestives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 23,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "26"
+        }
+      ],
+      "duplicateGroup": "foie-wilson",
+      "hints": [
+        "Le cuivre non excrété par la bile s’accumule et circule sous forme libre.",
+        "Où passe le cuivre libre en excès ?",
+        "Œil, cerveau, rein, sang."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Wilson** : autosomique **récessive** (ATP7B) → défaut d’**excrétion biliaire** du cuivre ; **céruloplasmine basse**, cuivre libre élevé, **cuprurie des 24 h élevée** (> 100 µg/24 h), anneau de Kayser-Fleischer, atteinte neuropsychiatrique, hémolyse. Traitement : chélateurs (D-pénicillamine, trientine), zinc ; greffe si forme fulminante."
+      },
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-HEPATO-QCM-005",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [
+        "hépatite A",
+        "hépatite E",
+        "transmission oro-fécale"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quelle hépatite s’attrape par les eaux sales, plats contaminées :",
+      "stemNote": "La proposition A n’a pas été retranscrite ; les propositions vont de B à F.",
+      "options": [
+        {
+          "key": "B",
+          "text": "Hepatite A"
+        },
+        {
+          "key": "C",
+          "text": "Hepatite B"
+        },
+        {
+          "key": "D",
+          "text": "Hepatite C"
+        },
+        {
+          "key": "E",
+          "text": "Heptatite A + E",
+          "expected": true
+        },
+        {
+          "key": "F",
+          "text": "Hepatite A + B"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 23,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "28"
+        }
+      ],
+      "duplicateGroup": "foie-hepatites-transmission",
+      "hints": [
+        "Transmission oro-fécale.",
+        "Deux virus.",
+        "Le second se transmet aussi par la viande de porc mal cuite."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Transmission **oro-fécale** : **VHA** et **VHE** (le VHE aussi par la viande de porc ou de gibier mal cuite en Europe). Le VHB et le VHC se transmettent par le sang et les rapports sexuels."
+      },
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QROC-001",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "teacher": "Hubert",
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Question sur l’hépatocarcinome (partie Hubert=chir)",
+      "stemNote": "Seule une proposition, marquée en rouge, a été retenue : « alpha-FP permet de faire le diagnostique » ; l’étudiant n’a pas eu le temps de retranscrire la suite. C’était un QCM.",
+      "answerStatus": "unavailable",
+      "quality": [
+        "stem-only"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 25,
+          "section": "Janvier 2023 — Chirurgie (Hubert)",
+          "originalNumber": "46"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Sur cirrhose, diagnostic non invasif par imagerie (hyperartérialisation + wash-out)",
+          "L’AFP est un marqueur d’appoint (souvent normale si petit CHC)"
+        ],
+        "keywords": [
+          "carcinome hépatocellulaire",
+          "AFP",
+          "wash-out"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Sur cirrhose, le CHC se diagnostique par l’imagerie (prise de contraste artérielle puis lavage portal) ; l’AFP n’est ni sensible ni suffisante seule."
+      },
+      "hints": [
+        "Quel examen pose le diagnostic sur cirrhose ?",
+        "L’AFP est-elle toujours élevée ?",
+        "Quand faut-il une biopsie ?"
+      ],
+      "lessonLinks": [
+        "foie-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QCM-016",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "polykystose hépatique",
+        "kystes"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "polykystose hépatique 1proposition fausse :",
+      "options": [
+        {
+          "key": "A",
+          "text": "souvent associe a pk renale"
+        },
+        {
+          "key": "B",
+          "text": "patient peuvent avoir anévrysme cérébral"
+        },
+        {
+          "key": "C",
+          "text": "Maladie est autosomique dominant"
+        },
+        {
+          "key": "D",
+          "text": "la fct hepatique est svt préservé"
+        },
+        {
+          "key": "E",
+          "text": "les kyste peuvent dégénérer en cancer",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 25,
+          "section": "Janvier 2023 — Chirurgie (Kartheuser)",
+          "originalNumber": "47"
+        }
+      ],
+      "hints": [
+        "Les kystes de la polykystose sont-ils précancéreux ?",
+        "Quel organe est associé ?",
+        "La fonction hépatique est-elle atteinte ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Polykystose hépatique** : autosomique **dominante**, souvent associée à la polykystose **rénale** (PKD1/PKD2) et aux **anévrysmes cérébraux** ; fonction hépatique **préservée** ; complications par volume, infection ou hémorragie de kyste ; **pas de dégénérescence**."
+      },
+      "lessonLinks": [
+        "foie-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QCM-017",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "adénome hépatocellulaire",
+        "contraception"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Une question sur l’adénome hépatique quelle est la proposition fausse :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Peut être favorisé par la prise d’androgènes anabolisants"
+        },
+        {
+          "key": "B",
+          "text": "Il est conseillé d’arrêter les contraceptifs oraux"
+        },
+        {
+          "key": "C",
+          "text": "C'est la tumeur bénigne la plus fréquente du foie",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Multiple ou unique",
+          "note": "+1",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 26,
+          "section": "Janvier 2023 — Chirurgie (Kartheuser)",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "foie-adenome",
+      "hints": [
+        "Quelle est la tumeur bénigne la plus fréquente du foie ?",
+        "Hormones en cause.",
+        "L’adénomatose existe."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La tumeur bénigne la plus fréquente du foie est l’**hémangiome**, puis l’**HNF**. L’**adénome** est rare : femme sous **œstroprogestatifs**, androgènes, glycogénoses, syndrome métabolique ; unique ou multiple (adénomatose) ; risques d’**hémorragie** et de **transformation maligne** (sous-type β-caténine, homme, > 5 cm)."
+      },
+      "lessonLinks": [
+        "foie-tumeurs"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QCM-018",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "chapter": "foie",
+      "subchapter": "chirurgie",
+      "tags": [
+        "transplantation",
+        "MELD",
+        "split",
+        "donneur vivant"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Patient 57 ans, ascite réfractaire, Score MELD 24, albumine à 28g/L. A déjà présenté une encéphalopathie hépatique nécessitant untraitement Rifaxime et lactulose. 65kg pour 1m68. Bilan pré-transplantaion hépatique sans contre indication",
+      "stemNote": "La question posée et le nombre de réponses attendues n’ont pas été retranscrits.",
+      "options": [
+        {
+          "key": "A",
+          "text": "TIPSS en attendant la transplantation"
+        },
+        {
+          "key": "B",
+          "text": "Transplantation split éventuelle"
+        },
+        {
+          "key": "C",
+          "text": "une transplantation hépatique nécessite un foie entier"
+        },
+        {
+          "key": "D",
+          "text": "Donneur vivant à exclure car MELD trop élevé"
+        },
+        {
+          "key": "E",
+          "text": "le père de 78 ans se propose comme donneur vivant et suit un bilan pré transplantation"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 27,
+          "section": "Janvier 2023 — Chirurgie (Kartheuser)",
+          "originalNumber": "54"
+        }
+      ],
+      "hints": [
+        "Le TIPS est contre-indiqué si…",
+        "Un foie peut-il être partagé entre deux receveurs ?",
+        "Âge limite d’un donneur vivant."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Informations utiles : **TIPS** contre-indiqué après encéphalopathie récidivante ; un greffon peut être **partagé (split)** ; le **donneur vivant** doit être jeune et en bonne santé (un donneur de 78 ans n’est pas acceptable) ; un MELD élevé ne contre-indique pas le donneur vivant mais donne la priorité sur la liste."
+      },
+      "lessonLinks": [
+        "foie-chirurgie"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-ANAPATH-QCM-002",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "ANAPATH",
+      "chapter": "foie",
+      "subchapter": "autoimmunes",
+      "tags": [
+        "histologie",
+        "hépatite aiguë",
+        "hépatite chronique",
+        "hépatite auto-immune"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "ANAPATH : laquelle est fausse :",
+      "options": [
+        {
+          "key": "A",
+          "text": "hépatite aigue : corps de councilman je sais plus…."
+        },
+        {
+          "key": "B",
+          "text": "hépatite aigue : inflammation lobulaire + …."
+        },
+        {
+          "key": "C",
+          "text": "hépatite chronique : on voit de l’inflammation portale"
+        },
+        {
+          "key": "D",
+          "text": "hépatite chronique : y a toujours de la cholangite associée"
+        },
+        {
+          "key": "E",
+          "text": "hépatite auto-immune : on voit des plasmocytes (autour des autour des canaux ? Jsp)",
+          "note": "« (oui c’était ça) »",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 28,
+          "section": "Janvier 2023 — Anatomo-pathologie",
+          "originalNumber": "65"
+        }
+      ],
+      "hints": [
+        "Méfiez-vous du mot « toujours ».",
+        "Hépatite chronique : inflammation où ?",
+        "Corps de Councilman = apoptose hépatocytaire."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Hépatite aiguë : inflammation **lobulaire**, corps apoptotiques (**Councilman**), ballonisation. Hépatite chronique : inflammation **portale** ± hépatite d’interface, fibrose ; une cholangite n’est **pas** constante (elle évoque le VHC ou une CBP). Hépatite auto-immune : **plasmocytes** dans l’infiltrat portal et l’hépatite d’interface."
+      },
+      "lessonLinks": [
+        "foie-autoimmunes"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-HEPATO-QROC-001",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Homme qui a cholestase chronique ; on nous donne sa bio (albumine et plaquettes normales) : INR élevé\n-> expliquer pq INR élevé",
+      "answerStatus": "inferred",
+      "answerNote": "Pas de réponse dans cette occurrence ; modèle repris des réponses rouges de la même question (QROC Leclercq, p. 119–120). L’albumine et les plaquettes normales orientent vers une carence en vitamine K.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 31,
+          "section": "Janvier 2023 — QROC",
+          "originalNumber": "9"
+        }
+      ],
+      "duplicateGroup": "foie-cholestase-inr",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Malabsorption de la vitamine K (pas d’acides biliaires dans l’intestin)",
+          "Albumine et plaquettes normales : pas d’insuffisance hépatocellulaire ni d’HTP → carence en vitamine K"
+        ],
+        "keywords": [
+          "vitamine K",
+          "acides biliaires",
+          "facteur V normal"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Les acides biliaires n’arrivent plus dans l’intestin : la vitamine K n’est plus absorbée, d’où la baisse des facteurs vitamine K-dépendants. L’albumine et les plaquettes normales plaident contre une insuffisance hépatocellulaire."
+      },
+      "hints": [
+        "Pourquoi l’énoncé précise-t-il albumine et plaquettes normales ?",
+        "Liposoluble.",
+        "Quel test thérapeutique ?"
+      ],
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-HEPATO-QROC-002",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Quel élément à la bio pour HTP",
+      "stemNote": "Formulation de la liste récapitulative : « citer un marqueur biologique de l’HTP ».",
+      "answerStatus": "inferred",
+      "answerNote": "Pas de réponse dans cette occurrence ; modèle repris des annotations vertes et rouges des questions de Leclercq sur les signes biologiques d’HTP.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 31,
+          "section": "Janvier 2023 — QROC",
+          "originalNumber": "10"
+        },
+        {
+          "file": "compilation",
+          "page": 30,
+          "section": "Janvier 2023 — QROC",
+          "originalNumber": "(liste)"
+        }
+      ],
+      "duplicateGroup": "foie-htp-bio",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Hypoplaquettose"
+        ],
+        "keywords": [
+          "hypoplaquettose",
+          "ammoniémie",
+          "gammaglobulines"
+        ],
+        "optional": [
+          "Hyperammoniémie",
+          "Hypergammaglobulinémie"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Une hypoplaquettose (hypersplénisme) ; aussi l’hyperammoniémie et l’hypergammaglobulinémie."
+      },
+      "hints": [
+        "La rate grossit.",
+        "Quelle lignée sanguine baisse ?",
+        "Ne pas citer un marqueur d’insuffisance hépatocellulaire."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-HEPATO-QROC-003",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Quel élément a la bio pour IHC",
+      "stemNote": "Formulation de la liste récapitulative : « citer un marqueur bio qui définit sans aucune ambiguïté une insuffisance hépatocellulaire ».",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 31,
+          "section": "Janvier 2023 — QROC",
+          "originalNumber": "11"
+        },
+        {
+          "file": "compilation",
+          "page": 30,
+          "section": "Janvier 2023 — QROC",
+          "originalNumber": "(liste)"
+        }
+      ],
+      "duplicateGroup": "foie-ihc-marqueur",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Facteur V abaissé"
+        ],
+        "keywords": [
+          "facteur V",
+          "insuffisance hépatocellulaire"
+        ],
+        "optional": [
+          "L’INR et l’albumine sont moins spécifiques (carence en vitamine K, dénutrition, pertes)"
+        ],
+        "majorErrors": [
+          "INR seul (peut refléter une carence en vitamine K)"
+        ],
+        "exampleAnswer": "Une baisse du facteur V : synthétisé uniquement par le foie et non vitamine K-dépendant, il signe sans ambiguïté une insuffisance hépatocellulaire."
+      },
+      "hints": [
+        "« Sans aucune ambiguïté ».",
+        "Un facteur de coagulation non vitamine K-dépendant.",
+        "Voir la question Leclercq sur l’INR."
+      ],
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-HEPATO-QROC-004",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "aigues",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Pourquoi chez quelqu’un d’alcoolique la toxicité du paracétamol est augmentée ?",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 31,
+          "section": "Janvier 2023 — QROC",
+          "originalNumber": "12"
+        },
+        {
+          "file": "compilation",
+          "page": 30,
+          "section": "Janvier 2023 — QROC",
+          "originalNumber": "(liste)"
+        }
+      ],
+      "duplicateGroup": "foie-paracetamol",
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Induction du CYP2E1 par l’alcool → plus de métabolite toxique (NAPQI)",
+          "Déplétion en glutathion (dénutrition, alcool) → NAPQI moins neutralisé"
+        ],
+        "keywords": [
+          "CYP2E1",
+          "NAPQI",
+          "glutathion",
+          "induction enzymatique"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "L’alcool induit le cytochrome CYP2E1, qui produit davantage de NAPQI, et l’alcoolique dénutri a peu de glutathion pour le neutraliser : la nécrose hépatocytaire survient à des doses plus faibles."
+      },
+      "hints": [
+        "Quel cytochrome l’alcool induit-il ?",
+        "Comment s’appelle le métabolite toxique ?",
+        "Qui le neutralise normalement ?"
+      ],
+      "lessonLinks": [
+        "foie-aigues"
       ]
     }
   ]

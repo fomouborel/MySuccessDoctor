@@ -1,0 +1,2607 @@
+{
+  "source": "Compilation DIGEST — section LECLERCQ (hépatologie adulte), non datée — QCM p.70–74 et QROC p.118–121 — questions des chapitres : Foie",
+  "questions": [
+    {
+      "id": "DIGEST-ND-HEPATO-QCMM-001",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "hypertension portale",
+        "biologie",
+        "cirrhose"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Patient avec hépatopathie alcoolique chronique, passage au stade cirrhose qu’est ce qui nous indique une HTP (2 réponses)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bilirubine augmentée"
+        },
+        {
+          "key": "B",
+          "text": "Hypoplaquettose",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Albumine diminuée"
+        },
+        {
+          "key": "D",
+          "text": "INR augmenté"
+        },
+        {
+          "key": "E",
+          "text": "Gammaglobulines augmentées",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 70,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "1"
+        }
+      ],
+      "duplicateGroup": "foie-htp-bio",
+      "hints": [
+        "Distinguez les signes d’insuffisance hépatocellulaire et ceux d’hypertension portale.",
+        "Que fait une grosse rate aux cellules sanguines ?",
+        "Que deviennent les antigènes digestifs qui court-circuitent le foie ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Signes biologiques d’**HTP** : **hypoplaquettose** (hypersplénisme) et **hypergammaglobulinémie** (les antigènes d’origine digestive court-circuitent le foie par les shunts porto-systémiques), ainsi que l’hyperammoniémie. La bilirubine, l’albumine et l’INR traduisent l’**insuffisance hépatocellulaire**."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-COMB-001",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [
+        "INR",
+        "facteur V",
+        "Child-Pugh"
+      ],
+      "difficulty": 2,
+      "type": "count",
+      "countOf": "false",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "Toutes",
+        "Aucune"
+      ],
+      "expectedChoice": "3",
+      "stem": "Concernant l’INR, combien de propositions sont fausses ?",
+      "stemNote": "Choix retranscrits : a = 1, b = 2, c = 3, d = toutes, e = aucune.",
+      "statements": [
+        {
+          "key": "1",
+          "text": "Un INR élevé est toujours signe une souffrance hépatocellulaire chronique",
+          "expected": false,
+          "note": "faux, d’autres pathologies donnent des troubles de la coagulation",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "2",
+          "text": "Dans une hépatopathie chronique, une élévation de l’INR est toujours associée à une hypoplaquettose",
+          "expected": false
+        },
+        {
+          "key": "3",
+          "text": "Dans une hépatopathie aiguë, une élévation de l’INR est toujours associée à une hypoplaquettose",
+          "expected": false
+        },
+        {
+          "key": "4",
+          "text": "l’INR fait partie du score de Child Pugg pour évaluer la sévérité d’une cirrhose",
+          "expected": true,
+          "note": "vrai",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "5",
+          "text": "Un INR élevé associée à une diminution du facteur V , indique toujours un problème de coagulation d’origine hépatique",
+          "expected": true,
+          "note": "vrai car le facteur V est uniquement synthétisé par les hépatocytes",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 70,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "2"
+        }
+      ],
+      "duplicateGroup": "foie-inr",
+      "hints": [
+        "Méfiez-vous du mot « toujours ».",
+        "Le facteur V dépend-il de la vitamine K ?",
+        "Une hépatite aiguë touche-t-elle la rate ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "L’INR monte aussi en cas de **carence en vitamine K** (cholestase, malabsorption, AVK) ou de CIVD. Le **facteur V**, synthétisé par l’hépatocyte et **non vitamine K-dépendant**, permet de trancher : s’il est bas, l’origine est hépatique. L’hypoplaquettose relève de l’HTP (chronique), pas d’une hépatite aiguë. Trois propositions sont fausses (1, 2, 3)."
+      },
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-001",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [
+        "bilirubine",
+        "cholestase",
+        "Wilson"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "1 fausse:",
+      "options": [
+        {
+          "key": "A",
+          "text": "La bilirubine est déconjuguée par bactéries du tube digestif."
+        },
+        {
+          "key": "B",
+          "text": "Cholestase est toujours associée à selles blanches.",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Hyperbilirubinémie conjuguée svt due à cholestase intra-hépatocytaire"
+        },
+        {
+          "key": "D",
+          "text": "Hemolyse présente dans la maladie de Wilson"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 70,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "3"
+        }
+      ],
+      "duplicateGroup": "foie-bilirubine",
+      "hints": [
+        "Une cholestase peut-elle être partielle ou anictérique ?",
+        "Cherchez le mot absolu.",
+        "Les selles décolorées supposent une obstruction complète."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Les **selles décolorées** ne s’observent que si l’obstacle est **complet** ; une cholestase partielle ou intra-hépatique, voire anictérique (GGT et PAL seules), garde des selles colorées. La maladie de Wilson peut se révéler par une **hémolyse** (cuivre libre)."
+      },
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-002",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "aigues",
+      "tags": [
+        "grossesse",
+        "stéatose aiguë gravidique",
+        "insuffisance hépatique"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Une femme enceinte le jour qui précède son terme se présente avec un ictère, D+ abdominale, V+ et augmentation de son INR. Quel est votre diagnostic? (1 vrai)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Choléstase récidivante de la grossesse du troisième trimestre"
+        },
+        {
+          "key": "B",
+          "text": "Stéatose gravidique aiguë du troisième trimestre",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Lithiase vésiculaire"
+        },
+        {
+          "key": "D",
+          "text": "Hepatite medicamenteuse"
+        },
+        {
+          "key": "E",
+          "text": "Aucune de ces propositions"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 70,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "4"
+        }
+      ],
+      "hints": [
+        "Fin de grossesse, vomissements et INR élevé.",
+        "La cholestase gravidique donne surtout du prurit, sans insuffisance hépatique.",
+        "Urgence obstétricale : extraction fœtale."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Stéatose hépatique aiguë gravidique** (3e trimestre) : nausées, vomissements, douleurs, ictère, **insuffisance hépatocellulaire** (INR ↑), hypoglycémie : urgence, **extraction fœtale**. La **cholestase gravidique** donne un prurit avec acides biliaires élevés, sans insuffisance hépatique."
+      },
+      "lessonLinks": [
+        "foie-aigues"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-003",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "aigues",
+      "tags": [
+        "hépatite médicamenteuse",
+        "toxicité"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "A propos de l’hépatite médicamenteuse : une proposition fausse",
+      "options": [
+        {
+          "key": "A",
+          "text": "L’induction enzymatique peut jouer un rôle important dans les maladies hépatiques toxiques"
+        },
+        {
+          "key": "B",
+          "text": "L’hépatite peut s’accompagner de rash et de fièvre"
+        },
+        {
+          "key": "C",
+          "text": "Les cholestases médicamenteuses peuvent être anictériques"
+        },
+        {
+          "key": "D",
+          "text": "Le diagnostic doit être évoqué si il y a une altération des tests hépatiques dans les semaines suivant l’introduction d’un médicament"
+        },
+        {
+          "key": "E",
+          "text": "La plupart des cas peuvent être évités par monitoring des transaminases",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 70,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "5"
+        }
+      ],
+      "duplicateGroup": "foie-hepatite-medic",
+      "hints": [
+        "Une toxicité idiosyncrasique est-elle prévisible ?",
+        "Une surveillance biologique empêche-t-elle l’accident ?",
+        "Pensez aux formes immuno-allergiques."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La plupart des hépatites médicamenteuses sont **idiosyncrasiques** (imprévisibles, non dose-dépendantes) : la surveillance des transaminases ne les **prévient pas** dans la majorité des cas. Elles peuvent être **immuno-allergiques** (fièvre, rash, éosinophilie), cytolytiques, cholestatiques (parfois anictériques) ou mixtes ; l’induction enzymatique (alcool, anticonvulsivants) augmente la formation de métabolites toxiques."
+      },
+      "lessonLinks": [
+        "foie-aigues"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-004",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "carcinome hépatocellulaire",
+        "transplantation",
+        "alcool"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Patient connu pour sa cirrhose alcoolique arrive en consultation avec un nodule de 4,5cm présentant les caractéristiques d’un hépatocarcinome. 1 réponse fausse.",
+      "options": [
+        {
+          "key": "A",
+          "text": "La transplantation du foie est une option curative possible pour le patient."
+        },
+        {
+          "key": "B",
+          "text": "Le chirurgien peut pratiquer une résection du nodule."
+        },
+        {
+          "key": "C",
+          "text": "L’arrêt de l’alcool va faire régresser le nodule.",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Il faut arrêter l’alcool minimum 6 mois avant la transplantation."
+        },
+        {
+          "key": "E",
+          "text": "La transplantation via donneur vivant est possible."
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 71,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "6"
+        }
+      ],
+      "duplicateGroup": "foie-chc-alcool",
+      "hints": [
+        "Un cancer régresse-t-il à l’arrêt du facteur de risque ?",
+        "La greffe traite à la fois la tumeur et la cirrhose.",
+        "Critères de Milan : 1 nodule ≤ 5 cm ou 2–3 nodules ≤ 3 cm."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Un CHC de 4,5 cm unique sur cirrhose entre dans les **critères de Milan** : la **transplantation** est curative (cancer et cirrhose) ; une **résection** est possible si la fonction hépatique et l’absence d’HTP le permettent ; un donneur vivant (foie partiel) est possible. L’**abstinence** (classiquement ≥ 6 mois) est exigée avant la greffe, mais l’arrêt de l’alcool ne fait **pas régresser** une tumeur."
+      },
+      "lessonLinks": [
+        "foie-tumeurs",
+        "foie-chirurgie"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-005",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "décompensation",
+        "encéphalopathie",
+        "péritonite bactérienne spontanée",
+        "insuffisance rénale"
+      ],
+      "clinical": true,
+      "difficulty": 3,
+      "type": "single",
+      "stem": "Un homme de 43 ans avec une cirrhose toxique (alcool) diagnostiquée il y a 10 mois suite à une encéphalopathie, est envoyé aux urgences par son médecin traitant car il a eu une décompensation ictéro-ascitique il y a une semaine. Il ne boit plus de boissons alcoolisées depuis 6 mois et est sous lactulose et aldactone (= diurétique).\nArrivé aux urgences, on remarque une difficulté d’élocution et un flapping évident. Il a une grosse ascite mais qui n’est pas sous tension.\nBiologie: bilirubine totale 5 mg/dL, GFR 35 mL/min, Hb 8.5 g/dL, albumine normale, INR 1.32 Echo-doppler: foie bosselé, pas d’anomalie du parenchyme, ascite dans les 4 quadrants, pas de thrombose porte.\nQue faire? (1 réponse)",
+      "options": [
+        {
+          "key": "A",
+          "text": "C’est un patient jeune qui ne boit plus depuis 6 mois donc je l’inscris sur la liste pour une greffe hépatique"
+        },
+        {
+          "key": "B",
+          "text": "J’augmente l’aldactone après avoir vérifié son Na+ et K+, sans paracentèse car son ascite n’est pas sous tension. Je lui donne un rendez-vous en hépatologie une semaine plus tard."
+        },
+        {
+          "key": "C",
+          "text": "Je fais une paracentèse et je pose un TIPSS dans la foulée"
+        },
+        {
+          "key": "D",
+          "text": "Je retire l’aldactone, je lui mets de l’albumine et fait un comptage cellulaire ainsi qu’une bactério pour prévenir/dépister une péritonite bactérienne spontanée",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Je lui mets une perfusion de sérum physiologique pour sa filtration rénale basse, une transfusion pour son hémoglobine basse, et lui fait une oesogastroscopie pour dépister un saignement à bas bruit suite à une rupture de varices oesophagiennes. + paracentèse"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 71,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "7"
+        }
+      ],
+      "hints": [
+        "Toute décompensation impose de chercher un facteur déclenchant.",
+        "Que faire d’un diurétique quand la fonction rénale chute ?",
+        "Une ponction exploratrice de l’ascite est systématique."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Cirrhotique décompensé (encéphalopathie, ictère, insuffisance rénale) : **arrêt des diurétiques**, **albumine IV**, **ponction d’ascite exploratrice** (PNN > 250/mm³ = **péritonite bactérienne spontanée**) et recherche des autres facteurs déclenchants (hémorragie, infection, alcool, médicaments). Le TIPS est contre-indiqué en cas d’encéphalopathie ; la greffe s’envisage une fois la situation aiguë contrôlée."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-COMB-002",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [
+        "INR",
+        "facteur V",
+        "biopsie hépatique"
+      ],
+      "difficulty": 2,
+      "type": "count",
+      "countOf": "false",
+      "choices": [
+        "1 réponse",
+        "2 réponses",
+        "3 réponses",
+        "Tout est faux",
+        "Tout est vrai"
+      ],
+      "expectedChoice": "2 réponses",
+      "stem": "Concernant l’élévation de l’INR: parmi les affirmations suivantes, lesquelles sont inexactes ?",
+      "stemNote": "Retranscription : « 2 réponses (réponses fausses : 1 et 3) ».",
+      "statements": [
+        {
+          "key": "1",
+          "text": "Une élévation de l’INR signe une insuffisance hépatocellulaire chronique",
+          "expected": false,
+          "note": "faux",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "2",
+          "text": "Dans une hépatopathie chronique, un INR élevé (>3) associé à une hypoplaquettose contre-indique la réalisation d’une biopsie hépatique par voie transcutanée.",
+          "expected": true,
+          "note": "non annoté ; vrai d’après le décompte « 2 réponses fausses : 1 et 3 »",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "3",
+          "text": "Dans une hépatite aiguë, une élévation de l’INR est toujours associée à une hypoplaquettose.",
+          "expected": false,
+          "note": "faux",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "4",
+          "text": "L’INR est un des critères du score de Child-Pugh qui évalue la sévérité de la cirrhose.",
+          "expected": true,
+          "note": "vrai",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "5",
+          "text": "Une diminution du facteur V signe un trouble de la coagulation d’origine hépatique.",
+          "expected": true,
+          "note": "vrai",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 71,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "8"
+        }
+      ],
+      "duplicateGroup": "foie-inr",
+      "hints": [
+        "Une carence en vitamine K élève aussi l’INR.",
+        "Quelle voie de biopsie choisit-on quand l’hémostase est mauvaise ?",
+        "Comptez les propositions fausses."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Propositions fausses : 1 (l’INR peut monter par carence en vitamine K ou insuffisance **aiguë**) et 3 (pas d’hypoplaquettose obligatoire dans l’hépatite aiguë). Avec un INR très élevé et des plaquettes basses, la biopsie se fait par **voie transjugulaire**."
+      },
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-006",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [
+        "hyperferritinémie",
+        "hémochromatose",
+        "stéatose"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Homme de 40 ans (IMC 34), analyse biologique met en évidence des transmaminases élevées (1,5 x limite sup de la norme), sérologie hépatite C négative, ferritine à 600 ng/dl (normes données). Que proposez-vous à ce patient en première intention ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Consultation de génétique pour détecter une mutation de l’hémochromatose héréditaire"
+        },
+        {
+          "key": "B",
+          "text": "Consultation de génétique pour détecter une mutation de l’hémochromatose héréditaire + à ses enfants et (autre membre de sa famille?)"
+        },
+        {
+          "key": "C",
+          "text": "Conseiller un régime hypocalorique, faire du sport et revenir dans 2 mois pour voir l’évolution"
+        },
+        {
+          "key": "D",
+          "text": "Biologique pour connaître le taux de saturation de la transferrine",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Glycémie à jeun"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 72,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "9"
+        }
+      ],
+      "duplicateGroup": "foie-hemochromatose-cst",
+      "hints": [
+        "Une ferritine élevée signe-t-elle une surcharge en fer ?",
+        "Quel paramètre distingue surcharge vraie et hyperferritinémie métabolique ?",
+        "Le test génétique vient après."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Une **hyperferritinémie** est le plus souvent **métabolique** (obésité, stéatose, alcool, inflammation). Premier examen : le **coefficient de saturation de la transferrine** ; s’il est > 45 %, on recherche la mutation **C282Y** du gène HFE."
+      },
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-007",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [
+        "hépatite A",
+        "hépatite B",
+        "hépatite C",
+        "transmission"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Dans le cas de l'hépatite virale chez l’adulte (une réponse vraie):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Le fait d’avoir été exposé à l'hépatite A durant l’enfance immunise contre une réexposition du virus à l’âge adulte",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "L’hépatite B se transmet majoritairement de manière verticale"
+        },
+        {
+          "key": "C",
+          "text": "L’hépatite C se transmet surtout via les relations sexuelles"
+        },
+        {
+          "key": "D",
+          "text": "L’hépatite B évolue quasiment toujours vers la chronicité"
+        },
+        {
+          "key": "E",
+          "text": "L’hépatite C évolue très rapidement vers la cirrhose"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 72,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "10"
+        }
+      ],
+      "duplicateGroup": "foie-hepatites-transmission",
+      "hints": [
+        "Quelle hépatite laisse une immunité définitive après guérison ?",
+        "Chez l’adulte, le VHB guérit dans plus de 90 % des cas.",
+        "Le VHC se transmet surtout par le sang."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "VHA : guérison et **immunité définitive** (IgG anti-VHA). VHB : chronicité < 5–10 % chez l’adulte, ≈ 90 % chez le nouveau-né ; transmission verticale prédominante dans les pays d’endémie (Asie, Afrique), sexuelle et sanguine ailleurs. VHC : transmission **sanguine** (toxicomanie IV, transfusions anciennes), chronicité ≈ 70 %, cirrhose en 20–30 ans."
+      },
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCMM-002",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "cirrhose",
+        "hypertension portale",
+        "biologie"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Quel paramètre indique le passage de la cirrhose chez alcoolique (2 réponses justes)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rapport GOT/GTP"
+        },
+        {
+          "key": "B",
+          "text": "Augmentation gammaglobuline",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Augmentation gGT"
+        },
+        {
+          "key": "D",
+          "text": "Hyperleucocytose"
+        },
+        {
+          "key": "E",
+          "text": "Hypoplaquettose",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 72,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "11"
+        }
+      ],
+      "duplicateGroup": "foie-htp-bio",
+      "hints": [
+        "Le rapport ASAT/ALAT et les GGT témoignent de l’alcool, pas du stade.",
+        "Pensez aux conséquences de l’HTP.",
+        "Rate et shunts."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le passage à la cirrhose s’accompagne d’une **HTP** : **hypoplaquettose** (hypersplénisme) et **hypergammaglobulinémie** polyclonale (bloc bêta-gamma en électrophorèse). Les GGT et le rapport ASAT/ALAT > 1 orientent vers l’alcool sans préjuger du stade."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCMM-003",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "cirrhose",
+        "gradient porto-sus-hépatique",
+        "biopsie"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Quel est l’examen pour confirmer un diagnostic de cirrhose sur une HTP confirmée ( 2 bonnes réponses)",
+      "options": [
+        {
+          "key": "A",
+          "text": "hémoculture positive"
+        },
+        {
+          "key": "B",
+          "text": "endoscopie digestive haute"
+        },
+        {
+          "key": "C",
+          "text": "gradient de pression porto sus hépatique",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "biopsie",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "présence d’ascite à l'échographie",
+          "note": "+1 +1 +1",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Les réponses C et D sont en rouge, mais la proposition E porte trois votes (+1 +1 +1). L’ascite à l’échographie ne confirme pas une cirrhose (elle a d’autres causes).",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 72,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "12"
+        }
+      ],
+      "hints": [
+        "Quel examen donne le diagnostic histologique ?",
+        "Quel examen localise le bloc (pré-, intra- ou post-sinusoïdal) ?",
+        "Une ascite a beaucoup de causes."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La **biopsie** reste l’examen de référence pour affirmer la cirrhose ; la mesure du **gradient de pression porto-sus-hépatique** (voie transjugulaire) montre un bloc **sinusoïdal** (gradient > 5, significatif ≥ 10 mmHg) et peut s’accompagner d’une biopsie transjugulaire. En pratique, l’élastométrie (Fibroscan) remplace souvent la biopsie."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-008",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "varices œsophagiennes",
+        "hémorragie",
+        "HTP"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quel est le signe prédictif d'une hémorragie digestive sur varice œsophagienne chez un patient HTP?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Augmentation INR"
+        },
+        {
+          "key": "B",
+          "text": "Diminution de 50% du facteur V"
+        },
+        {
+          "key": "C",
+          "text": "Pression sus-hépatique a plus de 20mmHg"
+        },
+        {
+          "key": "D",
+          "text": "Tête de méduse para-ombilicale"
+        },
+        {
+          "key": "E",
+          "text": "Ascite importante",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 72,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "13"
+        }
+      ],
+      "duplicateGroup": "foie-vo-risque",
+      "hints": [
+        "Le risque de rupture dépend de la pression dans la varice.",
+        "Quel signe clinique témoigne d’une HTP marquée et d’une cirrhose avancée ?",
+        "Le gradient se mesure entre la veine porte et les veines sus-hépatiques."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Facteurs prédictifs de rupture : **taille** des varices, **signes rouges** à l’endoscopie, **gravité de la cirrhose** (Child C, ascite) et gradient porto-sus-hépatique **≥ 12 mmHg** (un gradient > 20 mmHg prédit plutôt l’échec du contrôle de l’hémorragie). C’est le **gradient**, pas la pression sus-hépatique isolée, qui compte."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-009",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "ascite",
+        "Budd-Chiari",
+        "carcinose"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quel proposition ne donne pas d´ascite",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hépatocarcinome",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Carcinose péritonéale"
+        },
+        {
+          "key": "C",
+          "text": "Syndrome Budd-Chiari"
+        },
+        {
+          "key": "D",
+          "text": "Hypertension portale"
+        },
+        {
+          "key": "E",
+          "text": "Thrombose de la veine porte"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 72,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "14"
+        }
+      ],
+      "hints": [
+        "Classez : HTP pré-, intra-, post-hépatique et causes péritonéales.",
+        "Une thrombose porte isolée donne peu d’ascite, mais la question vise la cause « directe ».",
+        "Une tumeur intra-hépatique seule…"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Ascite : **HTP** (cirrhose, **Budd-Chiari**), causes péritonéales (**carcinose**, tuberculose), hypoalbuminémie, insuffisance cardiaque. Le CHC n’en donne pas par lui-même, mais il peut **décompenser** la cirrhose sous-jacente ou envahir la veine porte. La thrombose porte pré-hépatique donne surtout des varices, l’ascite étant rare."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-010",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [
+        "hépatite B",
+        "grossesse",
+        "séro-vaccination"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Femme enceinte HBV + , que faire ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vacciner la mère après la naissance + IgG anti HBV chez l’enfant"
+        },
+        {
+          "key": "B",
+          "text": "IgG anti-HBV au nouveau né dès la naissance"
+        },
+        {
+          "key": "C",
+          "text": "Vacciner l’enfant à la naissance + IgG anti HBV chez l’enfant (séro vaccination)",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 73,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "15"
+        }
+      ],
+      "hints": [
+        "Qui faut-il protéger ?",
+        "Immunité passive et active, en même temps.",
+        "Dans les 12 heures suivant la naissance."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Mère AgHBs + : **séro-vaccination** du nouveau-né dans les 12 h (immunoglobulines anti-HBs + 1re dose de vaccin), puis schéma vaccinal complet et contrôle sérologique. Si la charge virale maternelle est élevée, un **ténofovir** est ajouté au 3e trimestre."
+      },
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-011",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "aigues",
+      "tags": [
+        "hépatite médicamenteuse",
+        "toxicité"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "A propos de l’hépatite médicamenteuse : une proposition fausse",
+      "options": [
+        {
+          "key": "A",
+          "text": "L’induction enzymatique peut jouer un rôle important dans les maladies hépatiques toxiques"
+        },
+        {
+          "key": "B",
+          "text": "L’hépatite peut s’accompagner de rash et de fièvre"
+        },
+        {
+          "key": "C",
+          "text": "Les cholestases médicamenteuses peuvent être anictériques"
+        },
+        {
+          "key": "D",
+          "text": "Le diagnostic doit être évoqué si il y a une altération des tests hépatiques dans les semaines suivant l’introduction d’un médicament"
+        },
+        {
+          "key": "E",
+          "text": "La plupart des cas peuvent être évités par monitoring des transaminases",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Question identique à la n° 5 de la même section : elle revient d’une année à l’autre."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 73,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "16"
+        }
+      ],
+      "duplicateGroup": "foie-hepatite-medic",
+      "hints": [
+        "Une toxicité idiosyncrasique est-elle prévisible ?",
+        "Une surveillance biologique empêche-t-elle l’accident ?",
+        "Pensez aux formes immuno-allergiques."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La plupart des hépatites médicamenteuses sont **idiosyncrasiques** (imprévisibles, non dose-dépendantes) : la surveillance des transaminases ne les **prévient pas** dans la majorité des cas. Elles peuvent être **immuno-allergiques** (fièvre, rash, éosinophilie), cytolytiques, cholestatiques (parfois anictériques) ou mixtes ; l’induction enzymatique (alcool, anticonvulsivants) augmente la formation de métabolites toxiques."
+      },
+      "lessonLinks": [
+        "foie-aigues"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-012",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [
+        "bilirubine",
+        "Gilbert",
+        "cholestase"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "A propos de la bilirubine, quelle est la proposition fausse? (1 réponse attendue)",
+      "options": [
+        {
+          "key": "A",
+          "text": "La bilirubine est déconjuguée par les bactéries intestinales"
+        },
+        {
+          "key": "B",
+          "text": "La bilirubine conjuguée est excrétée par voie rénale",
+          "note": "annotation : « faux c’est l’urobiline » (en réalité la bilirubine conjuguée, hydrosoluble, passe dans les urines en cas de cholestase)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "L’hyperbilirubinémie dans le syndrome de Gilbert est de type conjugué",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "L’hyperbilirubinemie dans le syndrome de Wilson est en partie due à l’hemolyse"
+        },
+        {
+          "key": "E",
+          "text": "L’hyperbilirubinémie de type conjugué accompagne généralement la cholestase intrahépatique"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 73,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "17"
+        }
+      ],
+      "duplicateGroup": "foie-bilirubine",
+      "hints": [
+        "Gilbert : défaut de quelle enzyme ?",
+        "Une glucuronyl-transférase peu active laisse s’accumuler quelle forme ?",
+        "Urines foncées = bilirubine conjuguée."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Syndrome de Gilbert** : déficit partiel en **UGT1A1** → hyperbilirubinémie **libre (non conjuguée)** modérée, majorée par le jeûne ou l’infection, sans gravité. La bilirubine conjuguée est hydrosoluble : elle passe dans les **urines** (urines foncées des cholestases)."
+      },
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-013",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [
+        "hépatite A",
+        "hépatite B",
+        "hépatite C",
+        "sérologie"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "a propos des hepatites virales (1 vraie)",
+      "options": [
+        {
+          "key": "A",
+          "text": "HBV transmission uniquement verticale"
+        },
+        {
+          "key": "B",
+          "text": "HCV transmission uniquement sexuelle"
+        },
+        {
+          "key": "C",
+          "text": "La gravité d’une infection à HCV est lié à la virémie"
+        },
+        {
+          "key": "D",
+          "text": "HAV détecté par sérologie",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Présence d’Ag HBe (et absence d’Ac HBe) signent une hépatite chronique",
+          "note": "proposition surlignée en jaune dans la retranscription",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 73,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "18"
+        }
+      ],
+      "duplicateGroup": "foie-hepatites-transmission",
+      "hints": [
+        "Méfiez-vous de « uniquement ».",
+        "Quel marqueur signe une hépatite A aiguë ?",
+        "La chronicité se définit par la durée de l’AgHBs."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Hépatite A aiguë : **IgM anti-VHA**. La gravité du VHC dépend de la fibrose, pas de la charge virale. L’AgHBe témoigne d’une **réplication**, pas de la chronicité : l’hépatite B est chronique si l’**AgHBs persiste > 6 mois**."
+      },
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-014",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [
+        "cholestase",
+        "GGT",
+        "phosphatases alcalines"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Concernant la cholestase chronique, quelle est la proposition fausse:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Elle peut être diagnostiquée uniquement avec des gammaGT augmentés et des Phosphatases alcalines normales",
+          "expected": true,
+          "note": "+1 +1 +1 +1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Peut entraîner une hypercholesterolémie"
+        },
+        {
+          "key": "C",
+          "text": "Peut entraîner une ostéopénie"
+        },
+        {
+          "key": "D",
+          "text": "Se manifeste souvent par du prurit"
+        },
+        {
+          "key": "E",
+          "text": "Peut s’accompagner d’hyperbilirubinémie"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 73,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "19"
+        }
+      ],
+      "hints": [
+        "Les GGT seules sont-elles spécifiques ?",
+        "Quel enzyme définit la cholestase ?",
+        "Les GGT montent aussi avec l’alcool et les inducteurs enzymatiques."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La cholestase se définit par une **élévation des PAL** (± GGT, bilirubine conjuguée) ; des **GGT isolées** sont peu spécifiques (alcool, médicaments inducteurs, stéatose). Conséquences de la cholestase chronique : **prurit**, hypercholestérolémie (xanthomes), malabsorption des vitamines ADEK (**ostéopénie**, INR ↑)."
+      },
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-015",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "aigues",
+      "tags": [
+        "hépatite aiguë",
+        "statines",
+        "MASH"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Un tableau d’hépatite aiguë chez un homme de 65 ans, sans douleur, avec comme seuls antécédents une hypercholestérolémie et un surpoids, doit faire penser en première intention à une:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hépatite virale"
+        },
+        {
+          "key": "B",
+          "text": "Pathologie hépato-biliaire"
+        },
+        {
+          "key": "C",
+          "text": "Hépatite toxique ou médicamenteuse"
+        },
+        {
+          "key": "D",
+          "text": "Stéatohépatite non alcoolique",
+          "note": "+1 ? +1 +1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "Décompensation cardiaque droite"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Deux propositions sont en rouge (C et D), avec des votes « +1 ? +1 +1 » après D. L’énoncé parle d’hépatite aiguë chez un patient probablement sous statine : l’hépatite médicamenteuse (C) paraît la plus logique ; la stéatohépatite donne plutôt une perturbation chronique et modérée.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 74,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "20"
+        }
+      ],
+      "hints": [
+        "Quel traitement prend probablement un patient hypercholestérolémique ?",
+        "Aigu ou chronique ?",
+        "Toute hépatite aiguë impose l’anamnèse médicamenteuse."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Devant une **hépatite aiguë**, l’anamnèse médicamenteuse est la première étape (statines, antibiotiques, AINS, phytothérapie…). La **stéatohépatite** (MASH) donne une cytolyse chronique modérée, pas un tableau aigu."
+      },
+      "lessonLinks": [
+        "foie-aigues"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCMM-004",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [
+        "hépatite B",
+        "sérologie",
+        "mutant pré-core"
+      ],
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Homme vietnamien transaminases augmentées BLABLA … Sérologie de l’hépatite B chronique active (2 réponses)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ag Hbs+ ; Ag Hbe + ; IgG Hbc + ; Ac Hbe - ; Ac Hbs-",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Ag Hbs + ; Ag Hbe - ; IgG Hbc +; Ac Hbe +; Ac Hbs-",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Ag Hbs +, IgM Hbc + ..."
+        },
+        {
+          "key": "D",
+          "text": "Ag Hbs - ..."
+        },
+        {
+          "key": "E",
+          "text": "Ag Hbs - …"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 74,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "21"
+        }
+      ],
+      "duplicateGroup": "foie-hbv-serologie",
+      "hints": [
+        "Chronique : quel antigène persiste ?",
+        "IgM ou IgG anti-HBc ?",
+        "Un virus peut répliquer sans AgHBe (mutant pré-core)."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Hépatite B **chronique** : **AgHBs +** > 6 mois, **IgG anti-HBc +**, anti-HBs −. Forme « sauvage » : AgHBe + ; forme **mutant pré-core** (fréquente en Asie et en Méditerranée) : AgHBe − / anti-HBe + mais **ADN viral élevé**. Les IgM anti-HBc signent une hépatite aiguë (ou une réactivation)."
+      },
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-016",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "autoimmunes",
+      "tags": [
+        "hépatite auto-immune"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Femme jeune, présence d'une aménorrhée, arthralgies, ictère",
+      "options": [
+        {
+          "key": "A",
+          "text": "Déficit en alpha 1 antitrypsine"
+        },
+        {
+          "key": "B",
+          "text": "Hépatite auto-immune",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Hémochromatose"
+        },
+        {
+          "key": "D",
+          "text": "Hépatite aigue"
+        },
+        {
+          "key": "E",
+          "text": "hépatite chronique"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 74,
+          "section": "LECLERCQ — hépato adulte",
+          "originalNumber": "22"
+        }
+      ],
+      "duplicateGroup": "foie-hai",
+      "hints": [
+        "Terrain : femme jeune.",
+        "Signes extra-hépatiques : articulations, aménorrhée.",
+        "Quel bilan biologique : IgG, anticorps…"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Hépatite auto-immune** : femme jeune (ou ménopausée), arthralgies, aménorrhée, ictère ; **IgG élevées**, auto-anticorps (anti-muscle lisse/anti-actine, AAN pour le type 1 ; anti-LKM1 pour le type 2) ; biopsie : hépatite d’interface à **plasmocytes**. Traitement : **corticoïdes ± azathioprine**."
+      },
+      "lessonLinks": [
+        "foie-autoimmunes"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-001",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [],
+      "clinical": true,
+      "difficulty": 1,
+      "caseId": "foie-hemochromatose-57",
+      "caseStep": 1,
+      "type": "qroc",
+      "stem": "Homme de 57 ans, dont on donne le détail de la sérologie : fer sérique élevé, ferritine à 600, saturation de la transferrine à 75% (autres infos et valeurs normales données, mais c’était le plus important à retenir).\na. Laquelle de ces données nous indique le plus clairement que c’est une hémochromatose?",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "La même question est retranscrite une seconde fois (n° 90, p. 121), avec la même réponse."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 118,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "86 a"
+        },
+        {
+          "file": "compilation",
+          "page": 121,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "90"
+        }
+      ],
+      "duplicateGroup": "foie-hemochromatose-cst",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Coefficient de saturation de la transferrine > 45 %"
+        ],
+        "keywords": [
+          "saturation de la transferrine",
+          "45 %"
+        ],
+        "optional": [
+          "La ferritine reflète la quantité de fer mais est peu spécifique (inflammation, syndrome métabolique, alcool)"
+        ],
+        "majorErrors": [
+          "La ferritine seule"
+        ],
+        "exampleAnswer": "La saturation de la transferrine à 75 % (> 45 %)."
+      },
+      "hints": [
+        "La ferritine est-elle spécifique ?",
+        "Quel paramètre mesure le fer circulant disponible ?",
+        "Seuil de 45 %."
+      ],
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-002",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [],
+      "clinical": true,
+      "difficulty": 2,
+      "caseId": "foie-hemochromatose-57",
+      "caseStep": 2,
+      "type": "qroc",
+      "stem": "b. Expliquer la physiopathologie de ce phénomène :",
+      "stemNote": "Suite du cas précédent (hémochromatose, saturation de la transferrine à 75 %).",
+      "answerStatus": "disputed",
+      "answerNote": "La réponse rouge (« les transferrines saturées ne peuvent plus transporter le fer dans les cellules ») se termine par un point d’interrogation et ne décrit pas le mécanisme reconnu : déficit en hepcidine → absorption intestinale excessive du fer.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 118,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "86 b"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Mutation HFE (C282Y homozygote) → déficit en hepcidine",
+          "Absorption intestinale du fer et libération par les macrophages non freinées (ferroportine active)",
+          "Saturation de la transferrine → fer non lié à la transferrine, capté par foie, pancréas, cœur"
+        ],
+        "keywords": [
+          "hepcidine",
+          "ferroportine",
+          "HFE",
+          "C282Y",
+          "absorption duodénale"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Dans l’hémochromatose HFE, l’hepcidine est trop basse : la ferroportine des entérocytes et des macrophages reste active, le fer est absorbé en excès. La transferrine se sature et le fer non lié se dépose dans le foie, le pancréas, le cœur."
+      },
+      "hints": [
+        "Quelle hormone hépatique freine l’absorption du fer ?",
+        "Sur quelle protéine agit-elle ?",
+        "Où se dépose le fer en excès ?"
+      ],
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-003",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "autoimmunes",
+      "tags": [],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Femme 50 ans icterique depuis peu, prurit progressive depuis un certain temps. Maux de tête pour lesquels elle prenait du paracétamol\na. Quel examen vous faits en première intention?\nb. Pourquoi?",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse rouge : biologie hépatique (ALT/AST, bilirubine totale/directe/indirecte, PAL, GGT) pour voir la fonction hépatique et rechercher les signes de cholestase. Des étudiants discutent ensuite (sérologies virales, auto-anticorps, hépatite auto-immune).",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 118,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "87 a–b"
+        }
+      ],
+      "duplicateGroup": "foie-cbp-cas",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Bilan hépatique : transaminases, PAL, GGT, bilirubine totale et conjuguée (± INR, albumine)",
+          "But : confirmer et typer l’atteinte (cholestase ou cytolyse)"
+        ],
+        "keywords": [
+          "PAL",
+          "GGT",
+          "bilirubine conjuguée",
+          "cholestase"
+        ],
+        "optional": [
+          "Échographie hépatobiliaire ensuite (dilatation des voies biliaires ?)",
+          "Anticorps anti-mitochondries (M2) si cholestase sans obstacle"
+        ],
+        "majorErrors": [
+          "Imagerie en coupe avant toute biologie"
+        ],
+        "exampleAnswer": "Une biologie hépatique complète (ALT/AST, PAL, GGT, bilirubine totale et conjuguée) pour confirmer une cholestase ; puis échographie, et anticorps anti-mitochondries (CBP) chez cette femme de 50 ans prurigineuse."
+      },
+      "hints": [
+        "Prurit + ictère chez une femme de 50 ans.",
+        "Cytolyse ou cholestase ?",
+        "Quels enzymes définissent une cholestase ?"
+      ],
+      "lessonLinks": [
+        "foie-autoimmunes"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-004",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "c. Sérologie d’une personne avec d’une hépatite B chronique active",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 118,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "87 c"
+        }
+      ],
+      "duplicateGroup": "foie-hbv-serologie",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "AgHBs +, AgHBe +, ADN viral +, IgG anti-HBc + (forme sauvage)",
+          "AgHBs +, anti-HBe +, ADN viral +, IgG anti-HBc + (mutant pré-core)"
+        ],
+        "keywords": [
+          "AgHBs",
+          "ADN VHB",
+          "IgG anti-HBc",
+          "AgHBe",
+          "mutant pré-core"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "AgHBs +, IgG anti-HBc +, ADN viral détectable ; AgHBe + (forme sauvage) ou anti-HBe + (mutant pré-core)."
+      },
+      "hints": [
+        "Chronique : quel marqueur persiste plus de 6 mois ?",
+        "Active : quel marqueur de réplication ?",
+        "Pensez au mutant pré-core."
+      ],
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-005",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Une patiente de 39 ans vient vous voir car elle souhaite faire un régime (1m59 pour 80kg), la biologie indique une élévation des alt et ast, quelles recherches et dans quel ordre ?",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse rouge d’un étudiant : glycémie (syndrome métabolique), bilan lipidique, échographie du foie (stéatose), évaluation du risque cardiovasculaire, puis prise en charge du surpoids (sport, apport énergétique, moins de fructose). Il doute lui-même de l’utilité des sérologies virales.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 118,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "6"
+        }
+      ],
+      "duplicateGroup": "foie-masld",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Exclure les autres causes : alcool, médicaments, sérologies VHB/VHC, ferritine et saturation",
+          "Rechercher le syndrome métabolique : glycémie/HbA1c, bilan lipidique, tension",
+          "Échographie hépatique (stéatose)",
+          "Évaluer la fibrose : FIB-4 puis élastométrie si besoin"
+        ],
+        "keywords": [
+          "stéatose",
+          "syndrome métabolique",
+          "FIB-4",
+          "élastométrie"
+        ],
+        "optional": [
+          "Régime progressif, activité physique, perte de 7–10 % du poids"
+        ],
+        "majorErrors": [
+          "Conclure à une stéatose sans écarter les autres causes",
+          "Oublier l’évaluation de la fibrose"
+        ],
+        "exampleAnswer": "Écarter les autres causes (alcool, médicaments, VHB, VHC, fer), rechercher un syndrome métabolique (glycémie, lipides, TA), échographie hépatique pour la stéatose, puis FIB-4 et élastométrie pour la fibrose ; enfin mesures hygiéno-diététiques."
+      },
+      "hints": [
+        "Une stéatose est un diagnostic d’exclusion.",
+        "Quels facteurs métaboliques rechercher ?",
+        "Comment estimer la fibrose sans biopsie ?"
+      ],
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-006",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Lors de perturbations chroniques, citez les signes biologiques d’HTP. :",
+      "answerStatus": "proposed",
+      "answerNote": "Annotations vertes : hypoplaquettose, ammoniémie, augmentation des Ig. L’hypoalbuminémie et les troubles de la coagulation, ajoutés en rouge, sont présentés comme des signes de perte de fonction (insuffisance hépatocellulaire).",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 118,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "7"
+        }
+      ],
+      "duplicateGroup": "foie-htp-bio",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Hypoplaquettose (hypersplénisme)",
+          "Hyperammoniémie (shunts)",
+          "Hypergammaglobulinémie / augmentation des Ig (shunts)"
+        ],
+        "keywords": [
+          "hypoplaquettose",
+          "ammoniémie",
+          "immunoglobulines"
+        ],
+        "optional": [
+          "Leucopénie (hypersplénisme)"
+        ],
+        "majorErrors": [
+          "Confondre avec les signes d’insuffisance hépatocellulaire (albumine, INR, facteur V)"
+        ],
+        "exampleAnswer": "Hypoplaquettose, hyperammoniémie et augmentation des immunoglobulines."
+      },
+      "hints": [
+        "Rate et shunts.",
+        "Trois paramètres.",
+        "Ne confondez pas avec l’insuffisance hépatocellulaire."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-007",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Cholestase chronique, INR augmenté. Expliquer pourquoi il est augmenté en minimum 4 lignes.",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 119,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "9"
+        }
+      ],
+      "duplicateGroup": "foie-cholestase-inr",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Malabsorption de la vitamine K (pas d’acides biliaires dans l’intestin) → défaut des facteurs II, VII, IX, X",
+          "Atteinte hépatocellulaire secondaire (acides biliaires toxiques, cirrhose biliaire) → baisse de synthèse des facteurs"
+        ],
+        "keywords": [
+          "vitamine K",
+          "acides biliaires",
+          "vitamines liposolubles",
+          "insuffisance hépatocellulaire"
+        ],
+        "optional": [
+          "Test de Koller : correction de l’INR par vitamine K IV = carence ; facteur V normal = pas d’insuffisance hépatique"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Sans acides biliaires dans l’intestin, la vitamine K (liposoluble) est mal absorbée : les facteurs vitamine K-dépendants baissent. Et les acides biliaires retenus lèsent les hépatocytes, qui synthétisent moins de facteurs."
+      },
+      "hints": [
+        "Quelle vitamine est liposoluble ?",
+        "Qui permet l’absorption des graisses ?",
+        "Deux mécanismes : absorption et synthèse."
+      ],
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-008",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [
+        "hépatite B",
+        "réplication",
+        "ADN VHB"
+      ],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Dans le cas d’une hépatite B, quel(s) indicateur(s) sérique(s) vous indiquent une réplication virale active ? (2 lignes)",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 119,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "10"
+        }
+      ],
+      "duplicateGroup": "foie-hbv-replication",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "ADN du VHB (charge virale)",
+          "AgHBe (si virus sauvage)"
+        ],
+        "keywords": [
+          "ADN viral",
+          "AgHBe"
+        ],
+        "optional": [
+          "L’AgHBs signe l’infection, pas la réplication"
+        ],
+        "majorErrors": [
+          "Citer seulement l’AgHBs"
+        ],
+        "exampleAnswer": "L’ADN du VHB et l’AgHBe (sauf mutant pré-core)."
+      },
+      "hints": [
+        "Quel marqueur mesure directement le virus ?",
+        "Quel antigène est sécrété quand le virus se multiplie ?",
+        "Attention au mutant pré-core."
+      ],
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-009",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "aigues",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Quels sont les 4 facteurs de gravité de l’hépatite aiguë qui nécessitent une prise en charge dans un centre spécialisé ?",
+      "answerStatus": "disputed",
+      "answerNote": "Réponse rouge : douleurs abdominales violentes, vomissements persistants, confusion/agitation/coma, INR augmenté (trouble de la coagulation) et NH4. Les critères habituels de gravité sont surtout la baisse du facteur V / la hausse de l’INR et l’encéphalopathie ; douleurs et vomissements ne sont pas des critères reconnus.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 119,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "11"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Baisse du TP / facteur V < 50 % (INR élevé) = hépatite aiguë sévère",
+          "Encéphalopathie hépatique (confusion, astérixis, coma) = hépatite fulminante",
+          "Hypoglycémie",
+          "Insuffisance rénale, acidose lactique (paracétamol)"
+        ],
+        "keywords": [
+          "facteur V",
+          "INR",
+          "encéphalopathie",
+          "hypoglycémie"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "TP ou facteur V < 50 % (INR augmenté), encéphalopathie (confusion, flapping), hypoglycémie et insuffisance rénale ou acidose : transfert vers un centre de transplantation."
+      },
+      "hints": [
+        "Quel examen mesure la fonction de synthèse en aigu ?",
+        "Quel signe neurologique définit l’hépatite fulminante ?",
+        "Le foie fabrique aussi du glucose."
+      ],
+      "lessonLinks": [
+        "foie-aigues"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-010",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [
+        "hépatite B",
+        "réplication",
+        "ADN VHB"
+      ],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Éléments à la prise de sang qui évoquent une hépatite B active, que le virus se réplique (2 lignes)",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [
+        "Discussion : « HBe pas forcément présent, par exemple dans la chronique à HBe− » ; « Ag HBs signe une infection en cours »."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 119,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "12"
+        }
+      ],
+      "duplicateGroup": "foie-hbv-replication",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "ADN du VHB",
+          "AgHBe (virus sauvage)"
+        ],
+        "keywords": [
+          "ADN viral",
+          "AgHBe"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "ADN du VHB détectable et AgHBe positif (sauf mutant pré-core, où seul l’ADN témoigne de la réplication)."
+      },
+      "hints": [
+        "Deux marqueurs.",
+        "Lequel reste fiable chez un mutant pré-core ?",
+        "L’AgHBs signe l’infection."
+      ],
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-011",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [
+        "cholestase",
+        "INR",
+        "vitamine K"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "caseId": "foie-cholestase-inr-86",
+      "caseStep": 1,
+      "type": "qroc",
+      "stem": "Patiente avec cholestase chronique, GGT et Phosphatases alcalines augmentées, bilirubines totale et conjuguée augmentées, INR augmenté :\n1) Raisons possibles de l’augmentation de l’INR ?",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 119,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "86 (1)"
+        }
+      ],
+      "duplicateGroup": "foie-cholestase-inr",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Malabsorption des graisses et de la vitamine K (pas d’acides biliaires dans la lumière) → hypovitaminose K",
+          "Reflux des acides biliaires toxiques → insuffisance hépatocellulaire → baisse du facteur V et des autres facteurs"
+        ],
+        "keywords": [
+          "vitamine K",
+          "acides biliaires",
+          "facteur V"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Soit une carence en vitamine K par malabsorption (pas d’acides biliaires dans l’intestin), soit une insuffisance hépatocellulaire due à la toxicité des acides biliaires."
+      },
+      "hints": [
+        "Absorption ou synthèse ?",
+        "Liposoluble.",
+        "Le facteur V sépare les deux."
+      ],
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-012",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [
+        "facteur V",
+        "test de Koller"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "caseId": "foie-cholestase-inr-86",
+      "caseStep": 2,
+      "type": "qroc",
+      "stem": "2) Que fait-on pour confirmer ces raisons ?",
+      "stemNote": "Suite du cas précédent (cholestase chronique avec INR augmenté).",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse rouge : doser les transaminases et le facteur V (versant insuffisance hépatocellulaire). Un étudiant ajoute le dosage des vitamines liposolubles.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 120,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "86 (2)"
+        }
+      ],
+      "duplicateGroup": "foie-cholestase-inr",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Doser le facteur V (normal si carence en vitamine K, bas si insuffisance hépatocellulaire)",
+          "Test de Koller : vitamine K IV puis contrôle de l’INR (correction = carence)"
+        ],
+        "keywords": [
+          "facteur V",
+          "vitamine K IV",
+          "test de Koller"
+        ],
+        "optional": [
+          "Facteurs II, VII, X bas avec facteur V normal = carence en vitamine K"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Doser le facteur V (non vitamine K-dépendant) et faire un test de Koller : si l’INR se corrige après vitamine K IV et que le facteur V est normal, c’était une carence ; sinon, une insuffisance hépatocellulaire."
+      },
+      "hints": [
+        "Quel facteur n’est pas vitamine K-dépendant ?",
+        "Que se passe-t-il si on administre la vitamine K ?",
+        "Un test thérapeutique."
+      ],
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QCM-017",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [
+        "hépatite A",
+        "cytolyse chronique"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Transaminases perturbées depuis 1an, une qu’on peut éliminer direct :",
+      "stemNote": "QCM posé dans la partie QROC.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hépatite A",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Hépatite B"
+        },
+        {
+          "key": "C",
+          "text": "Hépatite C"
+        },
+        {
+          "key": "D",
+          "text": "Hémochromatose"
+        },
+        {
+          "key": "E",
+          "text": "Cholangite biliaire primitive"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 120,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "87"
+        }
+      ],
+      "hints": [
+        "Perturbation depuis un an : aigu ou chronique ?",
+        "Quelle hépatite virale ne devient jamais chronique ?",
+        "Transmission oro-fécale."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "L’**hépatite A** n’évolue **jamais vers la chronicité** (comme l’hépatite E chez l’immunocompétent). Une cytolyse chronique fait rechercher VHB, VHC, alcool, stéatose, hémochromatose, auto-immunité, Wilson, médicaments."
+      },
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-013",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "caseId": "foie-htp-88",
+      "caseStep": 1,
+      "type": "qroc",
+      "stem": "Cirrhose ethylique, qu’est ce qui nous fait penser à l’apparition d’une hypertension portale :",
+      "stemNote": "Liste retranscrite : 1. Hypersplénisme (splénomégalie et hypoplaquettose) ; 2. Varices oesoph ; 3. Ascite/oedèmes ; 4. tête de méduse ; 5. Signes bio de shunt.",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse rouge : « signes biologiques de l’HTP (hypoplaquettose / ammoniémie / hypergammaglobulinémie) », avec de nombreux votes (+1) sur l’hypoplaquettose, l’hyperammoniémie et les immunoglobulines hautes.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 120,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "88 (1)"
+        }
+      ],
+      "duplicateGroup": "foie-htp-bio",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Signes biologiques : hypoplaquettose, hyperammoniémie, hypergammaglobulinémie",
+          "Signes cliniques : splénomégalie, circulation collatérale, ascite, varices"
+        ],
+        "keywords": [
+          "hypoplaquettose",
+          "ammoniémie",
+          "immunoglobulines",
+          "splénomégalie"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Biologiquement une hypoplaquettose, une hyperammoniémie et une hypergammaglobulinémie ; cliniquement une splénomégalie, une circulation collatérale et une ascite."
+      },
+      "hints": [
+        "Rate, shunts, ascite.",
+        "Quels paramètres biologiques ?",
+        "Lesquels sont des signes d’insuffisance hépatocellulaire, à écarter ?"
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-014",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "caseId": "foie-htp-88",
+      "caseStep": 2,
+      "type": "qroc",
+      "stem": "Comment confirmer l’hypertension portale ?",
+      "stemNote": "Suite du cas précédent ; « il y avait 2 lignes ».",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse d’un étudiant (non marquée en rouge) : écho-doppler (dilatation portale, sens du flux, ascite, hépatosplénomégalie) et mesure du gradient porto-sus-hépatique par voie transjugulaire, qui mesure surtout la sévérité.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 120,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "88 (2)"
+        }
+      ],
+      "duplicateGroup": "foie-htp-confirmation",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Écho-doppler (signes indirects : dilatation porte, flux hépatofuge, splénomégalie, ascite, voies de dérivation)",
+          "Mesure du gradient de pression porto-sus-hépatique par voie transjugulaire (HTP si > 5, significative ≥ 10 mmHg)"
+        ],
+        "keywords": [
+          "écho-doppler",
+          "gradient porto-sus-hépatique",
+          "transjugulaire"
+        ],
+        "optional": [
+          "Endoscopie : varices œsophagiennes = preuve indirecte"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "L’écho-doppler en première ligne, et la mesure du gradient porto-sus-hépatique par voie transjugulaire, qui confirme et quantifie l’HTP."
+      },
+      "hints": [
+        "Un examen non invasif.",
+        "Un examen invasif par voie veineuse.",
+        "Seuil de 10 mmHg."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-015",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "autoimmunes",
+      "tags": [],
+      "clinical": true,
+      "difficulty": 2,
+      "caseId": "foie-cbp-56",
+      "caseStep": 1,
+      "type": "qroc",
+      "stem": "Femme de 56 ans avec une sécheresse buccale, un prurit depuis 6 mois, et un leger ictere depuis 1 mois (plus au moins). Elle prend parfois du paracétamol pour ses maux de tête. Notre première hypothèse est la Cholangite Sclérosante Primitive ou la Cholangite Biliaire Primitive. Laquelle est plus probable et pourquoi?",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 120,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "89 (1)"
+        }
+      ],
+      "duplicateGroup": "foie-cbp-cas",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Cholangite biliaire primitive",
+          "Femme d’âge moyen, prurit précoce, ictère tardif",
+          "Syndrome sec (Gougerot-Sjögren) associé"
+        ],
+        "keywords": [
+          "CBP",
+          "Sjögren",
+          "prurit",
+          "anticorps anti-mitochondries"
+        ],
+        "optional": [
+          "Confirmer par les anticorps anti-mitochondries M2 et les PAL"
+        ],
+        "majorErrors": [
+          "CSP sans argument (homme jeune, RCUH)"
+        ],
+        "exampleAnswer": "La CBP : femme de 56 ans, prurit précoce puis ictère tardif, et sécheresse buccale évoquant un syndrome de Sjögren, fréquemment associé à la CBP. La CSP touche plutôt l’homme jeune avec une MICI."
+      },
+      "hints": [
+        "Sexe et âge.",
+        "Sécheresse buccale : quelle maladie auto-immune associée ?",
+        "La CSP s’associe surtout aux MICI."
+      ],
+      "lessonLinks": [
+        "foie-autoimmunes"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-016",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "autoimmunes",
+      "tags": [],
+      "clinical": true,
+      "difficulty": 2,
+      "caseId": "foie-cbp-56",
+      "caseStep": 2,
+      "type": "qroc",
+      "stem": "Quels sont 2 autres diagnostics différentiels possibles dans ce cas? Et pourquoi sont-ils moins probables que la CBP et la CSP?",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse rouge : hépatite auto-immune de type 1 (peu probable car pas d’arthralgie) et hépatite au paracétamol (« normalement plus aiguë, non ? »).",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 121,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "89 (2)"
+        }
+      ],
+      "duplicateGroup": "foie-cbp-cas",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Hépatite auto-immune : tableau plutôt cytolytique, IgG élevées",
+          "Hépatite médicamenteuse (paracétamol) : tableau aigu, cytolytique, à forte dose ; pas un prurit de 6 mois"
+        ],
+        "keywords": [
+          "hépatite auto-immune",
+          "paracétamol",
+          "cholestase",
+          "cytolyse"
+        ],
+        "optional": [
+          "Obstacle biliaire (lithiase, tumeur) à éliminer par échographie"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Une hépatite auto-immune (plutôt cytolytique, avec IgG élevées) et une hépatite médicamenteuse au paracétamol (aiguë, cytolytique, dose-dépendante) : toutes deux cadrent mal avec une cholestase prurigineuse de 6 mois."
+      },
+      "hints": [
+        "Le paracétamol est mentionné dans l’énoncé.",
+        "Une autre maladie auto-immune du foie.",
+        "Cholestase ou cytolyse ?"
+      ],
+      "lessonLinks": [
+        "foie-autoimmunes"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-017",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [
+        "hépatite B",
+        "réplication",
+        "ADN VHB"
+      ],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Quel est le dosage le plus fiable pour une hépatite B active? (réponse en 1 ligne)",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 121,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "foie-hbv-replication",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "ADN du VHB (virémie)"
+        ],
+        "keywords": [
+          "ADN viral",
+          "charge virale"
+        ],
+        "optional": [
+          "L’AgHBe peut être négatif malgré une réplication (mutant pré-core)"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "La charge virale (ADN du VHB), plus fiable que l’AgHBe à cause des mutants pré-core."
+      },
+      "hints": [
+        "Un marqueur direct du virus.",
+        "Pourquoi l’AgHBe ne suffit-il pas ?",
+        "Mutant pré-core."
+      ],
+      "lessonLinks": [
+        "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-018",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 3,
+      "type": "qroc",
+      "stem": "Comment pouvez-vous voir si sa maladie hépatique a évolué au stade de cirrhose? (max 15 lignes de réponse)",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse rouge détaillée : clinique (ascite, érythrose palmaire, angiomes stellaires, leuconychie), signes d’HTP (varices, splénomégalie), échographie, score de Child-Pugh, Fibroscan ou biopsie, signes biologiques de shunt, d’HTP et de dysfonction.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 121,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Clinique : signes d’insuffisance hépatocellulaire et d’HTP (ascite, splénomégalie, circulation collatérale, angiomes stellaires, érythrose palmaire)",
+          "Biologie : hypoplaquettose, hypergammaglobulinémie, hyperammoniémie ; albumine, INR, bilirubine",
+          "Imagerie : foie dysmorphique bosselé, signes d’HTP à l’échographie-doppler",
+          "Fibrose : élastométrie (Fibroscan), scores (FIB-4) ; biopsie si doute",
+          "Endoscopie : varices œsophagiennes"
+        ],
+        "keywords": [
+          "élastométrie",
+          "hypoplaquettose",
+          "varices",
+          "Child-Pugh",
+          "biopsie"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Clinique (ascite, splénomégalie, circulation collatérale, angiomes stellaires), biologie (plaquettes basses, gammaglobulines hautes, albumine, INR), échographie (foie bosselé, signes d’HTP), élastométrie (> 12–15 kPa) et endoscopie (varices) ; biopsie si doute."
+      },
+      "hints": [
+        "Clinique, biologie, imagerie, endoscopie.",
+        "Un examen non invasif mesure la dureté du foie.",
+        "Quel est l’examen de référence en cas de doute ?"
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-HEPATO-QROC-019",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Quel est l’examen qui confirme le mieux l’HTP (1 point) ?",
+      "answerStatus": "disputed",
+      "answerNote": "La réponse rouge hésite : « écho-doppler ou gradient ici ? ». L’écho-doppler donne une idée indirecte de l’augmentation de pression ; la mesure du gradient porto-sus-hépatique localise le bloc et renseigne sur la sévérité.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 121,
+          "section": "LECLERCQ — QROC",
+          "originalNumber": "100"
+        }
+      ],
+      "duplicateGroup": "foie-htp-confirmation",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Mesure du gradient de pression porto-sus-hépatique (voie transjugulaire)"
+        ],
+        "keywords": [
+          "gradient porto-sus-hépatique",
+          "transjugulaire"
+        ],
+        "optional": [
+          "L’écho-doppler est l’examen de première ligne, mais indirect"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "La mesure du gradient de pression porto-sus-hépatique par cathétérisme transjugulaire (HTP si > 5 mmHg, cliniquement significative ≥ 10 mmHg)."
+      },
+      "hints": [
+        "Une mesure directe de pression.",
+        "Par quelle veine accède-t-on aux veines sus-hépatiques ?",
+        "Seuil de 10 mmHg."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    }
+  ]
+}

@@ -64,7 +64,7 @@ Un chapitre correspond à **un organe ou un grand ensemble physiopathologique** 
 | 6 | `procto` | Anus et proctologie | intégré (15 questions, 4 leçons) |
 | 7 | `biliaire` | Voies biliaires | intégré (49 questions, 5 leçons) |
 | 8 | `pancreas` | Pancréas | intégré (44 questions, 4 leçons) |
-| 9 | `foie` | Foie | à intégrer |
+| 9 | `foie` | Foie | intégré (116 questions, 8 leçons) |
 | 10 | `urgences` | Abdomen aigu et chirurgie générale | à intégrer |
 | 11 | `pediatrie` | Pédiatrie digestive (toutes les questions d’enfant, voir § 6) | à intégrer |
 | 12 | `pharmaco` | Pharmacologie digestive | à intégrer |
@@ -183,7 +183,29 @@ La question pédiatrique sur la mucoviscidose (stéatorrhée du nourrisson) n’
 
 Les rectorragies « attribuées aux hémorroïdes » restent dans Côlon et rectum (elles se résolvent par la coloscopie) ; les anémies « dues aux hémorroïdes » restent dans Intestin grêle (carences) ; les fissures de l’enfant iront dans Pédiatrie.
 
-Les questions de chirurgie hépato-bilio-pancréatique de l’ancien titulaire (section BERTRAND) sont dans un fichier source dédié (`nd-bertrand.json`), marquées `formerTeacher`. Seules les questions biliaires y sont pour l’instant ; les questions pancréas et foie de la même section rejoindront ce fichier avec leurs chapitres.
+**Foie**
+
+| `id` | Titre |
+|---|---|
+| `bilan` | Tests hépatiques, bilirubine, cholestase et INR |
+| `hepatites` | Hépatites virales |
+| `aigues` | Hépatite aiguë : médicaments, paracétamol, grossesse |
+| `metaboliques` | Stéatose (MASLD), hémochromatose, Wilson |
+| `autoimmunes` | Hépatite auto-immune et cholangite biliaire primitive |
+| `cirrhose` | Cirrhose, hypertension portale et complications |
+| `tumeurs` | Tumeurs et lésions focales du foie |
+| `chirurgie` | Chirurgie hépatique, transplantation et rate |
+
+Choix faits pour ce chapitre (à reprendre tels quels pour ENDOCRINO ACADEMY) :
+- **Discipline** : les questions d’hépatologie adulte (Leclercq, ou section « hépato » d’un examen) prennent la discipline `HEPATO` ; celles de chirurgie restent `CHIR`, celles des « Cliniques » `CLIN`.
+- **Nouveau fichier source** `nd-leclercq.json` pour la section non datée de l’enseignant (QCM et QROC), comme `nd-bertrand.json`.
+- **La rate** n’a pas de chapitre : ses quelques questions (splénectomie, anévrysme splénique) sont rangées dans le sous-chapitre `chirurgie` du Foie, à côté de l’hypertension portale et de la transplantation.
+- **Les questions identiques** posées plusieurs fois (même énoncé, même section ou autre session) sont **toutes gardées**, reliées par un `duplicateGroup` : la répétition renseigne sur ce que l’enseignant aime interroger.
+- **Les QROC en plusieurs temps** (a, b, c… d’un même cas) sont des questions distinctes reliées par `caseId` et `caseStep`.
+- **Une même QROC retranscrite deux fois dans une session** (liste récapitulative + version numérotée) n’est saisie qu’une fois, avec deux entrées de `provenance`.
+- Les questions de foie de l’**enfant** (atrésie des voies biliaires, hépatite auto-immune d’un adolescent suivi en pédiatrie, ictère brutal) iront dans Pédiatrie ; celles de **pharmacologie** (acide ursodésoxycholique, effet de premier passage hépatique) dans Pharmacologie.
+
+Les questions de chirurgie hépato-bilio-pancréatique de l’ancien titulaire (section BERTRAND) sont dans un fichier source dédié (`nd-bertrand.json`), marquées `formerTeacher`. Elles couvrent désormais les chapitres Voies biliaires, Pancréas et Foie.
 
 Les `id` de sous-chapitre sont **locaux au chapitre** : `cancer` peut exister dans plusieurs chapitres.
 

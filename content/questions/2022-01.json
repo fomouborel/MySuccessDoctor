@@ -1,5 +1,5 @@
 {
-  "source": "Examen de janvier 2022 (Compilation p.31–41) — questions du chapitre Œsophage, Estomac et duodénum, Intestin grêle",
+  "source": "Examen de janvier 2022 (Compilation p.31–41) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Voies biliaires, Pancréas, Foie",
   "questions": [
     {
       "id": "DIGEST-2022-01-CHIR-QCM-001",
@@ -2299,6 +2299,479 @@
       },
       "lessonLinks": [
         "panc-aigue"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-CHIR-QCMM-002",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "CHIR",
+      "teacher": "Bertrand",
+      "formerTeacher": true,
+      "chapter": "foie",
+      "subchapter": "tumeurs",
+      "tags": [
+        "carcinome hépatocellulaire",
+        "transplantation",
+        "radiofréquence"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Bertrand: homme de 56 ans avec cirrhose hépatique alcoolique abstinent depuis 2 ans (je pense) consulte et on voit une lésion nodulaire (possible?) >3cm au niveau hépatique et une rate >16cm. On l’envoie faire une IRM et on dose l'alpha foetoprotéine. AFP=25 (NL=10, la valeur normale était donnée à l'examen ;) ) et l’IRM confirme la lésion 3cm avec caractéristiques atypiques (hyperartériémie et washout) Quelle est l’attitude à avoir? 2 réponses à donner",
+      "options": [
+        {
+          "key": "A",
+          "text": "On l’envoie chez l’oncologue pour une prise en charge systémique, la cirrhose hépatique étant une contre-indication à la greffe hépatique"
+        },
+        {
+          "key": "B",
+          "text": "On l'envoie faire une transplantation hépatique",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "On peut envisager une résection hépatique vu qu’il n’y a pas d’hypertension portale"
+        },
+        {
+          "key": "D",
+          "text": "En attendant la transplantation, on peut traiter la lésion du patient par radiofréquence",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Suivi échographique tous les 6 mois, la lésion étant encore trop petite pour pouvoir en conclure quoi que ce soit (quelque chose comme ça)"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 34,
+          "section": "Janvier 2022 — Bertrand",
+          "originalNumber": "17"
+        }
+      ],
+      "duplicateGroup": "foie-chc-traitement",
+      "hints": [
+        "Une rate de 16 cm signe quoi ?",
+        "Hyperartérialisation + wash-out sur cirrhose : diagnostic posé ?",
+        "Que faire pendant l’attente de greffe ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Lésion de 3 cm avec **hyperartérialisation et wash-out** sur cirrhose : **CHC** certain sans biopsie. La **splénomégalie** traduit une **HTP**, qui contre-indique une grande résection. Dans les critères de Milan : **transplantation**, avec traitement d’attente (**radiofréquence**, chimio-embolisation)."
+      },
+      "lessonLinks": [
+        "foie-tumeurs",
+        "foie-chirurgie"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-ANAPATH-QCM-003",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "ANAPATH",
+      "chapter": "foie",
+      "subchapter": "metaboliques",
+      "tags": [
+        "stéatohépatite alcoolique",
+        "histologie"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Ana path : Image d’une biopsie hépatique d’un patient alcoolique (qu’on avait pas finalement). Quelles sont les caractéristiques histologiques retrouvées dans ce cas ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Infiltration plasmocytaires surtout sur la surface portale avec stéatose"
+        },
+        {
+          "key": "B",
+          "text": "Stéatose et ballonisation"
+        },
+        {
+          "key": "C",
+          "text": "Stéatose, ballonisation, inflammation lobulaire et satellitose",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Corps de Malloy Denk, hépatite portale"
+        },
+        {
+          "key": "E",
+          "text": "Stéatose, ballonisation, inflammation portale"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 36,
+          "section": "Janvier 2022 — Anatomo-pathologie",
+          "originalNumber": "37"
+        }
+      ],
+      "duplicateGroup": "foie-anapath-alcool",
+      "hints": [
+        "L’hépatite alcoolique est lobulaire, pas portale.",
+        "Que font les polynucléaires autour des hépatocytes ballonisés ?",
+        "Les plasmocytes portaux évoquent l’auto-immunité."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "**Stéatohépatite alcoolique** : stéatose macrovésiculaire, **ballonisation** hépatocytaire, corps de **Mallory-Denk**, inflammation **lobulaire** à polynucléaires neutrophiles entourant les hépatocytes (**satellitose**), fibrose péri-sinusoïdale « grillagée ». Une infiltration **plasmocytaire portale** évoque une hépatite auto-immune."
+      },
+      "lessonLinks": [
+        "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-HEPATO-QCM-001",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "décompensation",
+        "facteur déclenchant",
+        "alcool"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Patient avait une cirrhose compensée. Maintenant elle est décompensée, c’est quoi la raison la plus probable ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Infection bactérienne"
+        },
+        {
+          "key": "B",
+          "text": "Hémorragie digestive"
+        },
+        {
+          "key": "C",
+          "text": "Hépatite virale aiguë surajoutée"
+        },
+        {
+          "key": "D",
+          "text": "Hépatite toxique causée par prise de médicaments ou d’alcool",
+          "expected": true
+        },
+        {
+          "key": "E",
+          "text": "Hépatocarcinome"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 37,
+          "section": "Janvier 2022",
+          "originalNumber": "50"
+        }
+      ],
+      "hints": [
+        "Quelle est la cause la plus fréquente de cirrhose en Belgique ?",
+        "Que reprend souvent le patient ?",
+        "Les autres causes existent mais sont moins fréquentes."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Facteurs de décompensation à rechercher systématiquement : **alcool** (hépatite alcoolique) ou médicaments, **infection** (PBS), **hémorragie digestive**, CHC, thrombose porte, hépatite virale surajoutée. La réponse retenue est la prise d’alcool ou de médicaments."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-HEPATO-QCM-002",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [
+        "cirrhose",
+        "biologie",
+        "alcool"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Chez un patient alcoolique, quel marqueur permet de poser le diagnostic de cirrhose (valeurs présentes)",
+      "options": [
+        {
+          "key": "A",
+          "text": "AST et ALT élevé"
+        },
+        {
+          "key": "B",
+          "text": "Bilirubine totale élevé"
+        },
+        {
+          "key": "C",
+          "text": "Gamma GT élevé"
+        },
+        {
+          "key": "D",
+          "text": "Globuline élevé"
+        },
+        {
+          "key": "E",
+          "text": "Albumine abaissée",
+          "expected": true
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "La réponse rouge est E (albumine abaissée). Les QCM de Leclercq (« quel paramètre indique le passage à la cirrhose ») retiennent l’augmentation des gammaglobulines et l’hypoplaquettose : la proposition D (globulines élevées) pourrait être la réponse attendue. L’hypoalbuminémie traduit l’insuffisance hépatocellulaire et a d’autres causes (dénutrition).",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 37,
+          "section": "Janvier 2022",
+          "originalNumber": "62"
+        }
+      ],
+      "duplicateGroup": "foie-htp-bio",
+      "hints": [
+        "Les GGT et transaminases signent l’alcool, pas la cirrhose.",
+        "Comparez avec les QCM de Leclercq sur le passage à la cirrhose.",
+        "Signes de shunt et d’HTP."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Biologie évocatrice de cirrhose : **hypoplaquettose**, **hypergammaglobulinémie** (bloc bêta-gamma), puis signes d’insuffisance hépatocellulaire (albumine ↓, INR ↑, bilirubine ↑). Aucun marqueur isolé ne « pose » le diagnostic : on s’aide de l’élastométrie et de l’imagerie."
+      },
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-HEPATO-QROC-001",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "HEPATO",
+      "chapter": "foie",
+      "subchapter": "bilan",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "QO: Expliquer la cause de l’augmentation de l’INR dans la cholestase chronique",
+      "answerStatus": "inferred",
+      "answerNote": "Pas de réponse dans cette occurrence ; modèle repris des réponses rouges de la même question dans la partie QROC de Leclercq (p. 119–120).",
+      "quality": [],
+      "sourceComments": [
+        "Une autre ligne de la retranscription 2022 signale « un truc avec cholestase comme dans les anciens examens » (p. 41), sans énoncé."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 39,
+          "section": "Janvier 2022",
+          "originalNumber": "90"
+        },
+        {
+          "file": "compilation",
+          "page": 41,
+          "section": "Janvier 2022 — QROC Leclercq",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "foie-cholestase-inr",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Malabsorption de la vitamine K (absence d’acides biliaires dans l’intestin)",
+          "Insuffisance hépatocellulaire secondaire (acides biliaires toxiques)"
+        ],
+        "keywords": [
+          "vitamine K",
+          "acides biliaires",
+          "facteurs II VII IX X"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "La cholestase prive l’intestin d’acides biliaires : la vitamine K liposoluble n’est plus absorbée et les facteurs II, VII, IX, X baissent ; à la longue, la toxicité des acides biliaires altère aussi la synthèse hépatique."
+      },
+      "hints": [
+        "Liposoluble.",
+        "Qui émulsionne les graisses ?",
+        "Deux mécanismes."
+      ],
+      "lessonLinks": [
+        "foie-bilan"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-HEPATO-QROC-002",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "2 signes biologiques de shunts porto-systémiques",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 40,
+          "section": "Janvier 2022 — QROC Leclercq",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "foie-htp-bio",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Ammoniémie élevée",
+          "Immunoglobulines élevées"
+        ],
+        "keywords": [
+          "ammoniémie",
+          "immunoglobulines"
+        ],
+        "optional": [],
+        "majorErrors": [],
+        "exampleAnswer": "Hyperammoniémie et hypergammaglobulinémie."
+      },
+      "hints": [
+        "Un produit azoté d’origine intestinale.",
+        "Des antigènes intestinaux non filtrés.",
+        "Deux signes."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-HEPATO-QROC-003",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "cirrhose",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "(plus sure de la formulation) : qu’est ce qui prédit le risque de saignement des varices oesophagiennes ? C'était un truc du genre \"quelle situation est a haut risque d'hémorragie digestive haute sur varice œsophagienne\"",
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 40,
+          "section": "Janvier 2022 — QROC Leclercq",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "foie-vo-risque",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Sévérité de l’insuffisance hépatique (Child-Pugh élevé)",
+          "Ascite importante",
+          "Signes rouges (red spots) à l’endoscopie",
+          "Gradient porto-systémique ≥ 12 mmHg"
+        ],
+        "keywords": [
+          "Child-Pugh",
+          "signes rouges",
+          "taille des varices",
+          "gradient"
+        ],
+        "optional": [
+          "Grosses varices (taille)"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Le risque augmente avec la sévérité de la cirrhose (Child C, ascite), la taille des varices, les signes rouges à l’endoscopie et un gradient porto-sus-hépatique ≥ 12 mmHg."
+      },
+      "hints": [
+        "Endoscopie : aspect des varices.",
+        "Gravité de la cirrhose.",
+        "Mesure de pression."
+      ],
+      "lessonLinks": [
+        "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-HEPATO-QROC-004",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "HEPATO",
+      "teacher": "Leclercq",
+      "chapter": "foie",
+      "subchapter": "hepatites",
+      "tags": [],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "marqueurs de la réplication virale de l'hépatite B",
+      "answerStatus": "proposed",
+      "answerNote": "Réponse rouge : ADN viral et AgHBe ; l’étudiant hésite sur l’AgHBs, qui indique plutôt l’infection que la réplication.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 41,
+          "section": "Janvier 2022 — QROC Leclercq",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "foie-hbv-replication",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "ADN du VHB",
+          "AgHBe (virus sauvage)"
+        ],
+        "keywords": [
+          "ADN viral",
+          "AgHBe"
+        ],
+        "optional": [
+          "L’AgHBs témoigne de l’infection, pas de la réplication"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "L’ADN du VHB et l’AgHBe (sauf mutant pré-core)."
+      },
+      "hints": [
+        "Marqueur direct.",
+        "Antigène sécrété en phase réplicative.",
+        "Mutant pré-core."
+      ],
+      "lessonLinks": [
+        "foie-hepatites"
       ]
     }
   ]
