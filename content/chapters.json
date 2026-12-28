@@ -567,11 +567,53 @@
   {
     "id": "urgences",
     "title": "Abdomen aigu et chirurgie générale",
-    "short": "Appendicite, péritonite, occlusion, rate",
+    "short": "Appendicite, abdomen aigu et péritonite, occlusion, péri-opératoire et imagerie en urgence",
     "icon": "🚑",
-    "status": "pending",
-    "subchapters": [],
-    "lessons": []
+    "status": "available",
+    "subchapters": [
+      {
+        "id": "appendicite",
+        "title": "Appendicite aiguë et ses formes"
+      },
+      {
+        "id": "abdomen",
+        "title": "Abdomen aigu : défense, péritonite, perforation"
+      },
+      {
+        "id": "occlusion",
+        "title": "Occlusion : orientation et imagerie en urgence"
+      },
+      {
+        "id": "periop",
+        "title": "Péri-opératoire : réhabilitation, produit de contraste, chirurgie bariatrique"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "urg-appendicite",
+        "title": "Appendicite aiguë",
+        "file": "urgences/01-appendicite.md",
+        "minutes": 9
+      },
+      {
+        "id": "urg-abdomen",
+        "title": "Abdomen aigu, péritonite et perforation",
+        "file": "urgences/02-abdomen-aigu.md",
+        "minutes": 8
+      },
+      {
+        "id": "urg-occlusion",
+        "title": "Occlusion en urgence",
+        "file": "urgences/03-occlusion.md",
+        "minutes": 7
+      },
+      {
+        "id": "urg-periop",
+        "title": "Péri-opératoire et imagerie",
+        "file": "urgences/04-periop.md",
+        "minutes": 7
+      }
+    ]
   },
   {
     "id": "pediatrie",

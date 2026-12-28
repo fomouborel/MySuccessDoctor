@@ -1,5 +1,5 @@
 {
-  "source": "Examen de janvier 2022 (Compilation p.31–41) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Voies biliaires, Pancréas, Foie",
+  "source": "Examen de janvier 2022 (Compilation p.31–41) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Voies biliaires, Pancréas, Foie, Abdomen aigu et chirurgie générale",
   "questions": [
     {
       "id": "DIGEST-2022-01-CHIR-QCM-001",
@@ -2772,6 +2772,318 @@
       ],
       "lessonLinks": [
         "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-CHIR-QCM-015",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "CHIR",
+      "chapter": "urgences",
+      "subchapter": "appendicite",
+      "tags": [
+        "appendicite",
+        "péritonite"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "A propos de l’appendicite aigue , une réponse vraie :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Peut débuter brutalement par une péritonite généralisée",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Débute toujours par une appendicite catarrhale"
+        },
+        {
+          "key": "C",
+          "text": "Évolue toujours vers une péritonite généralisée"
+        },
+        {
+          "key": "D",
+          "text": "Evolue souvent vers une péritonite généralisée"
+        },
+        {
+          "key": "E",
+          "text": "Evolue toujours vers un plastron appendiculaire"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 33,
+          "section": "Janvier 2022",
+          "originalNumber": "11"
+        }
+      ],
+      "duplicateGroup": "appendicite-peritonite-brutale",
+      "hints": [
+        "Méfiez-vous des mots « toujours » et « souvent ».",
+        "L’évolution d’une appendicite n’est pas linéaire ni prévisible.",
+        "Certaines appendicites se révèlent d’emblée par une complication."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "L’appendicite n’a **pas d’évolution obligatoire** : elle peut rester simple, se compliquer d’un **abcès**, d’un **plastron** (inflammation bloquée par l’épiploon et les anses) ou d’une **péritonite** localisée ou généralisée. Une perforation peut survenir d’emblée, surtout chez le sujet âgé ou l’enfant : l’appendicite peut alors **se révéler directement par une péritonite généralisée**. Les propositions avec « toujours » sont fausses ; « souvent » est faux aussi (la péritonite généralisée reste une minorité des cas)."
+      },
+      "lessonLinks": [
+        "urg-appendicite"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-RADIO-QCM-004",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "RADIO",
+      "chapter": "urgences",
+      "subchapter": "appendicite",
+      "tags": [
+        "appendicite",
+        "échographie",
+        "femme jeune"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "femme, 35 ans avec clinique d’appendicite qu’est-ce que je fais…",
+      "options": [
+        {
+          "key": "A",
+          "text": "faire une echo direct et bio (sans attendre les results)",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Faire un CT…."
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 37,
+          "section": "Janvier 2022",
+          "originalNumber": "40"
+        }
+      ],
+      "duplicateGroup": "appendicite-imagerie-sans-attendre-bio",
+      "hints": [
+        "Chez une femme jeune, pensez aussi aux causes gynécologiques.",
+        "Quel examen n’irradie pas ?",
+        "Faut-il attendre la biologie pour demander l’imagerie ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Chez une **femme jeune** (et a fortiori en âge de procréer), l’examen de première intention est l’**échographie** : non irradiante, elle explore aussi les **annexes** (kyste, torsion, GEU). La biologie (CRP, leucocytes, **β-hCG**) est prélevée en même temps, **sans attendre ses résultats** pour l’imagerie. Le scanner est réservé aux échographies non contributives."
+      },
+      "lessonLinks": [
+        "urg-appendicite"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-RADIO-QROC-002",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "RADIO",
+      "chapter": "urgences",
+      "subchapter": "appendicite",
+      "tags": [
+        "appendicite",
+        "échographie"
+      ],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "pour appendicite ? (quel examen)",
+      "stemNote": "La question précédente de la même série était « pour patho biliaire quel exam ? ».",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 40,
+          "section": "Janvier 2022 — Radiologie",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "duplicateGroup": "appendicite-imagerie-sans-attendre-bio",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Échographie",
+          "Réalisée sans attendre les résultats de la biologie"
+        ],
+        "keywords": [
+          "échographie",
+          "sans attendre la biologie"
+        ],
+        "optional": [
+          "Scanner si l’échographie n’est pas contributive"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Échographie en première intention, sans attendre les résultats de la biologie."
+      },
+      "hints": [
+        "Examen non irradiant, disponible au lit du patient.",
+        "La biologie ne doit pas retarder l’imagerie.",
+        "Le scanner vient en deuxième ligne."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Réponse de la source : « echo avant résultat bio ». L’**échographie** est l’examen de première intention dans la suspicion d’appendicite (surtout chez l’enfant, la femme jeune et la personne mince) ; le **scanner** est demandé si elle n’est pas concluante."
+      },
+      "lessonLinks": [
+        "urg-appendicite"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-CHIR-QCM-016",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "CHIR",
+      "chapter": "urgences",
+      "subchapter": "abdomen",
+      "tags": [
+        "défense",
+        "péritonite",
+        "examen clinique"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "La présence d’une défense se définit par",
+      "options": [
+        {
+          "key": "A",
+          "text": "Les muscles plats de l’abdomen contractés qui empêche la palpation de l’appendice"
+        },
+        {
+          "key": "B",
+          "text": "La contraction des muscles avant même de commencer l’examen"
+        },
+        {
+          "key": "C",
+          "text": "Une irritation signant le début d’un péritonite",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Une douleur intense qui interrompt l’examen"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [
+        "Question située, dans l’examen, au milieu des questions de chirurgie pédiatrique (Q27–Q32)."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 35,
+          "section": "Janvier 2022",
+          "originalNumber": "30"
+        }
+      ],
+      "hints": [
+        "Défense et contracture sont deux degrés d’un même phénomène.",
+        "La défense est provoquée par la palpation.",
+        "Quel feuillet est irrité ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La **défense** est une contraction **réflexe et localisée** des muscles de la paroi, **provoquée par la palpation** et vaincue par une pression douce : elle traduit une **irritation péritonéale** (péritonite débutante ou localisée). La **contracture** est une contraction **permanente, douloureuse, invincible et généralisée** (« ventre de bois ») : péritonite généralisée. Une contraction présente avant tout examen évoque plutôt une contracture ou un patient anxieux."
+      },
+      "lessonLinks": [
+        "urg-abdomen"
+      ]
+    },
+    {
+      "id": "DIGEST-2022-01-ANAPATH-QCM-004",
+      "revision": 1,
+      "session": "2022-01",
+      "discipline": "ANAPATH",
+      "chapter": "grele",
+      "subchapter": "tumeurs",
+      "tags": [
+        "tumeur neuroendocrine",
+        "iléon",
+        "anatomo-pathologie"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Anapath : homme blessé au couteau, pendant la chir, on remarque une lésion au niveau de l’intestin (iléon?), on l’enlève et on voit à l’anapath une lésion de 1cm dans la sous-muqueuse. macroscopiquement, jaune et bien délimité. Microscopiquement: monomorphe, qqch “poivre et sel”, KI67 <2% (faible), libere chromogranine et synaptophysine …",
+      "stemNote": "Le retranscripteur précise ne pas avoir tout noté (« c’était long »).",
+      "options": [
+        {
+          "key": "a",
+          "text": "tumeur neuroendocrine bien différenciée",
+          "expected": true
+        },
+        {
+          "key": "b",
+          "text": "GIST"
+        },
+        {
+          "key": "c",
+          "text": "carcinome endocrinien"
+        },
+        {
+          "key": "d",
+          "text": "Adénocarcinome"
+        },
+        {
+          "key": "e",
+          "text": "Tumeur mixte adénocarcinome et carcinome neuroendocrine"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 35,
+          "section": "Janvier 2022 — Anatomo-pathologie",
+          "originalNumber": "33"
+        },
+        {
+          "file": "compilation",
+          "page": 36,
+          "section": "Janvier 2022 — Anatomo-pathologie",
+          "originalNumber": "33 (suite)"
+        }
+      ],
+      "hints": [
+        "Chromatine en « poivre et sel » : quelle famille de tumeurs ?",
+        "Chromogranine et synaptophysine sont des marqueurs…",
+        "Un Ki67 bas indique une tumeur bien différenciée."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Lésion sous-muqueuse **jaune**, bien limitée, cellules **monomorphes** à chromatine « **poivre et sel** », marqueurs **chromogranine / synaptophysine** positifs, **Ki67 < 3 %** : **tumeur neuroendocrine bien différenciée** (grade 1). L’iléon est un site fréquent. Le GIST exprime KIT/DOG1 ; le carcinome neuroendocrine est peu différencié avec un Ki67 élevé."
+      },
+      "lessonLinks": [
+        "grele-tumeurs"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "source": "Examen de janvier 2024 (Compilation p.9–17) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie, Pédiatrie digestive",
+  "source": "Examen de janvier 2024 (Compilation p.9–17) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie, Abdomen aigu et chirurgie générale, Pédiatrie digestive",
   "questions": [
     {
       "id": "DIGEST-2024-01-GASTRO-COMB-001",
@@ -2612,6 +2612,272 @@
       },
       "lessonLinks": [
         "foie-hepatites"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-CHIR-QCM-008",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "CHIR",
+      "teacher": "Léonard",
+      "chapter": "urgences",
+      "subchapter": "appendicite",
+      "tags": [
+        "appendicite",
+        "plastron",
+        "abcès"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Question sur appendicites et ses differentes formes : peritonite generalisee, abces, plastron, péritonite localisée, appendicite simple, je sais plus vraiment, dire la vraie",
+      "stemNote": "Énoncé reconstitué de mémoire par le retranscripteur (« je sais plus vraiment »).",
+      "options": [
+        {
+          "key": "A",
+          "text": "toutes des différentes formes d’une appendicite se traitant de la même maniere"
+        },
+        {
+          "key": "B",
+          "text": "Pas toutes des formes d’appendicite"
+        },
+        {
+          "key": "C",
+          "text": "Toutes des formes d’appendicite se traitant soit par chirurgie urgente soit par drainage"
+        },
+        {
+          "key": "D",
+          "text": "Toutes des formes d’appendicites dont une se traite par antibiothérapie isolée",
+          "expected": true,
+          "note": "+1 +1+1 +1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "E",
+          "text": "toutes des formes d’appendicite sauf la peritonite généralisée"
+        }
+      ],
+      "answerStatus": "proposed",
+      "answerNote": "Réponse issue de votes d’étudiants (+1 +1+1 +1).",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 14,
+          "section": "Janvier 2024 — Léonard",
+          "originalNumber": "8"
+        },
+        {
+          "file": "compilation",
+          "page": 15,
+          "section": "Janvier 2024 — Léonard",
+          "originalNumber": "8 (suite)"
+        }
+      ],
+      "hints": [
+        "Toutes les formes citées sont-elles bien des appendicites ?",
+        "Une forme est « bloquée » par l’organisme et ne s’opère pas d’emblée.",
+        "Pensez au plastron appendiculaire."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Toutes les formes citées sont des formes d’appendicite, mais leur traitement diffère :\n- appendicite simple, péritonite localisée ou généralisée : **appendicectomie** (laparoscopique), en urgence pour la péritonite ;\n- **abcès** : drainage (souvent percutané) + antibiotiques, ou chirurgie ;\n- **plastron** : **antibiothérapie seule**, sans chirurgie en aigu (risque de lésions des anses agglutinées) ; appendicectomie à distance discutée."
+      },
+      "lessonLinks": [
+        "urg-appendicite"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-RADIO-QCM-001",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "RADIO",
+      "chapter": "urgences",
+      "subchapter": "occlusion",
+      "tags": [
+        "distension colique",
+        "radiographie",
+        "occlusion"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Image de radiologie : grosse distension. vous êtes seul aux urgences en pleine nuit sans radiologue. Que Faites-vous après lecture de la radio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Je suspecte une distension grêle"
+        },
+        {
+          "key": "B",
+          "text": "Je suspecte une distension colique, j’appelle un collègue gastro ou chir",
+          "expected": true,
+          "note": "+1 +1 +1",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Je suspecte une distension gastrique"
+        },
+        {
+          "key": "D",
+          "text": "Radio normale, demander aux infis de surveiller"
+        }
+      ],
+      "answerStatus": "proposed",
+      "answerNote": "Réponse issue de votes d’étudiants (+1 +1 +1).",
+      "quality": [
+        "image-missing"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 17,
+          "section": "Janvier 2024 — Radio",
+          "originalNumber": "2"
+        }
+      ],
+      "hints": [
+        "L’image n’a pas été conservée : raisonnez sur les signes radiologiques.",
+        "Haustrations ou valvules conniventes ?",
+        "Une grosse distension n’est jamais « normale »."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Sans l’image, on retient la méthode : **côlon** = clartés **périphériques**, larges, avec **haustrations** (incomplètes) ; **grêle** = anses **centrales**, plus fines, avec **valvules conniventes** (traversant toute l’anse). Une distension colique importante (volvulus, occlusion sur cancer, syndrome d’Ogilvie) expose à la **perforation caecale** (diamètre caecal > 10–12 cm) : il faut un avis spécialisé et un scanner rapidement."
+      },
+      "lessonLinks": [
+        "urg-occlusion"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-GASTRO-QROC-005",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "GASTRO",
+      "teacher": "Dewit",
+      "chapter": "urgences",
+      "subchapter": "occlusion",
+      "tags": [
+        "occlusion du grêle",
+        "biologie"
+      ],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "dewit: occlusion grele",
+      "stemNote": "Seul le thème a été retranscrit, avec une proposition : « augmentation urée » (puis « autres propositions »).",
+      "answerStatus": "unavailable",
+      "quality": [
+        "stem-only"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 17,
+          "section": "Janvier 2024 — Dewit",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Occlusion du grêle : vomissements précoces, douleurs, arrêt du transit plus tardif",
+          "Retentissement biologique : déshydratation extracellulaire, insuffisance rénale fonctionnelle (urée ↑), troubles ioniques"
+        ],
+        "keywords": [
+          "vomissements",
+          "déshydratation",
+          "urée",
+          "insuffisance rénale fonctionnelle"
+        ],
+        "optional": [
+          "Hypokaliémie, alcalose métabolique",
+          "Lactates élevés = souffrance ischémique"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Dans une occlusion du grêle, les vomissements et le troisième secteur entraînent une déshydratation extracellulaire avec insuffisance rénale fonctionnelle (urée augmentée, rapport urée/créatinine élevé), hypokaliémie et alcalose métabolique (vomissements) ou acidose (souffrance intestinale)."
+      },
+      "hints": [
+        "Où passe l’eau dans une occlusion ?",
+        "Que provoquent des vomissements abondants ?",
+        "Le rein réagit à l’hypovolémie."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Complément : l’occlusion du grêle entraîne des pertes digestives (vomissements, **troisième secteur** dans les anses dilatées) → **déshydratation extracellulaire** → **insuffisance rénale fonctionnelle** (urée augmentée). S’y ajoutent hypokaliémie et alcalose (vomissements), puis acidose lactique si l’intestin souffre."
+      },
+      "lessonLinks": [
+        "urg-occlusion"
+      ]
+    },
+    {
+      "id": "DIGEST-2024-01-CHIR-QCM-009",
+      "revision": 1,
+      "session": "2024-01",
+      "discipline": "CHIR",
+      "teacher": "Léonard",
+      "chapter": "urgences",
+      "subchapter": "periop",
+      "tags": [
+        "réhabilitation",
+        "ERAS",
+        "fast-track",
+        "péri-opératoire"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "La réhabilitation FAST-TRACK après une chirurgie digestive:",
+      "options": [
+        {
+          "key": "A",
+          "text": "vise à réduire la durée d’hospitalisation"
+        },
+        {
+          "key": "B",
+          "text": "est un ensemble de mesures pré- et post-opératoires pour réduire la durée d’hospitalisation",
+          "note": "+1+1 (-1: le but est que le patient soit autonome +++, pas forcement reduire l'hospitalisation? En plus si c'était B, la A serait forcément vraie aussi) pourtant, c’est clairement noté que l’objectif du fast track que la convalescence ainsi que l’hospitalisation soient plus courte, au moyen de mesures pré et post op",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "comprend la réalimentation orale du patient le jour de l’intervention",
+          "note": "+1 +1 +1",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Votes partagés entre B (+1+1, contesté par un commentaire) et C (+1 +1 +1) ; le nombre de réponses attendues n’est pas connu et les trois propositions transcrites semblent défendables. Aucune réponse n’est retenue pour la correction automatique.",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 15,
+          "section": "Janvier 2024 — Léonard",
+          "originalNumber": "10"
+        }
+      ],
+      "hints": [
+        "ERAS = Enhanced Recovery After Surgery.",
+        "Les mesures commencent avant l’opération.",
+        "Le jeûne post-opératoire prolongé est-il encore recommandé ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "La **réhabilitation améliorée après chirurgie** (RAAC, ERAS, « fast-track ») est un **ensemble de mesures pré-, per- et post-opératoires** visant une récupération plus rapide de l’**autonomie**, avec moins de complications et, en conséquence, une **durée d’hospitalisation plus courte**. Exemples : information du patient, pas de jeûne prolongé (boissons sucrées jusqu’à 2 h avant), chirurgie mini-invasive, épargne morphinique, pas de sonde gastrique systématique, **réalimentation orale précoce (dès le jour même)**, lever précoce."
+      },
+      "lessonLinks": [
+        "urg-periop"
       ]
     }
   ]

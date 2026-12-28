@@ -1,5 +1,5 @@
 {
-  "source": "Compilation DIGEST — section KARTHEUSER (chirurgie adulte), non datée — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie",
+  "source": "Compilation DIGEST — section KARTHEUSER (chirurgie adulte), non datée — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Abdomen aigu et chirurgie générale",
   "questions": [
     {
       "id": "DIGEST-ND-CHIR-QCM-001",
@@ -3072,6 +3072,343 @@
       },
       "lessonLinks": [
         "procto-suppurations"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-057",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "urgences",
+      "subchapter": "appendicite",
+      "tags": [
+        "appendicite",
+        "péritonite",
+        "laparoscopie"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Concernant l’appendicite aiguë (1 réponse vraie)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Peut débuter brutalement par une péritonite généralisée",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Les AB ne sont pas toujours nécessaires"
+        },
+        {
+          "key": "C",
+          "text": "‘ Évolue toujours vers la péritonite généralisée"
+        },
+        {
+          "key": "D",
+          "text": "Une mini-laparotomie au point de Mac Burney est la technique la plus sûre pour opérer"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 84,
+          "section": "KARTHEUSER",
+          "originalNumber": "19"
+        }
+      ],
+      "duplicateGroup": "appendicite-peritonite-brutale",
+      "hints": [
+        "Une seule proposition parle d’un mode de début possible.",
+        "Quelle voie d’abord est aujourd’hui la référence pour l’appendicectomie ?",
+        "« Toujours » est rarement juste en pathologie."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Vrai : l’appendicite peut **se révéler par une péritonite généralisée** (perforation d’emblée). La voie d’abord de référence est aujourd’hui la **laparoscopie** (exploration de toute la cavité, lavage possible, moins d’infections de paroi), plutôt que la mini-laparotomie de Mac Burney. Une antibiothérapie (au minimum prophylactique, curative si appendicite compliquée) fait partie de la prise en charge ; la proposition B est donc considérée comme fausse dans la correction proposée."
+      },
+      "lessonLinks": [
+        "urg-appendicite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-060",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "urgences",
+      "subchapter": "appendicite",
+      "tags": [
+        "appendicite",
+        "douleur FID",
+        "réévaluation"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Jeune homme aux urgences à 3h du matin se plaint de douleurs en FID qui ont progressé depuis 6h. La bio ne montre pas de syndrome inflammatoire et il n’a pas de fièvre.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Laparoscpie exploratrice",
+          "note": "surlignée en rouge dans la source",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Laparoscopie pour traiter appendicite"
+        },
+        {
+          "key": "C",
+          "text": "Réexaminer le lendemain avec echo après avoir pris du recul"
+        },
+        {
+          "key": "D",
+          "text": "Programmer une laparoscopie le lendemain"
+        },
+        {
+          "key": "E",
+          "text": "Refaire un examen clinique et refaire une échographie si elle est douteuse et va dans le sens d’une appendicite",
+          "note": "surlignée en rouge dans la source",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Deux propositions sont surlignées (A et E) alors que l’énoncé ne dit pas combien de réponses sont attendues, et elles correspondent à deux attitudes opposées (explorer tout de suite ou réévaluer). Aucune réponse n’est retenue pour la correction automatique.",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 87,
+          "section": "KARTHEUSER",
+          "originalNumber": "38"
+        }
+      ],
+      "hints": [
+        "La biologie et la température sont normales.",
+        "La douleur évolue depuis seulement 6 heures.",
+        "Que fait-on quand le diagnostic n’est pas encore établi ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Un tableau de FID **récent (6 h) sans fièvre ni syndrome inflammatoire** n’impose pas d’emblée une chirurgie. L’attitude habituelle est la **réévaluation clinique répétée** (idéalement par le même examinateur) et l’**échographie** (± scanner si l’écho n’est pas contributive). La **laparoscopie exploratrice** se discute si le doute persiste malgré l’imagerie ou si le tableau s’aggrave (péritonisme)."
+      },
+      "lessonLinks": [
+        "urg-appendicite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-058",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "urgences",
+      "subchapter": "abdomen",
+      "tags": [
+        "sujet âgé",
+        "abdomen aigu",
+        "occlusion"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Patient âgé et grabataire, Alzheimer avancé (ne sait plus s'exprimer), 38 de température, Abdomen non ballonné et sans défense, d+ abdominale diffuse. Que pouvez vous exclure?",
+      "stemNote": "Le retranscripteur ajoute : « C’était vraiment exclure? »",
+      "options": [
+        {
+          "key": "A",
+          "text": "diverticulite"
+        },
+        {
+          "key": "B",
+          "text": "appendicite"
+        },
+        {
+          "key": "C",
+          "text": "occlusion",
+          "expected": true,
+          "note": "à cause de la T°",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "ischemie"
+        }
+      ],
+      "answerStatus": "proposed",
+      "answerNote": "Réponse surlignée dans la source, justifiée par le retranscripteur « à cause de la T° ».",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 81,
+          "section": "KARTHEUSER",
+          "originalNumber": "3"
+        }
+      ],
+      "hints": [
+        "Lisez attentivement l’examen de l’abdomen.",
+        "Quel signe clinique accompagne presque toujours un arrêt du transit mécanique ?",
+        "Chez le sujet âgé, appendicite et diverticulite peuvent être pauci-symptomatiques."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le signe qui rend l’**occlusion** improbable est surtout l’**abdomen non ballonné** (le météorisme est quasi constant dans l’occlusion) ; la fièvre, elle, n’exclut pas une occlusion (cf. l’« occlusion fébrile » du sujet âgé, souvent due à une appendicite ou une diverticulite compliquée). Chez le patient âgé et non communicant, **appendicite, diverticulite et ischémie mésentérique** peuvent se présenter sans défense franche : on ne peut pas les exclure cliniquement, il faut un **scanner**."
+      },
+      "lessonLinks": [
+        "urg-abdomen"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCMM-017",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "urgences",
+      "subchapter": "occlusion",
+      "tags": [
+        "occlusion fébrile",
+        "sujet âgé",
+        "appendicite",
+        "diverticulite"
+      ],
+      "clinical": true,
+      "difficulty": 2,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Une femme (69ans), ballonnement, arrêt des matières et des gaz depuis 1 semaine, fièvre. Quels sont les 2 causes les plus probables d’occlusion fébrile chez la personne âgée ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Appendicite aiguë",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Diverticulite aiguë",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Ischemie sur intestin grele"
+        },
+        {
+          "key": "D",
+          "text": "Colite ischémique"
+        },
+        {
+          "key": "E",
+          "text": "Pancréatite aiguë"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 84,
+          "section": "KARTHEUSER",
+          "originalNumber": "17"
+        }
+      ],
+      "duplicateGroup": "occlusion-febrile-age",
+      "hints": [
+        "Il faut une cause infectieuse capable de bloquer le transit.",
+        "L’une siège à droite, l’autre à gauche.",
+        "Pensez à un abcès qui engaine une anse."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Chez la personne âgée, une **occlusion fébrile** évoque d’abord une **appendicite compliquée** (souvent méconnue, avec abcès ou plastron qui engaine le grêle → occlusion fonctionnelle ou mécanique) et une **diverticulite sigmoïdienne compliquée**. Le **scanner** injecté fait le diagnostic."
+      },
+      "lessonLinks": [
+        "urg-occlusion"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCMM-018",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "teacher": "Kartheuser",
+      "chapter": "urgences",
+      "subchapter": "occlusion",
+      "tags": [
+        "occlusion fébrile",
+        "sujet âgé"
+      ],
+      "difficulty": 1,
+      "type": "multiple",
+      "expectedCount": 2,
+      "stem": "Occlusion fébrile du vieillard, 2 causes principales:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Appendicite aiguë compliquée",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Diverticulite aiguë compliquée",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "Pancréatite aiguë"
+        },
+        {
+          "key": "D",
+          "text": "Colite ischémique"
+        },
+        {
+          "key": "E",
+          "text": "Ischémie du mésentère"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 86,
+          "section": "KARTHEUSER",
+          "originalNumber": "30"
+        }
+      ],
+      "duplicateGroup": "occlusion-febrile-age",
+      "hints": [
+        "Deux causes infectieuses, une de chaque côté du côlon.",
+        "Le mot « compliquée » est important.",
+        "Même question que la Q17 de la même section."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Mêmes réponses que la question « femme de 69 ans » : **appendicite** et **diverticulite compliquées** sont les deux grandes causes d’occlusion fébrile du sujet âgé."
+      },
+      "lessonLinks": [
+        "urg-occlusion"
       ]
     }
   ]

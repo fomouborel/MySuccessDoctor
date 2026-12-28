@@ -17,7 +17,7 @@ L’**adénocarcinome canalaire** est **solide** (il peut toutefois naître d’
 
 ## 2. Démarche
 
-- Scanner / **IRM** (communication canalaire, nodule mural, taille, dilatation du Wirsung).
+- Scanner / **IRM avec séquences T2 et cholangio-pancréato-IRM** (le liquide est en hypersignal T2 : microkystes, cloisons, communication canalaire, nodule mural, taille, dilatation du Wirsung).
 - **Écho-endoscopie** ± ponction (CEA et glucose du liquide, mucine, cytologie) si doute.
 - **Signes inquiétants** (« worrisome ») : taille > 3 cm, nodule mural, Wirsung 5–9 mm, CA 19-9 élevé, croissance rapide ; **stigmates à haut risque** : ictère, nodule rehaussé ≥ 5 mm, Wirsung ≥ 10 mm → chirurgie.
 

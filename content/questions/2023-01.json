@@ -1,5 +1,5 @@
 {
-  "source": "Examen de janvier 2023 (Compilation p.18–31) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie",
+  "source": "Examen de janvier 2023 (Compilation p.18–31) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie, Abdomen aigu et chirurgie générale",
   "questions": [
     {
       "id": "DIGEST-2023-01-GASTRO-QCMM-001",
@@ -3530,6 +3530,203 @@
       ],
       "lessonLinks": [
         "foie-aigues"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-RADIO-QCM-002",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "RADIO",
+      "chapter": "urgences",
+      "subchapter": "occlusion",
+      "tags": [
+        "occlusion",
+        "scanner",
+        "imagerie"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Un monsieur avec suspicion d’occlusion",
+      "options": [
+        {
+          "key": "A",
+          "text": "Echo puis scan après les résultats de la bio ?",
+          "note": "(pas sur)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Ct scan sans attendre les résultats de la bio"
+        },
+        {
+          "key": "C",
+          "text": "Radiographie sans préparation"
+        },
+        {
+          "key": "D",
+          "text": "Ct scan après avoir attendu les résultats de la bio"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Aucune réponse n’est surlignée ; le retranscripteur note « (pas sur) » à côté de la première proposition."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 28,
+          "section": "Janvier 2023 — Radiologie",
+          "originalNumber": "67"
+        },
+        {
+          "file": "compilation",
+          "page": 29,
+          "section": "Janvier 2023 — Radiologie",
+          "originalNumber": "67 (suite)"
+        }
+      ],
+      "hints": [
+        "Quel examen fait le diagnostic positif, topographique et étiologique d’une occlusion ?",
+        "L’ASP a-t-il encore une place ?",
+        "Faut-il attendre la créatinine pour un scanner en urgence ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Complément (la source ne donne pas de correction) : dans la suspicion d’occlusion, l’examen de référence est le **scanner abdomino-pelvien injecté** : il confirme l’occlusion, en précise le **niveau** (grêle/côlon), la **cause** (bride, hernie, tumeur, volvulus) et cherche des **signes de souffrance** (paroi mal rehaussée, pneumatose, épanchement). L’ASP a une place très réduite. En urgence, la fonction rénale est utile mais ne doit pas retarder un scanner justifié."
+      },
+      "lessonLinks": [
+        "urg-occlusion"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-CHIR-QCM-019",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "CHIR",
+      "chapter": "pancreas",
+      "subchapter": "cancer",
+      "tags": [
+        "tumeur neuroendocrine",
+        "insulinome",
+        "pancréas"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quelle est la tumeur neuro-endocrine la plus souvent bénigne ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gastrinome"
+        },
+        {
+          "key": "B",
+          "text": "VIPome"
+        },
+        {
+          "key": "C",
+          "text": "Insulinome"
+        },
+        {
+          "key": "D",
+          "text": "Glucagonome"
+        },
+        {
+          "key": "E",
+          "text": "Tumeur neuroendocrine non sécrétante",
+          "note": "+1 +1",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Les étudiants ont voté pour E (+1 +1), mais l’enseignement classique désigne l’insulinome comme la tumeur neuroendocrine pancréatique le plus souvent bénigne (≈ 90 %). Aucune réponse n’est retenue pour la correction automatique : à vérifier dans le cours.",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 26,
+          "section": "Janvier 2023 — QCM",
+          "originalNumber": "51"
+        }
+      ],
+      "hints": [
+        "Une de ces tumeurs se révèle tôt par des hypoglycémies.",
+        "Les tumeurs non sécrétantes sont découvertes tard.",
+        "Pensez à la « règle des 10 % »."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Classiquement, l’**insulinome** est la TNE pancréatique **la plus fréquente** et **la plus souvent bénigne** (~90 %, souvent < 2 cm, unique) : les hypoglycémies le révèlent tôt. Les **gastrinomes**, glucagonomes et VIPomes sont plus souvent malins. Les TNE **non sécrétantes** sont découvertes tardivement, souvent volumineuses et métastatiques. Les votes étudiants (E) divergent de cet enseignement classique."
+      },
+      "lessonLinks": [
+        "panc-cancer"
+      ]
+    },
+    {
+      "id": "DIGEST-2023-01-RADIO-QCM-003",
+      "revision": 1,
+      "session": "2023-01",
+      "discipline": "RADIO",
+      "chapter": "pancreas",
+      "subchapter": "kystiques",
+      "tags": [
+        "cystadénome",
+        "IRM",
+        "tumeur kystique"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "La meilleur technique pour le cystadenome séreux (ou mucineux jsplus)",
+      "options": [
+        {
+          "key": "A",
+          "text": "IRM en pondération T1"
+        },
+        {
+          "key": "B",
+          "text": "IRM en pondération T2"
+        },
+        {
+          "key": "C",
+          "text": "Ct Scan injecté"
+        },
+        {
+          "key": "D",
+          "text": "CT Scan sans injection"
+        }
+      ],
+      "answerStatus": "unavailable",
+      "quality": [
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Aucune réponse n’est surlignée ; le retranscripteur ne se souvient plus s’il s’agissait du cystadénome séreux ou mucineux."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 29,
+          "section": "Janvier 2023 — Radiologie",
+          "originalNumber": "68"
+        }
+      ],
+      "hints": [
+        "Le contenu kystique est liquidien.",
+        "Quelle pondération IRM rend les liquides très brillants ?",
+        "On cherche aussi une communication avec le canal de Wirsung."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Complément (pas de correction dans la source) : pour caractériser une **lésion kystique du pancréas**, l’examen de choix est l’**IRM avec séquences pondérées T2** (et cholangio-pancréatographie IRM) : le liquide apparaît en hypersignal, ce qui montre les **microkystes** (aspect en « nid d’abeille » du cystadénome séreux), les cloisons, et l’éventuelle communication avec le canal pancréatique (TIPMP)."
+      },
+      "lessonLinks": [
+        "panc-kystiques"
       ]
     }
   ]

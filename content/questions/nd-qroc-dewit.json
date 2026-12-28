@@ -1,5 +1,5 @@
 {
-  "source": "Compilation DIGEST — partie QROC, section DEWIT (non datée) — questions des chapitres : Œsophage, MICI, Voies biliaires",
+  "source": "Compilation DIGEST — partie QROC, section DEWIT (non datée) — questions des chapitres : Œsophage, MICI, Voies biliaires, Abdomen aigu et chirurgie générale",
   "questions": [
     {
       "id": "DIGEST-ND-GASTRO-QROC-001",
@@ -391,6 +391,137 @@
       ],
       "lessonLinks": [
         "bil-cholecystite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QROC-003",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "chapter": "urgences",
+      "subchapter": "appendicite",
+      "tags": [
+        "appendicite",
+        "imagerie",
+        "biologie"
+      ],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Faut-il attendre les résultats de la biologie lors d’une appendicite aiguë?",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 122,
+          "section": "QROC — Radio",
+          "originalNumber": "89"
+        },
+        {
+          "file": "qroc-nc",
+          "page": 5,
+          "section": "Imagerie Danse",
+          "originalNumber": "89"
+        }
+      ],
+      "duplicateGroup": "appendicite-imagerie-sans-attendre-bio",
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Non : l’imagerie prime sur la biologie"
+        ],
+        "keywords": [
+          "non",
+          "imagerie prime"
+        ],
+        "optional": [
+          "La biologie est prélevée en parallèle"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "Non, l’imagerie prime sur la biologie."
+      },
+      "hints": [
+        "Une CRP normale exclut-elle une appendicite débutante ?",
+        "Quel examen apporte le diagnostic positif ?",
+        "Pensez au délai de prise en charge."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Non. Une biologie normale **n’exclut pas** une appendicite débutante, et une biologie anormale n’est pas spécifique. C’est l’**imagerie** (échographie, puis scanner si besoin) qui apporte le diagnostic. On prélève la biologie en parallèle sans retarder l’examen."
+      },
+      "lessonLinks": [
+        "urg-appendicite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QROC-004",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "chapter": "urgences",
+      "subchapter": "periop",
+      "tags": [
+        "produit de contraste",
+        "DFG",
+        "allergie",
+        "scanner"
+      ],
+      "difficulty": 1,
+      "type": "qroc",
+      "stem": "Quelle info faut-il donner au radiologue avant de faire un CT avec produit de contraste ?",
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 122,
+          "section": "QROC — Radio",
+          "originalNumber": "90"
+        },
+        {
+          "file": "qroc-nc",
+          "page": 5,
+          "section": "Imagerie Danse",
+          "originalNumber": "90"
+        }
+      ],
+      "model": {
+        "origin": "archives",
+        "review": "to-validate",
+        "essentials": [
+          "Fonction rénale (DFG)",
+          "Antécédents allergiques"
+        ],
+        "keywords": [
+          "fonction rénale",
+          "GFR",
+          "DFG",
+          "allergie"
+        ],
+        "optional": [
+          "Metformine",
+          "Grossesse",
+          "Hyperthyroïdie"
+        ],
+        "majorErrors": [],
+        "exampleAnswer": "La fonction rénale (DFG) et les antécédents allergiques, notamment au produit de contraste iodé."
+      },
+      "hints": [
+        "Le produit de contraste iodé est éliminé par le rein.",
+        "Il peut aussi provoquer une réaction d’hypersensibilité.",
+        "Deux informations sont attendues."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Réponse de la source : **fonction rénale (GFR)** et **antécédents allergiques**. On y ajoute utilement : traitement par **metformine**, grossesse, hyperthyroïdie (risque de thyrotoxicose à l’iode)."
+      },
+      "lessonLinks": [
+        "urg-periop"
       ]
     }
   ]

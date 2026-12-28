@@ -1,5 +1,5 @@
 {
-  "source": "Compilation DIGEST — section « En vrac » (non datée, enseignant non précisé) — questions des chapitres : Estomac et duodénum, Intestin grêle, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas",
+  "source": "Compilation DIGEST — section « En vrac » (non datée, enseignant non précisé) — questions des chapitres : Estomac et duodénum, Intestin grêle, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Abdomen aigu et chirurgie générale",
   "questions": [
     {
       "id": "DIGEST-ND-GASTRO-QCM-021",
@@ -670,6 +670,73 @@
       },
       "lessonLinks": [
         "procto-lesions"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-CHIR-QCM-059",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "CHIR",
+      "chapter": "urgences",
+      "subchapter": "abdomen",
+      "tags": [
+        "péritonite",
+        "laparoscopie exploratrice"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Péritonisme franc, que faire",
+      "options": [
+        {
+          "key": "A",
+          "text": "Laparoscopie exploratrice",
+          "note": "surlignée en rouge dans la source",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "B",
+          "text": "Administrer un lavement"
+        },
+        {
+          "key": "C",
+          "text": "Traitement conservateur : sonde gastrique",
+          "note": "surlignée en rouge dans la source",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "D",
+          "text": "On a pas assez d’éléments"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "Deux propositions contradictoires sont surlignées (A et C). Aucune réponse n’est retenue pour la correction automatique.",
+      "quality": [
+        "incomplete-options",
+        "uncertain-wording"
+      ],
+      "sourceComments": [
+        "Une proposition illisible (« ? ») a été omise."
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 42,
+          "section": "En vrac",
+          "originalNumber": "6"
+        }
+      ],
+      "hints": [
+        "Que signifie un péritonisme franc ?",
+        "Une péritonite se traite-t-elle médicalement ?",
+        "Pourquoi un lavement serait-il dangereux ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Un **péritonisme franc** (défense généralisée, contracture) signe une **péritonite** : c’est une indication **chirurgicale** (laparoscopie ou laparotomie) après réanimation et antibiothérapie. Le traitement conservateur par sonde gastrique concerne l’**occlusion sur bride sans signe de gravité**, pas la péritonite. Le lavement est contre-indiqué."
+      },
+      "lessonLinks": [
+        "urg-abdomen"
       ]
     }
   ]

@@ -273,3 +273,14 @@ test('Foie : saturation de la transferrine et question contestée', async ({ pag
   await page.getByRole('button', { name: 'Valider ma réponse' }).click();
   await expect(page.getByText(/Pas de correction de référence/)).toBeVisible();
 });
+
+test('Abdomen aigu : plastron appendiculaire et réponses contradictoires', async ({ page }) => {
+  await go(page, '/question/DIGEST-2026-01-CHIR-QCM-003');
+  await page.getByRole('button', { name: /^B\. Plastron nécessite chirurgie en aigu/ }).click();
+  await page.getByRole('button', { name: 'Valider ma réponse' }).click();
+  await expect(page.getByText('✅ Bonne réponse')).toBeVisible();
+  await go(page, '/question/DIGEST-ND-CHIR-QCM-059');
+  await page.getByRole('button', { name: /^A\. Laparoscopie exploratrice/ }).click();
+  await page.getByRole('button', { name: 'Valider ma réponse' }).click();
+  await expect(page.getByText(/Pas de correction de référence/)).toBeVisible();
+});

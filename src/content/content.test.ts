@@ -33,13 +33,14 @@ describe('contenu pédagogique', () => {
   it('chapitres intégrés : nombre de questions extraites attendu', () => {
     expect(questions.filter((q) => q.chapter === 'oesophage').length).toBe(70);
     expect(questions.filter((q) => q.chapter === 'estomac').length).toBe(51);
-    expect(questions.filter((q) => q.chapter === 'grele').length).toBe(49);
+    expect(questions.filter((q) => q.chapter === 'grele').length).toBe(50);
     expect(questions.filter((q) => q.chapter === 'mici').length).toBe(44);
     expect(questions.filter((q) => q.chapter === 'colon').length).toBe(68);
     expect(questions.filter((q) => q.chapter === 'biliaire').length).toBe(49);
-    expect(questions.filter((q) => q.chapter === 'pancreas').length).toBe(44);
+    expect(questions.filter((q) => q.chapter === 'pancreas').length).toBe(46);
     expect(questions.filter((q) => q.chapter === 'procto').length).toBe(15);
     expect(questions.filter((q) => q.chapter === 'foie').length).toBe(116);
+    expect(questions.filter((q) => q.chapter === 'urgences').length).toBe(25);
   });
   it('chaque chapitre disponible a des questions et des leçons', () => {
     for (const c of chapters.filter((c) => c.status === 'available')) {

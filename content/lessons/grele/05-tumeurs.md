@@ -15,7 +15,7 @@ Rares (< 5 % des tumeurs digestives).
 | Tumeur | Points clés |
 |---|---|
 | **Adénocarcinome** | duodénum surtout ; favorisé par **Crohn**, **maladie cœliaque**, PAF, Lynch |
-| **Tumeur neuro-endocrine** (« carcinoïde ») | iléon ; **en augmentation** ; syndrome carcinoïde (flush, diarrhée) si métastases hépatiques ; chromogranine A |
+| **Tumeur neuro-endocrine** (« carcinoïde ») | iléon ; **en augmentation** ; syndrome carcinoïde (flush, diarrhée) si métastases hépatiques ; chromogranine A. Histologie : lésion **sous-muqueuse jaune**, cellules **monomorphes**, chromatine « **poivre et sel** », **chromogranine + synaptophysine** ; **Ki67 bas** (< 3 %) = bien différenciée (grade 1) |
 | **Lymphome** | complication de la maladie cœliaque (lymphome T) ; MALT |
 | **GIST** | tumeur mésenchymateuse, saignement, masse |
 

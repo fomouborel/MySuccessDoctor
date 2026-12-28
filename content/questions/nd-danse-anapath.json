@@ -1,5 +1,5 @@
 {
-  "source": "Compilation DIGEST — sections DANSE/ANNET (radiologie, non datée) et ANAPATH (2015–2020) — questions des chapitres : Œsophage, Intestin grêle, MICI, Côlon et rectum, Voies biliaires, Pancréas, Foie, Pédiatrie digestive",
+  "source": "Compilation DIGEST — sections DANSE/ANNET (radiologie, non datée) et ANAPATH (2015–2020) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Voies biliaires, Pancréas, Foie, Abdomen aigu et chirurgie générale, Pédiatrie digestive",
   "questions": [
     {
       "id": "DIGEST-ND-RADIO-QCM-001",
@@ -2449,6 +2449,212 @@
       },
       "lessonLinks": [
         "foie-metaboliques"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-017",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "chapter": "urgences",
+      "subchapter": "appendicite",
+      "tags": [
+        "appendicite",
+        "imagerie",
+        "appendicectomie blanche"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Dans le cas d’une suspicion clinique d’appendicite, l’examen radiologique",
+      "options": [
+        {
+          "key": "A",
+          "text": "n’a pas de preuve scientifique"
+        },
+        {
+          "key": "B",
+          "text": "est en cours d’évaluation scientifique"
+        },
+        {
+          "key": "C",
+          "text": "est indiquée uniquement si la bio est négative"
+        },
+        {
+          "key": "D",
+          "text": "est indiquée uniquement chez la femme éventuellement enceinte"
+        },
+        {
+          "key": "E",
+          "text": "est justifiée sur base objective d’une diminution du nombre d’appendicectomie pour appendice normal.",
+          "expected": true
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 99,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "11"
+        },
+        {
+          "file": "qcm-nc",
+          "page": 22,
+          "section": "Imagerie Danse",
+          "originalNumber": "11"
+        }
+      ],
+      "hints": [
+        "Que veut dire une « appendicectomie blanche » ?",
+        "L’imagerie a-t-elle changé la pratique chirurgicale ?",
+        "Méfiez-vous du mot « uniquement »."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "L’imagerie systématique (échographie ± scanner) a fait **baisser le taux d’appendicectomies « blanches »** (appendice sain à l’histologie) : c’est la justification objective de son usage. Elle n’est pas réservée à un sous-groupe (« uniquement ») et ne dépend pas du résultat de la biologie."
+      },
+      "lessonLinks": [
+        "urg-appendicite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-018",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "chapter": "urgences",
+      "subchapter": "appendicite",
+      "tags": [
+        "appendicite",
+        "échographie",
+        "scanner"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "suspicion d’appendicite aiguë que faire en 1e intention ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Echo sert à rien"
+        },
+        {
+          "key": "B",
+          "text": "Scanner intéressant si Echo non contributive."
+        },
+        {
+          "key": "C",
+          "text": "Scanner en 1ère ligne"
+        },
+        {
+          "key": "D",
+          "text": "une bio doit d’office être réalisée avant l’écho",
+          "note": "surlignée en rouge dans la Compilation",
+          "noteOrigin": "archives"
+        }
+      ],
+      "answerStatus": "disputed",
+      "answerNote": "La Compilation surligne D, mais les commentaires du fichier « QCM non classés » discutent ce choix (« pourrait aussi être bonne non ? on doit faire une bio mais on attend juste pas les résultats pour faire l’échographie… »), ce qui suggère que B était aussi défendue. Une autre question de radiologie (QROC 89) répond que l’imagerie prime sur la biologie. Aucune réponse n’est retenue pour la correction automatique.",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [
+        "Commentaire [85] (QCM non classés) : « pourrait aussi être bonne non ? on doit faire une bio mais on attend juste pas les résultats pour faire l’échographie et si l’échographie est non concluante on ferra un scan mais pour le scan il faut les résulats de la bio pour voir si la fonction rénale est ok ? »",
+        "Commentaire [86] (QCM non classés) : « et en plus on fait le scanner si la bio est + et si l’écho est NL »"
+      ],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 100,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "91"
+        },
+        {
+          "file": "qcm-nc",
+          "page": 23,
+          "section": "Imagerie Danse",
+          "originalNumber": "91"
+        }
+      ],
+      "hints": [
+        "Quel examen d’imagerie vient en premier ?",
+        "Quand demande-t-on un scanner ?",
+        "La biologie doit-elle retarder l’échographie ?"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Séquence habituelle : **échographie en première intention**, **scanner si l’échographie n’est pas contributive** (ou d’emblée chez l’obèse, le sujet âgé, ou si une complication est suspectée). La biologie est prélevée, mais on **n’attend pas ses résultats** pour faire l’échographie ; la **fonction rénale** devient utile avant un scanner injecté."
+      },
+      "lessonLinks": [
+        "urg-appendicite"
+      ]
+    },
+    {
+      "id": "DIGEST-ND-RADIO-QCM-019",
+      "revision": 1,
+      "session": "ND",
+      "discipline": "RADIO",
+      "chapter": "urgences",
+      "subchapter": "abdomen",
+      "tags": [
+        "perforation",
+        "ulcère",
+        "scanner",
+        "pneumopéritoine"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "Quel examen faire quand on suspecte une perforation d’ulcère duodénal ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Scanner",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Échographie"
+        },
+        {
+          "key": "C",
+          "text": "Abdomen à blanc"
+        },
+        {
+          "key": "D",
+          "text": "Gastroscopie"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 97,
+          "section": "DANSE/ANNET — Radiologie",
+          "originalNumber": "4"
+        }
+      ],
+      "hints": [
+        "On cherche de l’air libre dans la cavité péritonéale.",
+        "Un examen endoscopique insuffle de l’air…",
+        "L’abdomen à blanc est moins sensible."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Le **scanner** est l’examen de référence : très sensible pour le **pneumopéritoine**, il montre aussi l’épanchement et oriente vers le site de perforation. L’abdomen sans préparation (ASP) peut montrer un croissant gazeux sous-diaphragmatique mais il est **beaucoup moins sensible**. La **gastroscopie est contre-indiquée** (l’insufflation aggrave la fuite)."
+      },
+      "lessonLinks": [
+        "urg-abdomen"
+      ],
+      "alsoInChapters": [
+        "estomac"
       ]
     }
   ]

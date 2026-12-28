@@ -58,14 +58,14 @@ Un chapitre correspond à **un organe ou un grand ensemble physiopathologique** 
 |---:|---|---|---|
 | 1 | `oesophage` | Œsophage | intégré (70 questions, 4 leçons) |
 | 2 | `estomac` | Estomac et duodénum | intégré (51 questions, 5 leçons) |
-| 3 | `grele` | Intestin grêle | intégré (49 questions, 5 leçons) |
+| 3 | `grele` | Intestin grêle | intégré (50 questions, 5 leçons) |
 | 4 | `mici` | MICI | intégré (44 questions, 5 leçons) |
 | 5 | `colon` | Côlon et rectum | intégré (68 questions, 5 leçons) |
 | 6 | `procto` | Anus et proctologie | intégré (15 questions, 4 leçons) |
 | 7 | `biliaire` | Voies biliaires | intégré (49 questions, 5 leçons) |
-| 8 | `pancreas` | Pancréas | intégré (44 questions, 4 leçons) |
+| 8 | `pancreas` | Pancréas | intégré (46 questions, 4 leçons) |
 | 9 | `foie` | Foie | intégré (116 questions, 8 leçons) |
-| 10 | `urgences` | Abdomen aigu et chirurgie générale | à intégrer |
+| 10 | `urgences` | Abdomen aigu et chirurgie générale | intégré (25 questions, 4 leçons) |
 | 11 | `pediatrie` | Pédiatrie digestive (toutes les questions d’enfant, voir § 6) | à intégrer |
 | 12 | `pharmaco` | Pharmacologie digestive | à intégrer |
 
@@ -204,6 +204,23 @@ Choix faits pour ce chapitre (à reprendre tels quels pour ENDOCRINO ACADEMY) :
 - **Les QROC en plusieurs temps** (a, b, c… d’un même cas) sont des questions distinctes reliées par `caseId` et `caseStep`.
 - **Une même QROC retranscrite deux fois dans une session** (liste récapitulative + version numérotée) n’est saisie qu’une fois, avec deux entrées de `provenance`.
 - Les questions de foie de l’**enfant** (atrésie des voies biliaires, hépatite auto-immune d’un adolescent suivi en pédiatrie, ictère brutal) iront dans Pédiatrie ; celles de **pharmacologie** (acide ursodésoxycholique, effet de premier passage hépatique) dans Pharmacologie.
+
+**Abdomen aigu et chirurgie générale**
+
+| `id` | Titre |
+|---|---|
+| `appendicite` | Appendicite aiguë et ses formes |
+| `abdomen` | Abdomen aigu : défense, péritonite, perforation |
+| `occlusion` | Occlusion : orientation et imagerie en urgence |
+| `periop` | Péri-opératoire : réhabilitation, produit de contraste, chirurgie bariatrique |
+
+Choix faits pour ce chapitre (à reprendre tels quels pour ENDOCRINO ACADEMY) :
+- **Chapitre transversal = ce qui n'a pas d'organe** : une question qui porte sur un organe précis reste dans le chapitre de cet organe (ulcère perforé → Estomac, diverticulite perforée → Côlon, cholécystite → Voies biliaires, occlusion sur bride → Intestin grêle). Le chapitre transversal reçoit l'appendicite (qui n'a pas d'autre place), la démarche devant un abdomen aigu (défense, péritonisme, choix de l'imagerie), l'occlusion abordée par la **démarche** (occlusion fébrile, imagerie) et le péri-opératoire.
+- **Une question d'imagerie qui touche aussi un organe** (perforation d'ulcère duodénal → scanner) est rangée dans le chapitre transversal et signalée aussi dans le chapitre de l'organe via `alsoInChapters` ; elle ne compte que dans son chapitre principal.
+- **La rate**, d'abord prévue ici, est restée dans le Foie (décision du chapitre Foie) ; la description courte du chapitre a été corrigée en conséquence.
+- **Deux réponses surlignées contradictoires** sans indication du nombre de réponses attendues (ex. « laparoscopie exploratrice » et « réévaluer ») : statut `disputed`, aucune option `expected`, chaque option surlignée garde la note « surlignée en rouge dans la source ».
+- **Une question générale posée au milieu d'un bloc pédiatrique** (définition de la défense, 2022) reste en discipline `CHIR` dans le chapitre adulte ; sa position dans l'examen est notée dans `sourceComments`.
+- **Rattrapage** : en balayant les archives pour ce chapitre, trois questions oubliées dans des chapitres déjà intégrés ont été ajoutées à leur chapitre (tumeur neuroendocrine de l'iléon → Intestin grêle ; tumeur neuroendocrine la plus souvent bénigne et IRM des cystadénomes → Pancréas). Règle : chaque nouveau chapitre commence par un balayage par mots-clés de **toutes** les sources, et toute question orpheline trouvée est intégrée, même hors du chapitre en cours.
 
 Les questions de chirurgie hépato-bilio-pancréatique de l’ancien titulaire (section BERTRAND) sont dans un fichier source dédié (`nd-bertrand.json`), marquées `formerTeacher`. Elles couvrent désormais les chapitres Voies biliaires, Pancréas et Foie.
 

@@ -1,5 +1,5 @@
 {
-  "source": "Examens de janvier 2026 et d’août 2026 (retranscriptions séparées) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie",
+  "source": "Examens de janvier 2026 et d’août 2026 (retranscriptions séparées) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie, Abdomen aigu et chirurgie générale",
   "questions": [
     {
       "id": "DIGEST-2026-01-GASTRO-COMB-001",
@@ -2981,6 +2981,200 @@
       ],
       "lessonLinks": [
         "foie-autoimmunes"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-CHIR-QCM-003",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "CHIR",
+      "chapter": "urgences",
+      "subchapter": "appendicite",
+      "tags": [
+        "appendicite",
+        "plastron",
+        "sujet âgé",
+        "enfant"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "Quelle est fausse sur l’appendicite ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Douleur débute svt en épigastrique"
+        },
+        {
+          "key": "B",
+          "text": "Plastron nécessite chirurgie en aigu, tout de suite",
+          "expected": true,
+          "note": "(j’ai mis ça)",
+          "noteOrigin": "archives"
+        },
+        {
+          "key": "C",
+          "text": "Chez enfants svt présentation comme gastro-entérite"
+        },
+        {
+          "key": "D",
+          "text": "Chez âgés svt présentation avec occlusion fèbrile"
+        }
+      ],
+      "answerStatus": "proposed",
+      "answerNote": "Réponse surlignée par le retranscripteur, qui précise que c’est celle qu’il a cochée.",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [
+        "Cinquième proposition oubliée par le retranscripteur (« ponction percutanée d’un abcès de 4cm? »)."
+      ],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 4,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "16"
+        }
+      ],
+      "hints": [
+        "Cherchez la forme d’appendicite que l’on n’opère pas en urgence.",
+        "Chez le sujet âgé, l’appendicite peut se présenter de façon trompeuse.",
+        "Une masse inflammatoire « bloquée » en FID…"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Fausse : le **plastron** appendiculaire se traite par **antibiothérapie** (± drainage d’un abcès), **sans chirurgie en aigu** : les anses et l’épiploon agglutinés rendent l’appendicectomie dangereuse. Les autres propositions sont vraies : début épigastrique, présentation pseudo-gastro-entéritique chez l’enfant, **occlusion fébrile** chez le sujet âgé (avec la diverticulite)."
+      },
+      "lessonLinks": [
+        "urg-appendicite"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-01-RADIO-QCM-003",
+      "revision": 1,
+      "session": "2026-01",
+      "discipline": "RADIO",
+      "chapter": "urgences",
+      "subchapter": "periop",
+      "tags": [
+        "produit de contraste",
+        "DFG",
+        "néphrotoxicité",
+        "scanner"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "À partir de quelle valeur de DFG faut-il considérer la balance bénéfice/ risque d'aggraver la fonction rénale, pour réaliser un scanner injecté ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "20"
+        },
+        {
+          "key": "B",
+          "text": "30",
+          "expected": true
+        },
+        {
+          "key": "C",
+          "text": "40"
+        },
+        {
+          "key": "D",
+          "text": "50"
+        },
+        {
+          "key": "E",
+          "text": "60"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "jan2026",
+          "page": 6,
+          "section": "Janvier 2026 — QCM",
+          "originalNumber": "26"
+        }
+      ],
+      "hints": [
+        "On parle de produit de contraste iodé.",
+        "Au-dessus de ce seuil, le risque de néphropathie est jugé très faible.",
+        "C’est le seuil de l’insuffisance rénale sévère."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Pour le **produit de contraste iodé** intraveineux, le risque d’insuffisance rénale aiguë post-contraste est considéré comme significatif sous un **DFG de 30 mL/min/1,73 m²** : on discute alors la balance bénéfice/risque, une alternative sans iode et une **hydratation**. Au-dessus de 30 (injection IV), pas de précaution particulière en dehors du contexte clinique. Il faut aussi connaître les **antécédents allergiques**."
+      },
+      "lessonLinks": [
+        "urg-periop"
+      ]
+    },
+    {
+      "id": "DIGEST-2026-08-RADIO-QROC-002",
+      "revision": 1,
+      "session": "2026-08",
+      "discipline": "RADIO",
+      "chapter": "urgences",
+      "subchapter": "periop",
+      "tags": [
+        "by-pass gastrique",
+        "chirurgie bariatrique",
+        "hernie interne",
+        "scanner"
+      ],
+      "difficulty": 2,
+      "type": "qroc",
+      "stem": "Quel serait la complication après un by-pass il y a six mois qui nous ferait envoyer la patiente aux urgences pour lui faire un ct-scan ?",
+      "answerStatus": "unavailable",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "aug2026",
+          "page": 2,
+          "section": "Août 2026 — Imagerie",
+          "originalNumber": "(non numérotée)"
+        }
+      ],
+      "model": {
+        "origin": "complement",
+        "review": "to-validate",
+        "essentials": [
+          "Occlusion du grêle sur hernie interne (brèche mésentérique)"
+        ],
+        "keywords": [
+          "hernie interne",
+          "occlusion",
+          "brèche",
+          "Petersen"
+        ],
+        "optional": [
+          "Ulcère anastomotique perforé",
+          "Fistule ou sténose anastomotique (plus précoces)",
+          "Lithiase biliaire (perte de poids rapide)"
+        ],
+        "majorErrors": [
+          "Banaliser des douleurs abdominales après by-pass"
+        ],
+        "exampleAnswer": "Une occlusion du grêle sur hernie interne (à travers une brèche mésentérique, ex. espace de Petersen), favorisée par la perte de poids rapide : douleurs abdominales, parfois intermittentes, chez une patiente opérée d’un by-pass → scanner en urgence."
+      },
+      "hints": [
+        "La perte de poids rapide élargit certains espaces mésentériques.",
+        "Quel type d’occlusion est typique après by-pass ?",
+        "Les douleurs peuvent être intermittentes."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Complément (pas de correction dans la source) : à distance d’un **by-pass gastrique**, la complication à redouter devant des douleurs abdominales est la **hernie interne** (occlusion du grêle à travers une brèche mésentérique, ex. **espace de Petersen**), favorisée par la fonte de la graisse mésentérique. Elle peut se compliquer de strangulation : **scanner en urgence**, et chirurgie au moindre doute."
+      },
+      "lessonLinks": [
+        "urg-periop"
       ]
     }
   ]

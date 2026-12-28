@@ -1,5 +1,5 @@
 {
-  "source": "Examen de janvier 2025 (Compilation p.1–9 et Retranscription Janvier 2025) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie",
+  "source": "Examen de janvier 2025 (Compilation p.1–9 et Retranscription Janvier 2025) — questions des chapitres : Œsophage, Estomac et duodénum, Intestin grêle, MICI, Côlon et rectum, Anus et proctologie, Voies biliaires, Pancréas, Foie, Abdomen aigu et chirurgie générale",
   "questions": [
     {
       "id": "DIGEST-2025-01-GASTRO-QCMM-001",
@@ -2499,6 +2499,142 @@
       ],
       "lessonLinks": [
         "foie-cirrhose"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-CHIR-QCM-010",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "CHIR",
+      "teacher": "Hubert",
+      "chapter": "urgences",
+      "subchapter": "appendicite",
+      "tags": [
+        "appendicite",
+        "abcès"
+      ],
+      "difficulty": 1,
+      "type": "single",
+      "stem": "quelle proposition est vraie",
+      "stemNote": "Le prénom du retranscripteur a été retiré.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Les douleurs lors d’une appendicite classique commencent au niveau de l’épigastre",
+          "expected": true
+        },
+        {
+          "key": "B",
+          "text": "Lors d’un abcès, il faut opérer en urgence"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [
+        "incomplete-options"
+      ],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 4,
+          "section": "Janvier 2025 — Hubert",
+          "originalNumber": "18"
+        },
+        {
+          "file": "jan2025",
+          "page": 5,
+          "section": "Hubert",
+          "originalNumber": "18"
+        },
+        {
+          "file": "qcm-nc",
+          "page": 26,
+          "section": "Chir Hubert (2025)",
+          "originalNumber": "18"
+        }
+      ],
+      "hints": [
+        "L’appendice est d’origine embryologique intestinale moyenne.",
+        "La douleur viscérale initiale est mal localisée, puis migre.",
+        "Un abcès appendiculaire se draine souvent sans chirurgie immédiate."
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "Douleur typique : **péri-ombilicale ou épigastrique** au début (douleur viscérale), puis **migration en fosse iliaque droite** en quelques heures (irritation du péritoine pariétal). Un **abcès** appendiculaire se traite d’abord par **drainage (souvent percutané) et antibiotiques** ; l’intervention en urgence n’est pas systématique."
+      },
+      "lessonLinks": [
+        "urg-appendicite"
+      ]
+    },
+    {
+      "id": "DIGEST-2025-01-CLIN-QCM-005",
+      "revision": 1,
+      "session": "2025-01",
+      "discipline": "CLIN",
+      "chapter": "urgences",
+      "subchapter": "abdomen",
+      "tags": [
+        "abdomen aigu",
+        "échographie",
+        "perforation",
+        "scanner"
+      ],
+      "difficulty": 2,
+      "type": "single",
+      "stem": "dans un abdomen aigu, bonne indication échographie (une fausse)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Appendicite"
+        },
+        {
+          "key": "B",
+          "text": "Problèmes gynécologique"
+        },
+        {
+          "key": "C",
+          "text": "Perforation",
+          "expected": true
+        },
+        {
+          "key": "D",
+          "text": "Cholécystite"
+        },
+        {
+          "key": "E",
+          "text": "Anévrysme de l’aorte"
+        }
+      ],
+      "answerStatus": "proposed",
+      "quality": [],
+      "sourceComments": [],
+      "provenance": [
+        {
+          "file": "compilation",
+          "page": 7,
+          "section": "Janvier 2025 — Cliniques",
+          "originalNumber": "43"
+        },
+        {
+          "file": "jan2025",
+          "page": 11,
+          "section": "Cliniques",
+          "originalNumber": "43"
+        }
+      ],
+      "hints": [
+        "Quel examen voit le mieux de petites bulles d’air libre ?",
+        "L’échographie est gênée par les gaz.",
+        "Pneumopéritoine…"
+      ],
+      "explanation": {
+        "origin": "complement",
+        "review": "to-validate",
+        "text": "L’échographie est l’examen de première intention pour l’**appendicite** (enfant, femme jeune), la pathologie **gynécologique**, la **cholécystite** et le dépistage d’un **anévrysme de l’aorte**. Pour une **perforation** d’organe creux, l’examen de choix est le **scanner** : il détecte un **pneumopéritoine** même minime et localise souvent la perforation."
+      },
+      "lessonLinks": [
+        "urg-abdomen"
       ]
     }
   ]

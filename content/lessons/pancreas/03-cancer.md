@@ -41,6 +41,8 @@ Communs : **amaigrissement**, **diabète récent**, thrombophlébites (Trousseau
 
 **Duodéno-pancréatectomie céphalique** : exérèse de la tête du pancréas, du duodénum, de la 1re anse jéjunale, de la voie biliaire principale distale et de la vésicule (± antre ; pylore souvent conservé) ; 3 anastomoses (pancréatique, biliaire, digestive). Complication **la plus fréquente** : **fistule pancréatique** (pancréas mou, Wirsung fin) ; aussi gastroparésie, hémorragie.
 
+**Tumeurs neuro-endocrines (TNE) du pancréas** (à distinguer de l’adénocarcinome) : fonctionnelles (insulinome → hypoglycémies ; gastrinome → Zollinger-Ellison ; glucagonome ; VIPome) ou non sécrétantes. Classiquement, l’**insulinome** est la plus fréquente et la **plus souvent bénigne** (~90 %) ; les non sécrétantes sont découvertes tard, souvent métastatiques. (Une question d’archive a été votée autrement par les étudiants : à vérifier dans votre cours.)
+
 ## 5. À retenir
 
 - Queue = **pas d’ictère** ; tête = ictère + Courvoisier.
